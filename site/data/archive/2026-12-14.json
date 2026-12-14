@@ -1,0 +1,2795 @@
+{
+  "generated_at": "2026-12-14T17:42+09:00",
+  "date": "2026-12-14",
+  "sample": false,
+  "model": "gemini-3.6-flash",
+  "article_count": 250,
+  "briefing": {
+    "summary": "한국의 11월 ICT 수출이 사상 최대치를 기록하고 반도체가 전체 수출의 절반 이상을 차지하는 호황을 보였습니다. 한편 글로벌 시장에서는 AI 버블 붕괴 우려와 함께 주요국 중앙은행들의 금리 인상 기조가 지속되며 경제 불확실성이 이어지고 있습니다. 미-베트남 무역협정 합의 및 일본의 금리 인상 가능성 등 지역별 통상 및 금융 환경 변화도 두드러집니다.",
+    "top_issue": "한국 반도체 수출 사상 첫 과반 차지 및 ICT 역대 최대",
+    "focus_region": "한국",
+    "mood": "중립"
+  },
+  "indicators": [
+    {
+      "name": "원/달러 환율",
+      "value": "1,324.68",
+      "change": "-0.09%",
+      "direction": "down",
+      "points": "2.0,7.3 5.7,8.9 9.4,10.5 13.1,7.8 16.7,2.0 20.4,4.0 24.1,3.0 27.8,2.8 31.5,2.5 35.2,9.9 38.8,14.5 42.5,12.3 46.2,13.5 49.9,19.1 53.6,19.4 57.3,22.0 60.9,18.6 64.6,18.7 68.3,13.3 72.0,14.0"
+    },
+    {
+      "name": "코스피",
+      "value": "5,131.24",
+      "change": "+1.32%",
+      "direction": "up",
+      "points": "2.0,15.4 5.7,13.0 9.4,11.3 13.1,17.8 16.7,21.7 20.4,14.5 24.1,22.0 27.8,21.7 31.5,16.7 35.2,9.2 38.8,7.7 42.5,6.1 46.2,2.0 49.9,8.7 53.6,9.2 57.3,6.6 60.9,8.3 64.6,6.1 68.3,13.1 72.0,11.4"
+    },
+    {
+      "name": "S&P 500",
+      "value": "7,066.17",
+      "change": "+0.28%",
+      "direction": "up",
+      "points": "2.0,2.0 5.7,6.5 9.4,8.8 13.1,9.3 16.7,13.8 20.4,22.0 24.1,12.0 27.8,13.1 31.5,13.6 35.2,10.1 38.8,8.7 42.5,6.8 46.2,6.9 49.9,6.8 53.6,10.1 57.3,12.4 60.9,11.4 64.6,11.3 68.3,17.8 72.0,17.2"
+    },
+    {
+      "name": "미국 10년 금리",
+      "value": "4.88%",
+      "change": "-0.05%p",
+      "direction": "down",
+      "points": "2.0,2.0 5.7,4.2 9.4,5.3 13.1,7.8 16.7,8.7 20.4,17.8 24.1,17.4 27.8,18.3 31.5,22.0 35.2,16.2 38.8,17.1 42.5,8.5 46.2,7.1 49.9,7.1 53.6,10.6 57.3,11.8 60.9,11.8 64.6,16.2 68.3,16.7 72.0,19.7"
+    },
+    {
+      "name": "WTI 유가",
+      "value": "77.80",
+      "change": "+0.78%",
+      "direction": "up",
+      "points": "2.0,4.6 5.7,4.0 9.4,9.6 13.1,9.7 16.7,8.1 20.4,15.9 24.1,12.1 27.8,8.8 31.5,10.0 35.2,11.4 38.8,3.2 42.5,2.0 46.2,7.4 49.9,9.8 53.6,13.0 57.3,11.6 60.9,12.2 64.6,12.4 68.3,22.0 72.0,20.8"
+    },
+    {
+      "name": "금 (온스)",
+      "value": "3,712.10",
+      "change": "-0.84%",
+      "direction": "down",
+      "points": "2.0,2.6 5.7,2.0 9.4,9.0 13.1,12.2 16.7,22.0 20.4,14.2 24.1,19.3 27.8,20.8 31.5,14.9 35.2,13.4 38.8,15.6 42.5,12.6 46.2,7.3 49.9,6.6 53.6,6.6 57.3,5.8 60.9,5.6 64.6,8.8 68.3,8.9 72.0,10.7"
+    }
+  ],
+  "issues": [
+    {
+      "title": "한국 반도체 수출 사상 첫 과반 차지 및 ICT 역대 최대",
+      "region": "한국",
+      "sector": "기술",
+      "impact": "긍정",
+      "importance": 5,
+      "what": "11월 한국 ICT 수출액이 778억 9,000만 달러를 기록하며 역대 최대치를 경신했습니다.",
+      "why": "반도체가 전체 한국 수출에서 차지하는 비중이 사상 처음으로 50%를 넘어섰습니다.",
+      "effect": "국내 반도체 제조업 및 관련 IT 생태계에 직접적인 성장 동력을 제공합니다.",
+      "easy_summary": [
+        "한국의 ICT 수출이 지난달 역대 가장 높은 금액을 기록했습니다.",
+        "전체 수출 중에서 반도체 하나가 차지하는 비중이 처음으로 절반을 넘었습니다.",
+        "AI 열풍으로 반도체 수요는 급증했지만 중소기업 몫은 줄어 양극화 우려도 있습니다."
+      ],
+      "pro_summary": [
+        "11월 ICT 수출액이 778.9억 달러를 돌파하며 역대 최대 실적을 기록했습니다.",
+        "반도체 수출 호황에 힘입어 사상 처음으로 전체 한국 수출액 중 반도체 비중이 50%를 초과했습니다.",
+        "메모리 반도체 중심의 대기업 쏠림 현상이 강해지면서 중소·중견 기업의 실적은 양극화되는 양상입니다."
+      ],
+      "why_important": "반도체 산업은 한국 경제의 핵심 수출 동력으로 이번 호실적은 국내 경제성장률을 뒷받침하는 핵심 요소입니다. 그러나 특정 품목에 대한 의존도가 극심해짐에 따라 글로벌 반도체 경기 변동에 따른 리스크도 함께 확대되고 있습니다. 대기업 위주의 성장 속에서 중소·중견 IT 기업들의 실적 개선이 수반되어야 지속 가능한 성장이 가능합니다.",
+      "market_effects": [
+        {
+          "name": "한국 주식",
+          "direction": "up",
+          "reason": "반도체 대형주 중심의 실적 개선 기대감으로 증시에 호재로 작용합니다."
+        },
+        {
+          "name": "원/달러 환율",
+          "direction": "down",
+          "reason": "수출 호조에 따른 달러 유입 증가로 원화 강세 요인이 됩니다."
+        }
+      ],
+      "id": "issue-1",
+      "rank": 1,
+      "articles": [
+        {
+          "title": "[그래픽] ICT 수출 역대 최대…반도체 600억달러 첫 돌파 - 뉴시스",
+          "source": "Google 뉴스 (수출·반도체)",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jalJHV1dJMWt4TlpLSTZvdzE1NWQ0azdSTHJZOFZtN2dyazdkT3N3bnBqTmFPeWtueFUza0Zzc1JYSENHWUV3T3p1X0FIaUpTQjI2ZE83WmU1aE1wd05mM3ltU1NXQQ?oc=5",
+          "published": "2026-12-14T08:29:07+00:00"
+        },
+        {
+          "title": "반도체, 사상 첫 전체 수출 절반 돌파... 중소·중견기업 ICT 수출은 뒷걸음 - 한국일보",
+          "source": "Google 뉴스 (수출·반도체)",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5MZzYxc3hJYm9fZUhpU0QtQXZNaGtnaE9uX3E3MXlxWVhqdmtZZVU3V0FRUWxyal9lcFp2UWdvMGxNTHdRdlRmMUJzWVhwWVg5cEY1OU1jdTdKVHpnYUR1QmhGLWlnU2E2dDBTNExpX0Y4QjjSAXNBVV95cUxOTGc2MXN4SWJvX2VIaVNELUF2TWhrZ2hPbl9xNzF5cVlYanZrWWVVN1dBUVFscmpfZXBadlFnbzBsTUx3UXZUZjFCc1lYcFlYOXBGNTlNY3U3SlR6Z2FEdUJoRi1pZ1NhNnQwUzRMaV9GOEI4?oc=5",
+          "published": "2026-12-14T07:01:00+00:00"
+        },
+        {
+          "title": "한국 ICT 수출 778.9억 달러 역대 최대… 반도체, 전체 수출 절반 넘어 - 테크데일리",
+          "source": "Google 뉴스 (수출·반도체)",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1wa1NIWnJEd2o1bTFtWllJYl9qSlFtZ1FOeWd4b2hKWmxZMFFfeXFfZEpSdmtHUWx1V25VYnA3cGZZVU9yWUFOZFRENjJPYWRSQ2IydDdPeFF3anduQXdhQ21sSER5UXlyU01iX0x30gFyQVVfeXFMUDZaQU9lTEFqRFF4MXJSeG5Gd0g5Y2VaNE9aaExqX1pzRE16T1Z2WVVicENvZHNxWjBzRVBZeG1tVTNOYVBxZl9QQXN1S3hITXQtYlBvSTFKOVhXdXlYcHJJek5fR2pnLTNOZGNSUFRMbWFR?oc=5",
+          "published": "2026-12-14T06:43:52+00:00"
+        },
+        {
+          "title": "지난달 ICT 수출 ‘역대 최대’…반도체가 전체 수출 절반 넘어 - KBS 뉴스",
+          "source": "Google 뉴스 (수출·반도체)",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kOG1XNTRRcHV2MklwWTZrNnRxdDZSZFhORjVxeks3M0VnR2w2RmpFeXQ5V28yWUY4RzYtUEVtTzRsYkpjaEJ3blVpTXpydTNLWmt1VURrRnQ3UHc?oc=5",
+          "published": "2026-12-14T06:25:00+00:00"
+        },
+        {
+          "title": "AI 투자 열풍에 ICT 수출 역대 최대…반도체 수출 630억달러 돌파 - 산경투데이",
+          "source": "Google 뉴스 (수출·반도체)",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBfRkNvcF9HaXNKdnpuMGtLMnpLMnA1SEQ4OWtsRmotNTYtS1pQbEFBeXNuSzBKUnRBb0laRHZHaGVfUGhzQkZLOFRzVWxCZmFJZngySHJteTJmWTVGNnpkb0czSUVWdXplWU5GU1NVaUJtVEtr0gF0QVVfeXFMUF9GQ29wX0dpc0p2em4wa0syeksycDVIRDg5a2xGai01Ni1LWlBsQUF5c25LMEpSdEFvSVpEdkdoZV9QaHNCRks4VHNVbEJmYUlmeDJIcm15MmZZNUY2emRvRzNJRVZ1emVZTkZTU1VpQm1US2s?oc=5",
+          "published": "2026-12-14T06:12:55+00:00"
+        },
+        {
+          "title": "반도체 수출 첫 ‘전체 절반 돌파’… 11월 ICT 수출 778.9억 달러 역대 최대 - 기계신문",
+          "source": "Google 뉴스 (수출·반도체)",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yU2d6S0hnODRGamVsalVoRUt2U0t0SkRJTmhLWmdEWHBQVG1OZDNHZTRqczlrMzhqcktCeTVkWkxaWmtaU1YtcWJEb2pneDd1TlAxVnloNDA0dmsyQW53Q3hjWGVnNzg?oc=5",
+          "published": "2026-12-14T06:12:07+00:00"
+        },
+        {
+          "title": "韓 수출 절반이 반도체…ICT 역대급 호황에도 중소·중견기업 역성장 - 아시아투데이",
+          "source": "Google 뉴스 (수출·반도체)",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VWTh1Nm5YOUZ2MXNJcC1pbU93a051Z1hVb2tOOGI4eGRKcDhTOGhpTWV2N0JMQWpkNGhMa1hUbzdPYURuVGQ0YV9MWkhUenozSktCM25CTUEyTGZOUlB5RVZ3VmMwMmFOeDk4T0RR?oc=5",
+          "published": "2026-12-14T06:04:18+00:00"
+        },
+        {
+          "title": "반도체, 사상 처음 韓 전체 수출의 절반 넘어…11월 ICT 수출 역대 최대 - 동아일보",
+          "source": "Google 뉴스 (수출·반도체)",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10cEFBakk5bHltZ2djTl9vcmJCdlB3MHU2SXZWSDh4U1BlZEJqLWc4d1ZhQ1ViRG9KUjhkNnVRZFVpaFpFekx4YV91ejhpS1FqVDhCbzY0b2xmMUw4LUNneUlQWFZnRXJVWHVwMi02cUpqLWdFd0HSAWZBVV95cUxNVTJNcFVQam5Wc2xaMGxFenUtSHpBdW9Gb3hvaWdEUzdMRDRfVVl6NnlWb29KeXIxT3dxYTJpSXZKX0ZJXy03b1B2b1JBTkRiaFFKMjZLclZHdmsxUDY0NTVWeXlCU0E?oc=5",
+          "published": "2026-12-14T05:48:00+00:00"
+        },
+        {
+          "title": "11월 ICT 수출 206% 늘어난 779억달러 사상최대…반도체 265% 급증 - 뉴스핌",
+          "source": "Google 뉴스 (수출·반도체)",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9iYjFVSUNtNFVZMGtXblFwV040dnRoU18wSTZoTmJ3VjRzQVBETlhLSTdlb1owRThXbUVuN1RIOWtfM1dYaDN5TlpJb0hlOU03b2h4VDAwb3NxdmpO?oc=5",
+          "published": "2026-12-14T05:21:00+00:00"
+        },
+        {
+          "title": "11월 ICT 수출 역대 최대…반도체가 韓 전체 수출의 51.8% 차지 - 파이낸셜신문",
+          "source": "Google 뉴스 (수출·반도체)",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQZGFqaFdTa2pRMEdXYk9NN29MaGJRZjUxaTFldFd4cVJlaE1ZUDNSb2lLdWlQQnViUXlPOFQyUC04R2pteVMwQ0Y1SmFmeGUybWtSVElNV2VYaHUtSG9ZQWtZbDNsM3NjSE1z?oc=5",
+          "published": "2026-12-14T04:59:00+00:00"
+        },
+        {
+          "title": "반도체, 사상 첫 전체 수출 과반 '독주'…ICT 역대 최대 속 대기업·AI 쏠림 - 전자신문",
+          "source": "Google 뉴스 (수출·반도체)",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5vTGs0QlNtRktjNm1sLW56Vm5waENCSXFyWmVZNmdNRldZQUpiNk9nYV9VdDVfZ2lIbHNRX1NBM2hsdjlyZ0tTdE5id3Q4dw?oc=5",
+          "published": "2026-12-14T04:47:16+00:00"
+        },
+        {
+          "title": "韓 수출 절반이 반도체…그중 90%는 메모리 - 아이티데일리",
+          "source": "Google 뉴스 (수출·반도체)",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41Yko1MnB4Q2N0UVhfcE1ibEcwQW9Lbjh3MWJPRlZ5TUcyLUxPTXAyUE53UnROQWpwb0VNaGl4N0RBOFY2eUs1Tm1KcnV1dGZJejd4cHktblZqWDJYcGhiTFNuTVpLdkhK?oc=5",
+          "published": "2026-12-14T04:44:13+00:00"
+        },
+        {
+          "title": "반도체 630억 달러 수출...한국 수출액 절반 첫 돌파 - 지디넷코리아",
+          "source": "Google 뉴스 (수출·반도체)",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oZUxNMHd3enR1VFV3ZUNWX09LeEpSWk5pVzRUQ2kwRmlhSkZEV1liR3RNSG5DbFZ6ZTZId2F6OXlIczIzVXJNMHRlZUdqSjBuZHRLZE13?oc=5",
+          "published": "2026-12-14T04:29:58+00:00"
+        },
+        {
+          "title": "반도체가 수출 절반 넘었다 … 11월 ICT 수출 206% 폭증 속 쏠림 심화·中企는 뒷걸음 - 뉴데일리 경제",
+          "source": "Google 뉴스 (수출·반도체)",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWDAwLXZoTWlBTDNhcE5HNGhzV1lSRGlFX0g0dVdrNjZTT3E3M2twbVhZQ29ET0I0dDNIOE5XSGYyTHhLWTBSMFc4Vk1JbUNZLXB1UW9mM3lFOXBIcnVSQ3RrNk95WXl0S1RyQjZ2c1E3LVAwZmFRQXgtbHgtdmlGWdIBgAFBVV95cUxOWDAwLXZoTWlBTDNhcE5HNGhzV1lSRGlFX0g0dVdrNjZTT3E3M2twbVhZQ29ET0I0dDNIOE5XSGYyTHhLWTBSMFc4Vk1JbUNZLXB1UW9mM3lFOXBIcnVSQ3RrNk95WXl0S1RyQjZ2c1E3LVAwZmFRQXgtbHgtdmlGWQ?oc=5",
+          "published": "2026-12-14T04:06:57+00:00"
+        },
+        {
+          "title": "11월 ICT 수출 역대 최대…반도체가 韓 전체 수출의 절반 - 연합뉴스",
+          "source": "Google 뉴스 (수출·반도체)",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pUG5ZN3A3Sm5uWlVNeFI3bTF2Sm83ejVRRDlPSE50UkY4aGhmUm9BRnc1UHZ2TDVQd2hHeXVJQzFUVEtaOGw3eWpPMjh1TVFFdHdlY0F6b253cU3SAWBBVV95cUxQMlNEalpxUDZWNzFrY2lpVGVsOGo4NGxZb2h6dHA4eWlPSWVpMFRlUEtlbmJkaHIzTzdDMkJKVmZTT2VFb0xPekZtU1g5eTdrVks1cDRQSnVTbUt6SEN4dkQ?oc=5",
+          "published": "2026-12-14T02:00:06+00:00"
+        }
+      ]
+    },
+    {
+      "title": "블룸버그 'AI 거품 붕괴 시 한국·대만 최대 타격' 경고",
+      "region": "한국",
+      "sector": "기술",
+      "impact": "부정",
+      "importance": 5,
+      "what": "외신 분석에서 인공지능(AI) 투자 거품이 꺼질 경우 한국과 대만이 가장 큰 피해를 볼 것이라는 시나리오가 제시되었습니다.",
+      "why": "AI 관련 투자가 위축되면 전 세계 경제 손실이 1조 7,000억 달러에 달할 것으로 시뮬레이션되었습니다.",
+      "effect": "글로벌 테크주 및 하드웨어 공급망 비중이 높은 아시아 증시에 하방 압력을 가할 수 있습니다.",
+      "easy_summary": [
+        "AI 기술에 과도하게 투자된 거품이 빠지면 세계 경제가 큰 타격을 입을 수 있습니다.",
+        "특히 AI 반도체와 부품을 많이 만드는 한국과 대만이 가장 큰 피해를 볼 것으로 예측됐습니다.",
+        "전문가들은 AI 거품 붕괴를 향후 세계 경제의 주요 위험 요인 중 하나로 꼽았습니다."
+      ],
+      "pro_summary": [
+        "블룸버그 등 외신 분석에 따르면 AI 투자 거품이 꺼질 경우 세계 GDP의 막대한 손실이 예상됩니다.",
+        "한국과 대만은 AI 반도체 공급망 중심지로서 수요 급감 시 수출 및 경제 성장률 하락 폭이 가장 클 것으로 전망됩니다.",
+        "2027년 세계 경제를 흔들 주요 리스크 중 하나로 AI 붐의 급속한 냉각이 지목되었습니다."
+      ],
+      "why_important": "현재 한국과 대만의 수출 실적 및 증시 상승은 상당 부분 AI 하드웨어 수요에 의존하고 있습니다. 만약 AI 데이터센터와 서비스의 수익성이 입증되지 않아 관련 투자가 위축되면 경제 전체가 흔들릴 수 있습니다. 이는 단순한 기술주 조정을 넘어 국가 경제 성장의 거시적 위협이 될 수 있음을 시사합니다.",
+      "market_effects": [
+        {
+          "name": "미국 주식",
+          "direction": "down",
+          "reason": "빅테크 기업들의 AI 투자가 줄어들 경우 기술주 투심이 약화됩니다."
+        },
+        {
+          "name": "한국 주식",
+          "direction": "down",
+          "reason": "반도체 수출 감소 및 실적 악화 우려로 증시 하방 압력이 커집니다."
+        }
+      ],
+      "id": "issue-2",
+      "rank": 2,
+      "articles": [
+        {
+          "title": "“내년 AI 버블 붕괴 땐 한국ㆍ대만 최대 충격” - 이투데이",
+          "source": "Google 뉴스 (세계 경제)",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aWF9pSUJyVnVkczFFbGE5U1cwRVFtQzdjd29Bbm1ELW9UeW1HM0toYXAwV0JGXzFrYVRIMzJjVUdKUERFakJhNGtTRUdJZjk5NlBkVA?oc=5",
+          "published": "2026-12-14T08:02:00+00:00"
+        },
+        {
+          "title": "“AI 거품 터지면 한국·대만에 최대 피해…세계 GDP 2500조원 증발” - 매일경제",
+          "source": "Google 뉴스 (한국 경제 전망)",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBuWEFWNkx3R0o0U2JRekRRVzMxNEdacjE3clIyeV9POS1wZzlYejZfX29ULW0tR1Z3WXRtOVBNaTRNb2s0cjdyUVRqMEd3eWl5QlE?oc=5",
+          "published": "2026-12-14T07:43:47+00:00"
+        },
+        {
+          "title": "\"AI 거품 터지면 1.7조달러 손실…한국·대만에 최대 피해\" - 매일경제 마켓",
+          "source": "Google 뉴스 (세계 경제)",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGcEw2dW92U0ppdkwxREoycGRDY3VlTG5HdVI5UGpPeWV5N2VvaXhxV2NIRFVmZjdxbllobjJwa3RGR0Rzc3VfNFMwM1hyVU5EWlE?oc=5",
+          "published": "2026-12-14T07:14:13+00:00"
+        },
+        {
+          "title": "\"AI 거품 터지면 1.7조달러 손실…한국·대만에 최대 피해\"",
+          "source": "연합뉴스 국제",
+          "link": "https://www.yna.co.kr/view/AKR20261214136400009",
+          "published": "2026-12-14T07:14:13+00:00"
+        },
+        {
+          "title": "\"AI 거품 터지면 한국 직격탄\"…2027 세계경제 뒤흔들 8대 위험은? - 뉴시스",
+          "source": "Google 뉴스 (세계 경제)",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13QTFMdFdMRlNzQThTOVdNMWE0YndMaFpNU21BSUtvUXgyZk1VR1k3ZmNlRmRlUzF5NkRYZi1KemdXODU5OFBEczZPQlV2cmpiYlNxZFRaMFh5RE0xcE1NYdIBeEFVX3lxTFBiWThVOFZtLVZWVDZZMkNZM19QbUstT2JfUjBMUk1wVS1TVldnenVIbG91QVNxaE80UDZfaHc1RVV2RmJIcTNVTFZyNnBWV2pOV3NTMlVhc3B4TnktQ2xQTzU2MEFsOVBhZ1dpU0NfWTRkazBLUmR1ZQ?oc=5",
+          "published": "2026-12-14T02:40:11+00:00"
+        },
+        {
+          "title": "AI 거품 꺼지면 한국 직격탄 2027년 세계 경제 예상 시나리오 - 아주경제",
+          "source": "Google 뉴스 (세계 경제)",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlNm5BVU45dTNPTEhWU00zN25LSVZnd2g2NEZkSnlTMlNPeHczSVIzdTVIRXJfOWNJOER4TTVMTEhGNUFaeENaOE03Zm9Mc1VyQmZyT2llSDJjZ9IBWEFVX3lxTE1rQU42V0dzblUtWkZGMkxLVWhVLWM3d0VTSmYtWUhSNlVNNUxnQXdmUEZuY0J3SkdzZXltMHktRGZrWmI3S3RzcHFsQkdfTlpvLTBLRDI4UFc?oc=5",
+          "published": "2026-12-14T01:43:21+00:00"
+        },
+        {
+          "title": "AI 거품 붕괴 땐 한국 성장률도 직격탄 … 블룸버그 \"2027년 세계경제 8대 위험\" - 뉴데일리",
+          "source": "Google 뉴스 (세계 경제)",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSXlnd25QNDhGTU44UlBLUG5KZDNZM0RLVGVSeE5DTjg4bzNmbU1zeGMwNWp5c0hfRldMdGxsT05HQWN4Rkt5RUJyWEhQb1RBMjhfTlZEZmNMcWVwS2pBX3NRTDVEeHRDTDVOME5CTFJtc2EtQkJ1RTRyM1ZxT3RoX9IBgAFBVV95cUxQSXlnd25QNDhGTU44UlBLUG5KZDNZM0RLVGVSeE5DTjg4bzNmbU1zeGMwNWp5c0hfRldMdGxsT05HQWN4Rkt5RUJyWEhQb1RBMjhfTlZEZmNMcWVwS2pBX3NRTDVEeHRDTDVOME5CTFJtc2EtQkJ1RTRyM1ZxT3RoXw?oc=5",
+          "published": "2026-12-14T01:32:04+00:00"
+        },
+        {
+          "title": "블룸버그, 2027년 세계경제 8대 리스크…AI·대만 충격에 한국 취약 - 아시아투데이",
+          "source": "Google 뉴스 (세계 경제)",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZSlhQUENwY09BcjVkRFZzWEdJOXA0Sk5rS3FuUFdJc0VXMm9wb05YdjRMSUpkdFk2TzBiWTlvUnRmcWJ6c3Z0cUdGMWp6Y013N3JoSW9QWEp1V2dERV9PNnlvZjNTLXR6WThsamJ3?oc=5",
+          "published": "2026-12-14T00:32:56+00:00"
+        }
+      ]
+    },
+    {
+      "title": "미국-베트남 무역협정 합의…공산품 무관세 적용",
+      "region": "아시아",
+      "sector": "무역",
+      "impact": "긍정",
+      "importance": 4,
+      "what": "미국과 베트남이 양국 간 무역협정을 체결하며 미국산 공산품 관세를 0%로 낮추기로 했습니다.",
+      "why": "베트남은 최고 35%에 달하는 고율 관세를 면하게 되었으며, 보잉기 대규모 주문 등 양국 경제 협력이 확대됩니다.",
+      "effect": "동남아 공급망 재편과 함께 항공·제조업 관련 기업들에게 호재로 작용합니다.",
+      "easy_summary": [
+        "미국과 베트남이 무역 협정을 맺고 미국 제품에 대한 관세를 없애기로 했습니다.",
+        "베트남은 미국의 고율 관세를 피하게 되었고, 미국 비행기를 대량 구매하기로 계약했습니다.",
+        "두 나라 사이의 교역과 인프라 투자가 더욱 활발해질 것으로 보입니다."
+      ],
+      "pro_summary": [
+        "미국 무역대표부(USTR)는 베트남이 미국산 공산품에 대한 관세를 0%로 인하하는 무역협정을 타결했다고 밝혔습니다.",
+        "이번 합의로 베트남은 미국 측이 경고했던 최대 35%의 관세 부과 위험에서 벗어났습니다.",
+        "협정에 맞춰 베트남 항공사가 보잉 777-9 항공기 20대를 주문하는 등 구체적인 상업 계약도 수반되었습니다."
+      ],
+      "why_important": "베트남은 글로벌 공급망 재편에서 중국을 대체하는 핵심 생산 거점으로 부상하고 있습니다. 미국과의 관세 리스크 해소는 동남아 지역의 제조 공급망 안정성을 크게 높여줍니다. 또한 미국 기업들의 동남아 시장 진출과 인프라 투자 확대에 긍정적인 계기가 될 것입니다.",
+      "market_effects": [
+        {
+          "name": "미국 주식",
+          "direction": "up",
+          "reason": "보잉 등 주요 제조 기업의 대형 수주 및 수출 확대 기대감이 반영됩니다."
+        }
+      ],
+      "id": "issue-3",
+      "rank": 3,
+      "articles": [
+        {
+          "title": "US, Vietnam to sign trade deal; zero tariffs on US industrial goods: USTR - TNGlobal",
+          "source": "Google 뉴스 (trade tariffs)",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSlNQQlk1Q3l5eGozZDdRZ0otejR1eklzbjBrYXpZOFRFT2ZJREJzN2w5M3NjRVNvLWp0dXNqQmZaMHhtZFI4MnRPS21tLVFTcG9CbkNHNFNCRmFBbUJTaWtJZFlvd3kya3NBNGlwVnlOd28wMmJfakFuN3dzcGNyWEdiQzJSODJfN0VhUHA1cm1IeTkxY0loM3lfMl9wNzRmTmJRMUZic2FDdw?oc=5",
+          "published": "2026-12-14T07:53:09+00:00"
+        },
+        {
+          "title": "Documents show Vietnamese authorities have approved plans for a $920 million Trump Tower in Hanoi - AP News",
+          "source": "Google 뉴스 비즈니스 (영문)",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWUFiZEpmVHFxVUx5cW5SY3NlMGdwYzNuaTBWX1lzanJwVzlyYjctdTB4b05hWWhycFZWejdWT083Sk9wcDU5S3pFb0RKcG15SjlJT1hkUVA3eHliaVMtajV0S3RvNk51T290Vnd6ZVZ6SU81WC1adEdIRFJtaVNvcDhFaGpQV3JvZjUxWDRB?oc=5",
+          "published": "2026-12-14T06:51:00+00:00"
+        },
+        {
+          "title": "US, Vietnam Set for Trade Deal as Hanoi Aims to Avert 35% Tariff - Bloomberg.com",
+          "source": "Google 뉴스 (trade tariffs)",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZU5SZ3N0M3VpYmM3aFExbGx1Z0J0MEk5OUpvU1JyOG9ZSGdiV2E1WVo0X0V3dm8zTFVrNW81Z3RqaVFEaGM5aEphaDN6bXlSUmFxU1ZlMzlJblViLUV0NFNRWG1GUkJ6SzJlSXRZc0xSUnFtWW05M2hxWUpaZ3lTVWlhLW5jT1RsYlZlNGVVRVN6M1ZBWVFJOGhiYXpkNmZVR0F3bFZuQzByNF9Fb2paMWJHYU5DOG8?oc=5",
+          "published": "2026-12-14T05:06:00+00:00"
+        },
+        {
+          "title": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html",
+          "published": "2026-12-14T03:13:05+00:00"
+        },
+        {
+          "title": "Vietnam to cut tariffs on US industrial goods to zero, US trade chief says - Reuters",
+          "source": "Google 뉴스 (trade tariffs)",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY3Fra2lfZkx4YU5Ub3JwNUIwSDhMXzhFR1dTYkc5cC1tWnBQWUkzcHFxclcyVUt5azhTTXdOdGpJQkpPMXBTLTFiak5HYmlTM1lmanZkSGhaMkxuZHJEaFBHZEUxMTB2bG1PdGJha3YtZ0FVQ2NjSnFYQVdxclFXSG9yMTN3M19UNTdncFV6RzVwUVhEOWZaWnl4WXBqbEZ6MmRHODlsNmFhblFoaUVudDk3WGExd1lrdGRR?oc=5",
+          "published": "2026-12-14T01:18:41+00:00"
+        }
+      ]
+    },
+    {
+      "title": "미국, 한국 기업 대중 반도체 생산 견제 및 엔비디아 통제 강화",
+      "region": "미국",
+      "sector": "무역",
+      "impact": "부정",
+      "importance": 4,
+      "what": "미국 무역대표부가 한국 기업의 중국 내 반도체 생산 확대를 지적하고, 미 의회는 엔비디아 AI 칩의 대중 유출 규제를 추진 중입니다.",
+      "why": "첨단 기술 부문에서 대중국 제재망을 더욱 촘촘히 옥죄려는 미국의 통상 기조가 강화되고 있습니다.",
+      "effect": "중국 내 생산 공장을 보유한 국내 반도체 업체들의 규제 리스크와 경영 부담이 커질 수 있습니다.",
+      "easy_summary": [
+        "미국 정부가 한국 반도체 회사들이 중국에서 제품을 계속 만드는 것을 비판했습니다.",
+        "동시에 미 의회는 엔비디아의 최첨단 AI 칩이 중국으로 몰래 들어가지 못하게 법을 만들고 있습니다.",
+        "미국과 중국 사이의 기술 전쟁 때문에 우리 반도체 기업들의 고민이 깊어지고 있습니다."
+      ],
+      "pro_summary": [
+        "제이미슨 그리어 미국 무역대표부(USTR) 대표는 한국 기업들의 중국 내 생산능력 확대를 지적하며 바이든 행정부의 대중 통제 미흡을 질타했습니다.",
+        "미국 의회는 엔비디아 등 첨단 AI 반도체가 중국으로 밀수되는 것을 방지하기 위한 추적 기술 법안을 발의했습니다.",
+        "미국의 대중 기술 통제 기조가 전방위로 강화됨에 따라 국내 반도체 기업들의 공급망 관리가 시험대에 올랐습니다."
+      ],
+      "why_important": "한국 반도체 기업들은 중국에 대규모 생산 시설을 운영하고 있어 미국 정책 변화에 매우 취약합니다. 미국의 통제 수준이 계속 높아지면 신규 장비 도입 및 공장 운영에 차질이 발생할 수 있습니다. 이는 한국 첨단 산업의 대외 불확실성을 가중시키는 요인입니다.",
+      "market_effects": [
+        {
+          "name": "한국 주식",
+          "direction": "down",
+          "reason": "국내 반도체 대표주들의 대중국 사업 리스크 확대로 투심에 부담을 줍니다."
+        }
+      ],
+      "id": "issue-4",
+      "rank": 4,
+      "articles": [
+        {
+          "title": "\"韓반도체 中생산 바이든이 방치\"",
+          "source": "매일경제",
+          "link": "https://www.mk.co.kr/news/economy/12233866",
+          "published": "2026-12-14T08:28:27+00:00"
+        },
+        {
+          "title": "Lawmakers Push a Novel High-Tech Fix to Keep Nvidia’s AI Chips Out of China - Inc.com",
+          "source": "Google 뉴스 비즈니스 (영문)",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcEVHdU5xNTJhcldqOXBkN3VtMWRENDFCLWNGNGhnb3JDRUtqeGtXREpTSTdmU0FqS3YzSVIwaEhlNGQ4WXVDd01jaHJacXN4SGtjUXdlS3VJaWxwXzRYemVVZXBDNC1ReC1CSTBOR2cwVm1KTnV5dXFOYlJlNGxhbmQ3eHJ3MXNDaFBXelZBb1ZsN1BJd1Fyc1JNZS05UEtHenBod0tyWUFQbWZSRzdWNmNKM1hWXzA?oc=5",
+          "published": "2026-12-14T04:59:20+00:00"
+        },
+        {
+          "title": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
+          "source": "NYT Business",
+          "link": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
+          "published": "2026-12-14T03:06:06+00:00"
+        }
+      ]
+    },
+    {
+      "title": "일본 단관지수 35년래 최고…BOJ 금리 인상 전망 고조",
+      "region": "일본",
+      "sector": "금리",
+      "impact": "중립",
+      "importance": 4,
+      "what": "일본은행(BOJ)의 단관지수 조사 결과 기업 체감경기가 35년 만에 가장 낙관적인 수준을 나타냈습니다.",
+      "why": "기업 경기 회복세가 확인됨에 따라 일본은행이 추가 기준금리 인상에 나설 명분이 강화되었습니다.",
+      "effect": "엔화 가치 변동 및 엔 캐리 트레이드 청산 우려 등으로 금융시장에 영향을 줄 수 있습니다.",
+      "easy_summary": [
+        "일본 대기업들이 느끼는 경기가 35년 만에 가장 좋아진 것으로 조사됐습니다.",
+        "경기가 좋아지면서 일본 중앙은행이 기준금리를 더 올릴 가능성이 매우 높아졌습니다.",
+        "금리가 오르더라도 엔화 약세가 바로 끝날지는 의견이 엇갈리고 있습니다."
+      ],
+      "pro_summary": [
+        "일본은행의 4분기 단관지수(Tankan)에서 제조업 및 대기업의 업황 판단지수가 35년 만에 최고치를 기록했습니다.",
+        "기업들의 경기 낙관론이 지속됨에 따라 시장에서는 일본은행의 추가 기준금리 인상이 임박했다는 분석이 힘을 얻고 있습니다.",
+        "다만 미국과의 금리 차이 등으로 인해 금리 인상이 즉각적인 엔화 강세로 이어지기 어렵다는 관측도 제시되고 있습니다."
+      ],
+      "why_important": "일본의 초저금리 정책 종료 및 추가 금리 인상은 글로벌 자금 흐름을 바꾸는 중요한 변수입니다. 엔화 가치 향방과 엔 캐리 트레이드 자금의 회수 여부는 글로벌 증시와 환율 시장 전반에 폭넓은 영향을 미칩니다. 경기 회복과 통화정책 정상화 흐름을 주시해야 합니다.",
+      "market_effects": [
+        {
+          "name": "환율",
+          "direction": "flat",
+          "reason": "금리 인상 전망에도 불구하고 글로벌 강달러 기조와 맞물려 엔화 향방은 관망세입니다."
+        }
+      ],
+      "id": "issue-5",
+      "rank": 5,
+      "articles": [
+        {
+          "title": "USD/JPY Weekly Outlook: BOJ Hike No Guarantee of Yen Strength - Investing.com Canada",
+          "source": "Google 뉴스 (Japan economy)",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOclUyaFh5bWUyaTZITk5HdzJCanVUb3ZZbHFITzRka0Fkakc1MlNkSnRYVVdLaDdUR09DcjhCX1ZocHpvbllTdHUzLXZFSWdINDdNMk81aE1hdTRnS3puS3VOc3VuVzNlYmRhX1NydmpoOS1nRktuMGRMQjVjZzFKcmYyNGRxaXlUblJWNXVjSWRlRE81WmxsT1p3UUlHUzBtUkNTMW5R?oc=5",
+          "published": "2026-12-14T07:24:28+00:00"
+        },
+        {
+          "title": "\"내년에 100엔당 700원대 갈 수도\" 日 금리 올려도 엔저 안 꺾인다는데 - 파이낸셜뉴스",
+          "source": "Google 뉴스 (환율·금리)",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PNHVfb25IWHhYeU14N0pnUVpQZFFzOWl5SzZ6MVZuOGdlUUxiaHpFUmh2Zndzdy1JY2RCSk1Qa3ZWUzctUXU0N3Q3TWxxSy13OTJmVnBleDFIZw?oc=5",
+          "published": "2026-12-14T04:31:06+00:00"
+        },
+        {
+          "title": "Japan Big Makers’ Sentiment Improves for 7th Straight Quarter - jiji press",
+          "source": "Google 뉴스 (Japan economy)",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9vWlNTeFN0RlpvZ0hxLV9HVXp3eUotWDBBTExEREFqajhsTldvNXFuYUh6WkhEei1QUENtQ2pCem1OTnBZT0VwUWpKRlRGd1MwSUJxSExtbXpNcFFjWUE2UjBR?oc=5",
+          "published": "2026-12-14T04:15:49+00:00"
+        },
+        {
+          "title": "Japan Inc reports most bullish sentiment in three decades - Financial Times",
+          "source": "Google 뉴스 비즈니스 (영문)",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMEhENlZBYkpnZkQ1NTg5MFptN3daR0taVTBoRm5OM0hTenllc2gwMnhyWlFFM3U1ZHJUck1NSDAtS0ZtcEowRXFVMS1GVS1VTmJOOVNnUVNwWU05Qk54b0dieXBQQ1lTS3FGSjBBdXhxMXlJcUg0VmpvcGxFdUEyUU5HbU4?oc=5",
+          "published": "2026-12-14T02:50:56+00:00"
+        },
+        {
+          "title": "Japan business mood hits 35-year high, cementing case for higher BOJ rates - Charlotte Observer",
+          "source": "Google 뉴스 (central bank rates)",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOY0RNZXFRV3R4aU1MRWZaVV9KeHZJMC00clVwaGJrVDNSSG9yVTJVd3NiaWVGTDRDQ0wtc3VsSngzdVZTbnZLMU1MQlZhczdYelkzY2ZkTnpZNF84U1pFY2RkQ2JRajJCdF94QXNqOWI2OTFuWlhQTm05M2dQckRKM1hMQThhY092dmc?oc=5",
+          "published": "2026-12-14T02:29:04+00:00"
+        },
+        {
+          "title": "Bank of Japan finds in 'tankan' report that businesses are optimistic about the economy - ABC News - Breaking News, Latest News and Videos",
+          "source": "Google 뉴스 (Japan economy)",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU1RvM0t1YjNMNDN0Y2sxMDQ1eWk1cGQtZGJPUUJnQzVSTUpOSklyS3I5LXJrOUFOaXJuaGxNZHNIakVHZ2ZOMjJTd3dEN1AxUGhsUWRJYWYweThyRzRhMnZ0Rjd0cm53RzlOUnlPM2VWODFHczhUQkJnMlhpaElHM1ppcGxmRnlzN1d3UDgtb0NmWmhoSVZyQXhLN3JMaVpQQVBITUVNelRmY0stNVplQmhBWGPSAboBQVVfeXFMT0F4ZWZuYTdhQUVyYnNraWgzaEVMS255dHRydVB0amhWVUV5dldpU0lmSTluYlZpS2xHOURwY04wY3NpQ25OalQ2MzZzLU52M3VMTURqMFQ1N0MteFJFbG9LM1dsVThhT2MwZnVlVHJoXzVab1Rjc1dIUFNxdnlTUy02eXY5b2gtb2VjWmJSVWxHNnpVbzFWam1Qa2NjYTZrOU9MN3ZwcHRDSFNGWFN6R0FTQ3RCUl9DcGp3?oc=5",
+          "published": "2026-12-14T02:15:57+00:00"
+        },
+        {
+          "title": "“19년 만의 엔저라는데 엔화 환전값은 왜 올랐을까 - 비즈한국",
+          "source": "Google 뉴스 (환율·금리)",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE92T1loUmwzeDhKLVI3Ry1LMG5ma0RxV2tsM0F0TGphVEJwcVVuTzBKeWIxN1I1XzhZOW1oVEs4WEpzcnpNdmg3WXI1d003NXFiNlNfV3lmR29PSEFwSnllTDJwY0gwcExpUXgwUDB2WXZDdw?oc=5",
+          "published": "2026-12-14T02:14:10+00:00"
+        },
+        {
+          "title": "Japanese Yen flatlines after BoJ’s quarterly Tankan business survey - www.tmgm.com",
+          "source": "Google 뉴스 (Japan economy)",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWEk0UFJtTWJOU0NvdzdCRWNpcVVtYTFDWGR6MlgzLWR0anc0ZWZha21yUzR6enVlcHJpUXF6X0hZa3JmcnNQY1BrNTQyS21MZjhabmpPdy1DbzdidDktbUNsc3RqWmowUzBIRWJvTjU1UDdYNXp3WkM2Y1VQeEdOSEJQSjM2V1hCclVoOHM3ODZZNVIxck80UGFaekNOMU5CSGVLZkxyNDZqN0pMWnFiNW1PTm1FdGVZVEJZZ1ZldWU3SGFwYjlFUUgxVm1YRU8w?oc=5",
+          "published": "2026-12-14T01:19:46+00:00"
+        },
+        {
+          "title": "엔화, 美 금리인상 계속 관측에 1달러=161엔대 중반 하락 출발 - 뉴시스",
+          "source": "Google 뉴스 (환율·금리)",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NalhNMGFHaWg4UjRva01DVTV3VWVtSFdCcVNDekNWTHJOWlZoZ25BZ1pSbEJ4clRKMVkzVEZ4YnZmeVJNc2FrMjZJWVlkdXVsdE1XQlpkWDNfYVpiS21Bd9IBeEFVX3lxTE5obWtkaDBKNXNaX3haM3MtZFU3Qk92YnZiS2Nyd2tyV3A4Z09xcHdMZzhQQl9admxXdzBNaWk4S2s2NmwwUTNmbldXaEQ1UVhzZjh2WGEwZDZXaWc2VmFVcExRN2V1ZU53bHVvWVRIVW12NzRXSFhHVg?oc=5",
+          "published": "2026-12-14T01:05:34+00:00"
+        }
+      ]
+    },
+    {
+      "title": "ECB·BOE 등 주요국 중앙은행 추가 금리 인상 기조 확산",
+      "region": "유럽",
+      "sector": "금리",
+      "impact": "부정",
+      "importance": 4,
+      "what": "유럽중앙은행(ECB)과 영란은행(BOE) 등 주요국 중앙은행들이 미 연준을 따라 금리 인상을 이어갈 것으로 예상됩니다.",
+      "why": "인플레이션 압력이 완전히 해소되지 않은 상황에서 매파적 통화정책이 지속될 가능성이 커졌습니다.",
+      "effect": "글로벌 통화 긴축으로 인한 자금 조달 비용 증가 및 유동성 축소가 지속될 수 있습니다.",
+      "easy_summary": [
+        "유럽과 영국의 중앙은행들이 미국처럼 기준금리를 계속 올릴 준비를 하고 있습니다.",
+        "물가가 완전히 잡히지 않아 대출 이자 부담이 커지는 정책을 당분간 유지할 것으로 보입니다.",
+        "세계적으로 금리가 올라가면서 경제 성장이 둔화될 수 있다는 걱정이 나옵니다."
+      ],
+      "pro_summary": [
+        "유럽중앙은행(ECB)과 영란은행(BOE)이 미국 연준의 긴축 기조에 맞춰 추가 기준금리 인상을 단행할 것으로 전망됩니다.",
+        "지속되는 인플레이션 위험과 중동 지평학적 리스크 등이 통화 당국의 매파적 입장을 지지하고 있습니다.",
+        "글로벌 중앙은행들의 동반 금리 인상 기조는 세계 경제의 연착륙 가능성에 상방 리스크를 더하고 있습니다."
+      ],
+      "why_important": "세계 주요국들의 재긴축 기조는 자산 시장의 유동성을 위축시키고 기업과 가계의 이자 부담을 높입니다. 특히 경제 기초체력이 약한 국가나 고부채 가계·기업에 큰 타격을 줄 수 있습니다. 주요 통화당국의 금리 결정은 당분간 글로벌 금융시장의 핵심 변수로 작용할 것입니다.",
+      "market_effects": [
+        {
+          "name": "달러 가치",
+          "direction": "up",
+          "reason": "글로벌 금리 인상 기조와 안전자산 선호심리가 달러 강세를 지속시킵니다."
+        }
+      ],
+      "id": "issue-6",
+      "rank": 6,
+      "articles": [
+        {
+          "title": "ECB And BOE Expected to Match Fed’s Hike, But Not Its Guidance - WSJ",
+          "source": "Google 뉴스 (central bank rates)",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdzNNdWI5ZlVZYTFHLVFkeXF2TUJETkxtWjkwdUdaTEZRX3ozbGZYUHk5aHQ0UlVWdFNEUDNIdnFxQ0VnNGJMaE52eGFRbEU0T2xiSE41d3lkRTJSQlZuZTJuV0h0bjBaN2dtekZuZ21xNVRtSF9CYXU3amF6V2xlTUo3ZzJZX1liVXFtYlpjSFVtMGNGZGplMEVnOWxEajQyYm1VWTF6V213d0RsTnc?oc=5",
+          "published": "2026-12-14T07:20:00+00:00"
+        },
+        {
+          "title": "Only one more to go? Five questions for the ECB - Yahoo Finance",
+          "source": "Google 뉴스 (central bank rates)",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOakJ5ZjFZd1JSNnVqZ3pTSXo5eWU3WEU4cW5uNFAzb21sYWhaeEtGd2llNUhNZk9OemFMMktoYW4temF4Zzhfc1dTVXNBWnQ5SnZKS3ZKQWp6ejdqcmJVOVUyRzkzZVdLR2NUNkR5QUx2N0U5V20tdFJucUV5cjVHUlh5NDZaeXlvT05QblBJVDFQSzBIdG5TOQ?oc=5",
+          "published": "2026-12-14T07:09:00+00:00"
+        },
+        {
+          "title": "Bank of England set to raise rates again to tackle Iran war inflation risks - Durham Herald Sun",
+          "source": "Google 뉴스 (central bank rates)",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zcXFtNXBmVjRINDRGak9fSy11MXFFbUNycF9kaDA0QmdMN3RyQXRxLS12MnBrdUt2NmlrcUItaFRsa29Xd1VPckJYdHNpUTRNLVZLcjV2ZTZaX0E2Z0VxTV9BY1p0LWhCdDkxRURsdFljak5ucWo3cEhtN3d5MkE?oc=5",
+          "published": "2026-12-14T07:03:02+00:00"
+        },
+        {
+          "title": "피치 \"韓·美 모두 내년 상반기 두 차례 금리 인상\" - 연합인포맥스",
+          "source": "Google 뉴스 경제 (한국어)",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1uRWJKSjhwWHNRaThGYW5PT3c4VHljY1B5SHcyd2JPbW1LdW91cUQ1UHJ4S0dmMGE5TldKNnlhaW5kSVdDUlpxRFJuWFBmUE5wM2s0a3lZQlBQMnJscExaUVk5d2hYRXJnX2Zodkp1WVg?oc=5",
+          "published": "2026-12-14T07:02:34+00:00"
+        },
+        {
+          "title": "ECB Rate Decision: What to Expect on Dec. 17 - Morningstar",
+          "source": "Google 뉴스 (central bank rates)",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOHZoaWowOEZYWjFVS09XRkhmTzBmNmhMT2ZwMTl5U1RjQnpIN0dUcEhzZW1NeVVxQjJ4WmdMczRManRXUnFzdUxjSnNNT1R0YjduSExVZ19SQUwxODFUMzNQaER4VmpQZEJRSVFla3VDeDZ1RTItQ0Q2Q2hQUkl2R1lQYU9rRHZC?oc=5",
+          "published": "2026-12-14T06:00:00+00:00"
+        },
+        {
+          "title": "美 이어 英·유로존·日도 금리 인상 전망…글로벌 재긴축 확산 - 프라임경제",
+          "source": "Google 뉴스 (한국은행·기준금리)",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4clE1bGVhQXI1TzU2eGJ5TUxKY1RyRHVFN0JWbmNON3oyUkw4aG1TeXFzN3U4eGQ3ZVMySXdWSW1USnlzeDZVS2oyMHh2X3JmMHZER2JnM1A2TDRrRV9jT21xV0VJdw?oc=5",
+          "published": "2026-12-14T05:55:24+00:00"
+        },
+        {
+          "title": "Dollar advances as traders await slew of key central bank decisions - Reuters",
+          "source": "Google 뉴스 (central bank rates)",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM1ZuUGYwSEtEc3d3RUtreXp1YmpsSEZWYzUxT0p2azQ2Sm5PVWdZR3pPUmlOR3ZZMVJORGF4N3BfZXBQTWVrRmo3Zk1xeEVYQTF1WTlzTTA5WXFSYzdpLU9xUnJLTXVSUWlaUF9ObHZwVlZndm9LTDlXTmFrTlVuS1o0X3dscGZ1OEk5c1NPRHVuT29qN1ZFT1dUNkx2VkVaT1ZEOTd4SGdEdlE?oc=5",
+          "published": "2026-12-14T05:54:28+00:00"
+        },
+        {
+          "title": "Bank of England Rhetoric Fuels Expectation of Back-to-Back Hikes - Bloomberg.com",
+          "source": "Google 뉴스 (central bank rates)",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTi1yekFXWWk1SEVNbnRyUVRlekpEVVVlYzdBaUNWalNBQldULWFJMVdISTB1bUV3X1ZzUUNJQkd1bExzVzJPcHZQRFhiOVRBUlU5ZFc5V05kVXVqdHpzdy1GRXN5WmJGUDMwR2owQkFmemhyLWJ6NDY3RlBfRE1tTlF1RDljbjBGQ3U0ZEVNS0xjTFFqejVTRkFybVdITTB3VGVJY21EVHFteWNv?oc=5",
+          "published": "2026-12-14T05:00:00+00:00"
+        },
+        {
+          "title": "Fed’s Goolsbee Says Inflation Is ‘At Best Stalled Out’ - Moomoo",
+          "source": "Google 뉴스 (central bank rates)",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNXNUZHNrX1FHTmJXRW96NWhuUXQxeTRuMzRQM19JRUgzS2lRSG9IRk9yZHhKRTRVR0k3REFmTzFXanBCVTFiZjVScXBPcVFNT1hrZ2F4X0hIaUxmakp5emdFLW43R05QbVdpZjR3My13UHBBQWhzODEtTVh3RlRFdURtUDRsUjh2ZHNpRGo3SFBWdml0LWR0cXRobkk2dw?oc=5",
+          "published": "2026-12-14T03:16:57+00:00"
+        },
+        {
+          "title": "ECB Set to Raise Rates for Third Time to 2.75% as Inflation Persists - BigGo Finance",
+          "source": "Google 뉴스 (Europe economy)",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpckF6dUc1Z3hlUDdsZ3JxRlJjNlFiQjJ4NTlIXzEtc0pmYTh1czJSLW9nZTQtSGFsZTMzc0plRjR3QU1lYjNsRE9Gc2kyTXo5SlhLeVl2OGVNQmtzZ2Z2bHdDMkRfdDExZTJabzEtbkZ6MEdtRmc?oc=5",
+          "published": "2026-12-14T00:36:00+00:00"
+        }
+      ]
+    },
+    {
+      "title": "후티 반군 중동 공격 우려로 국제유가 반등",
+      "region": "중동",
+      "sector": "에너지",
+      "impact": "부정",
+      "importance": 3,
+      "what": "후티 반군의 사우디 및 중동 석유 시설 위협 소식에 국제유가가 4개월 만의 최저치에서 반등했습니다.",
+      "why": "중동 지역의 지정학적 불안이 재점화되면서 원유 공급 차질 우려가 다시 제기되었습니다.",
+      "effect": "원유 수입국들의 물가 상승 압력과 에너지 공급망 불안을 자극합니다.",
+      "easy_summary": [
+        "중동 후티 반군이 석유 시설을 공격할 수 있다는 소식에 기름값이 다시 올랐습니다.",
+        "최근 4개월 만에 가장 낮았던 유가가 중동 불안으로 상승세로 돌아섰습니다.",
+        "기름값이 오르면 전 세계 물가 안정에도 차질이 생길 수 있습니다."
+      ],
+      "pro_summary": [
+        "WTI 유가가 0.78% 상승한 77.80달러를 기록하는 등 국제유가가 반등 흐름을 보였습니다.",
+        "후티 반군의 사우디아라비아 석유 인프라 공격 위협 보고서가 나오며 원유 공급 안정성에 의문이 제기되었습니다.",
+        "지정학적 리스크 재발은 유가 하락을 제한하고 에너지 시장의 변동성을 지속시키는 요인입니다."
+      ],
+      "why_important": "유가 상승은 원자재 가격과 수송비용을 올려 글로벌 물가 안정화 노력을 저해합니다. 원유 의존도가 높은 한국과 같은 국가에는 무역수지와 물가에 동시 부담으로 작용합니다. 중동 정세의 변화는 원유 수급과 인플레이션 향방에 직결됩니다.",
+      "market_effects": [
+        {
+          "name": "유가",
+          "direction": "up",
+          "reason": "중동 지역 지정학적 리스크로 원유 공급 차질 불안이 확대됩니다."
+        }
+      ],
+      "id": "issue-7",
+      "rank": 7,
+      "articles": [
+        {
+          "title": "Energy Aspects Says Oil Market 'Precariously Balanced' - Bloomberg.com",
+          "source": "Google 뉴스 (oil prices)",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSjlWUXFoR2MzR0Ryb2NCNUxfZDItYjlhTllkR3B3bVpZM2FVczhQT2t1cUpybVNzQXJtMWZlMlc3OUdia1BiOElCa3RJazYzVnJ5ODJ2N21jbzNRZEJsLTBEXzlKX0NHLUszSHpDVU54VlY5TlVpdF91U21JWXpHM1RZQzRBWnU5QW9ubmFWc2RRd3dmQU9kcDByUmRRT3VzWnV1OUJ5NFVWZlZRQXh6ajBBMlM5aWdvZzJFT0tWUXNManVERklZ?oc=5",
+          "published": "2026-12-14T08:17:42+00:00"
+        },
+        {
+          "title": "Oil prices rise as Houthi threats revive Middle East supply concerns - Anadolu Ajansı",
+          "source": "Google 뉴스 (oil prices)",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTWVnMlZVc2Nkc1g0bmNmMUdlOG05d2ZSSTdBYWJkTk9famQ5ajdCS1ZpdzVqVW5HcldwTVk1R2V6MXgzQk9tblpvMVV6TGRkOGxmMVN5ZWhhemx4eER6cFdnNzhadTk2WXpxNzNPaWh5d0VCVHN6SjZSZkMyTkQ2bUtLNFUyMVF5UlJRWlFfdm52eTlpd0hMMURVdGs2SXpuVENZY1VqaW5pNTkzVTc0?oc=5",
+          "published": "2026-12-14T08:06:52+00:00"
+        },
+        {
+          "title": "Oil prices rise after falling on Friday - Mehr News Agency",
+          "source": "Google 뉴스 (oil prices)",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ0VSaVR2c2Nqa1dYVW1IUHlOOVJQTXhqajQ2cWVHMDd2VmFmUTVsTW16TVNnVEZhRDJVNXpZSE1oWlExS2FNc1M4SXVrNEZXQUR4WTJQNWhhRlpNZG5tcTduNk9iZ1NhWHpGYjVUazkyZHRLS3JjSm15NGxnUG1lMw?oc=5",
+          "published": "2026-12-14T07:51:00+00:00"
+        },
+        {
+          "title": "Oil Prices Rise after Hitting Four-Month Low - Fana News -",
+          "source": "Google 뉴스 (oil prices)",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbXg5OE9DT2QxOUctOFZmTnU1R0dxS1JacDJDdFNHLUg0ZHJzZDliM2VEQUNBbjdQSHBqS2NIX0ZhNzk3Qm93bnlqRWJFYXZqcGpzVU9objd6cWw1Z2FnaWVzTlUwdEN5RHBTTmhTVkhMLW1FNjl6cF9jZ2c2SDhkLUtVY1FHeVg2Q1E?oc=5",
+          "published": "2026-12-14T06:40:45+00:00"
+        },
+        {
+          "title": "Oil prices rebound after reports of Houthi attacks on Saudi Arabia - Crypto Briefing",
+          "source": "Google 뉴스 (oil prices)",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMUNNdXlkZlFxMXFuU0dWTERJQk9XODhKdnBhb3FFZ1RUV1NPc29CenNJNTVfcEMwLUZMOWhvUlVxdExVTTNBYjVGbmg1WlcxWU5sYjE3RERqeHU2RWtOSjZsVkhxNlVkN0pzMTFhYk1MTy1zdXhmaklNUVJzaVZFOFh0RXhfcVRvUWVKT2U0bmwyV2NIWllyWHpn?oc=5",
+          "published": "2026-12-14T06:06:10+00:00"
+        },
+        {
+          "title": "Oil Prices Rebound After Reports of Houthi Attacks on Saudi Arabia - Crude Oil Prices Today | OilPrice.com",
+          "source": "Google 뉴스 (oil prices)",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPN0h0TjRvb3RqYXFFS2lxSlpUUTJ1NEl2T3JwRE41YnRDdmluampHQTVwRkVqMmpKa293bGZFR3RCMTVZcGZseldVMXc3SS1xN3dKUHhLc084cFBHZWNULUVUODdKNzVFNFpJSlFqd01WSGdLcjYwSXp2VWxhVE9YZk1wbkJwdmJBYmJocnBEZGd3a3c2R29SZ1dTcDVfaGJWaURyRHFlSzg4SkVlczhnQWhPcUtyNng4b3JPRUtHUdIBxAFBVV95cUxNSF9icHc1dGwtRVNlWGFRX09qTDdBQm91WWk4enM3MVBuTFlFR1ZuSG1xeU8zd25YQXJhVFZsbUM4RDAzdXl3VnVMeVpOTFYtU2tkVExKUzV0OGdad1BZN0hUaDVVMnB0RU9jMlZJd0tUcFh4MExHeEFMVWxxVC16VlE1SmFFT2NuRzFIWFhldmx2VDNvNlR0NUo3MUZtNngtZHUzT2tESUo1d0dEOEFrVWRYNHJmM3NMU1o5N08wT3RTb2JV?oc=5",
+          "published": "2026-12-14T05:50:00+00:00"
+        },
+        {
+          "title": "Oil rebounds from four-month lows on fear of more Houthi attacks - Reuters",
+          "source": "Google 뉴스 (oil prices)",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFlmTG1pZkViOENRS1BubGd1S1d2RkRFNm5sbFdYRTdhSVI1Q0RwbHJ1SkZVUGJ4T1luZnFVbkdoWUMtdXdIR3kxbndIM1dPMjd3MjFQOFR2LXpBUFRMekFqckxGNUNydGZtRkFrVW1DNHplbHJvOHZGU2VWREtwZDBzY2ZQT2pSdnBmY3JUTWcwQThIZTE4Z0l1WXAyWnBDMkRlZzlrZ3A?oc=5",
+          "published": "2026-12-14T04:27:40+00:00"
+        }
+      ]
+    },
+    {
+      "title": "코스피, 미 기술주 반등 및 저가 매수로 1.32% 상승 마감",
+      "region": "한국",
+      "sector": "증시",
+      "impact": "긍정",
+      "importance": 3,
+      "what": "코스피가 뉴욕증시 기술주 반등에 힘입어 전일 급락세를 극복하고 5,131.24로 상승 마감했습니다.",
+      "why": "외국인의 매도세에도 불구하고 저가 매수세와 반도체 대형주 회복이 지수 상승을 견인했습니다.",
+      "effect": "국내 투자심리 개선 및 증시 하방 지지력을 확인하는 계기가 되었습니다.",
+      "easy_summary": [
+        "우리나라 코스피 지수가 하루 만에 반등해 5,131선으로 올라왔습니다.",
+        "미국 뉴욕 증시의 반도체·기술 주식이 오른 영향과 저렴해진 주식을 사려는 매수세가 작용했습니다.",
+        "하락 폭을 일부 줄이긴 했지만 시장은 여전히 향후 금리와 반도체 실적에 주목하고 있습니다."
+      ],
+      "pro_summary": [
+        "코스피 지수는 전 거래일 대비 1.32% 오른 5,131.24포인트를 기록하며 반등에 성공했습니다.",
+        "SK하이닉스의 자사주 매입과 미 반도체주의 강세가 코스피 반등의 주요 동력으로 작용했습니다.",
+        "장 초반 상승 폭을 일부 반납하긴 했으나 반도체 섹터 중심의 저가 매수 유입이 지수를 지지했습니다."
+      ],
+      "why_important": "국내 증시의 반등은 최근 급락에 따른 불확실성을 일부 완화해 줍니다. 그러나 외국인의 순매도가 이어지는 가운데 연준의 통화정책과 글로벌 반도체 실적 발표가 향후 향방을 결정할 주요 변수로 남아있습니다. 증시 안정성은 국내 자산 시장 전체의 온기에 영향을 줍니다.",
+      "market_effects": [
+        {
+          "name": "한국 주식",
+          "direction": "up",
+          "reason": "기술주 중심의 기술적 반등 및 반도체 호실적이 증시 상승을 자극했습니다."
+        }
+      ],
+      "id": "issue-8",
+      "rank": 8,
+      "articles": [
+        {
+          "title": "코스피 상승폭 축소에 국고채 금리 장기물은 하락(종합)",
+          "source": "연합뉴스 경제",
+          "link": "https://www.yna.co.kr/view/AKR20261214144851008",
+          "published": "2026-12-14T08:02:33+00:00"
+        },
+        {
+          "title": "코스피 상승폭 축소에 국고채 금리 장기물은 하락(종합) - 연합뉴스",
+          "source": "Google 뉴스 (코스피·증시)",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BNUJJY1RFc0IyVG03eUdIMnJfOTVqcFZXUnJYeXk0NlpHUEItUEVaYS1IaDB3bGNMRFpWVzZEbzF3OVl5UlJYYnZPLVc1dE15YWpRRnV1R1kyelE?oc=5",
+          "published": "2026-12-14T08:02:33+00:00"
+        },
+        {
+          "title": "코스피, 급락 하루 만에 1.32% 반등…5131.24 마감 - 굿모닝경제",
+          "source": "Google 뉴스 (코스피·증시)",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUdk5GTFdldzdQMXY1eTExQzJzZXIzX3JiR01JZnRySDhXX1lSRnMwVHpMalQ4elAxM3dsZC1kb2JFRm03S3pfd2RuS2pWVzB3cjltLW9UYWNRdUF2cU5mOTRpWXU5WHhBWm1qeA?oc=5",
+          "published": "2026-12-14T07:43:48+00:00"
+        },
+        {
+          "title": "국내 증시 동반 상승…코스피 5130선·코스닥 730선 회복 - 대전일보",
+          "source": "Google 뉴스 (코스피·증시)",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41Q0V6VjV2WHNwS0JCUWh6VE5hcXNDV0RnZl9KamVfV01RUXBZc1dNb3QxQTVjMXFOa1p3TjFNQVNsSjlEY3kwODNZWGcyR0FDRFVyeHNKTVVfZ3Z1bWhRZ0xhTXI0WE91cE9qUHVxNA?oc=5",
+          "published": "2026-12-14T07:24:00+00:00"
+        },
+        {
+          "title": "[증시-마감] 하이닉스 자사주 매입 막바지…코스피 1.3% 상승 - 연합인포맥스",
+          "source": "Google 뉴스 (코스피·증시)",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tcWVlZXNvTUVFUWZ6QVlzOFctZjVsR0ZuYnVDWlFNZGNNSjJoYWRWZFI4QXpwd1p6UlZYUWZVZWdFSjdXc1R3anI2TkRTUllJeS1IQzMtN3h3LWpYdjJQSHZab0hzUnhaLW92bHU3Uk0?oc=5",
+          "published": "2026-12-14T07:04:05+00:00"
+        },
+        {
+          "title": "[증시 레이더] 코스피 1.32% 반등⋯美 기술주 회복·유가 급락에 5,130선 - 포커스온경제",
+          "source": "Google 뉴스 (코스피·증시)",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WRzk4c0RqaGZhRjlIWThONVl4eGpHZ3A4NktIYnIwY01CZGxVb0xHTDJoazAyWVpPRi1kNFNHcUVKMmpPcU1oVWJMb1Z5MV9HZTc1dW0zaElLS29icE5r?oc=5",
+          "published": "2026-12-14T06:54:00+00:00"
+        },
+        {
+          "title": "속보 코스피, 1.32% 오른 5,131선 마감 - YTN",
+          "source": "Google 뉴스 경제 (한국어)",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CeDBrWFZZRkJzRnZKVEwzMkx0M056T0ZXNG1LYkNFM2pBQXI4QUlCeXByOHJJbnU2dG9XN3pmMEJZMGNJSWloOWVtNjhObXZmYnoxc3YwakdUS2lMSUE?oc=5",
+          "published": "2026-12-14T06:38:00+00:00"
+        },
+        {
+          "title": "[오늘의증시] 12월14일 코스피 코스닥 - 뉴스1",
+          "source": "Google 뉴스 (코스피·증시)",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE42R2NTTlNPTG5RSS1ReDZraG9KZmtkUU9MVnljblYwaDN5a2lYNzRnSWE0YU9TS3FYMWhtVFhFVUpLWjF3Vks0ek91VQ?oc=5",
+          "published": "2026-12-14T06:37:50+00:00"
+        },
+        {
+          "title": "[오늘증시] 美 반도체 훈풍에 코스피 반등…마이크론 실적 '분수령' - 오늘경제",
+          "source": "Google 뉴스 (코스피·증시)",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LRloxR01wUWpwcE00Q3dwOFNwM1g5ZHBoUm9JOURacUhKRm9RazB6RXJFVW5LbHJ1dkg5a3ktY2g5ZUJuOUZmd002alRBci1HVDFvZ19jeG0xSGJXWHdUVkpLeDdLelZTZC10SmV4RWpPRWM?oc=5",
+          "published": "2026-12-14T01:36:30+00:00"
+        },
+        {
+          "title": "국내 증시 반등세…코스피 5100·코스닥 720선 회복 - 전남일보|진일보",
+          "source": "Google 뉴스 (코스피·증시)",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CTEtHT3Q0S0VrRFluR0tqLTNjSE8ydUY0b0x4aERpcFBtOUJ0V2xfZVJneVNPVnlsX2ZkV0VXRk9oRUFuLXJlbXduS3dOLVdmdVdsOXJaUTZYdG9NNVJHX1k2NHdyQ2RjVDlCaDRFWQ?oc=5",
+          "published": "2026-12-14T00:38:06+00:00"
+        }
+      ]
+    },
+    {
+      "title": "기업·가계 부실 급증 속 시중은행 대출 규제 강화",
+      "region": "한국",
+      "sector": "부동산",
+      "impact": "부정",
+      "importance": 3,
+      "what": "경기 양극화로 부채 부실이 늘어나는 가운데, 우리은행이 신용대출 한도를 1,000만원으로 한시 축소했습니다.",
+      "why": "금융 당국의 가계대출 총량 관리와 고금리 부메랑으로 인한 부실채권 방지가 원인입니다.",
+      "effect": "개인과 자영업자, 중소기업의 자금 조달 문턱이 대폭 높아질 것으로 보입니다.",
+      "easy_summary": [
+        "경기가 나빠지면서 빚을 갚지 못하는 기업과 개인들이 급증하고 있습니다.",
+        "이에 우리은행은 연말까지 신규 신용대출 한도를 최대 1000만 원으로 크게 줄이기로 했습니다.",
+        "대출받기가 힘들어지면서 돈이 필요한 사람들의 어려움이 더 커질 수 있습니다."
+      ],
+      "pro_summary": [
+        "부도업체 여신이 작년 말 대비 53% 급증하는 등 K자형 경기 양극화에 따른 금융 부실 우려가 심화하고 있습니다.",
+        "우리은행은 금융당국의 가계부채 총량 규제에 대응해 신규 개인신용대출 한도를 연말까지 1,000만 원으로 한시 축소했습니다.",
+        "고금리 장기화와 가계·기업 부채 부실이 맞물리면서 금융권 전반의 대출 문턱이 높아지는 추세입니다."
+      ],
+      "why_important": "은행권의 대출 옥죄기는 한계 자영업자와 서민층의 자금난을 심화시킬 수 있습니다. 특히 연말 자금 수요가 집중되는 시기에 한도 축소는 상업용 부동산 및 가계 소비에 하방 압력을 가합니다. 부실채권 누적 위험을 방지하는 조치이지만 단기 신용 경색 위험을 경계해야 합니다.",
+      "market_effects": [
+        {
+          "name": "한국 주식",
+          "direction": "down",
+          "reason": "대출 규제 및 건전성 우려로 금융주 및 내수주에 부정적 영향이 예상됩니다."
+        }
+      ],
+      "id": "issue-9",
+      "rank": 9,
+      "articles": [
+        {
+          "title": "우리銀 신용대출 한도 1억원→1000만원 축소",
+          "source": "매일경제",
+          "link": "https://www.mk.co.kr/news/economy/12233888",
+          "published": "2026-12-14T08:34:07+00:00"
+        },
+        {
+          "title": "빚으로 연명하다 고금리 부메랑 … 잘나가던 로봇공장 파산 위기",
+          "source": "매일경제",
+          "link": "https://www.mk.co.kr/news/economy/12233884",
+          "published": "2026-12-14T08:34:05+00:00"
+        },
+        {
+          "title": "우리銀, 신용대출 한도 1억→1000만원…연말 대출 옥죄기",
+          "source": "한국경제",
+          "link": "https://www.hankyung.com/article/202612149162i",
+          "published": "2026-12-14T08:21:21+00:00"
+        },
+        {
+          "title": "우리은행, 신규 신용대출 한도 1천만원으로…연말까지 총량 관리",
+          "source": "연합뉴스 경제",
+          "link": "https://www.yna.co.kr/view/AKR20261214151600002",
+          "published": "2026-12-14T08:17:38+00:00"
+        },
+        {
+          "title": "기업 부도여신 반년새 1조·가계부채 8천억 급증 … K자 양극화에 금융 부실 눈덩이",
+          "source": "매일경제",
+          "link": "https://www.mk.co.kr/news/economy/12233754",
+          "published": "2026-12-14T07:25:53+00:00"
+        },
+        {
+          "title": "‘금리인상·규제강화’ 이중고에 내년 주담대 7%대 가나 - 매일일보",
+          "source": "Google 뉴스 (한국은행·기준금리)",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zZVM0ZDVtc1JJR0FsbmJhOUxZTGg1M1A2UVl3Si15cnNxZkZoMjVqRmJQTGlLWmxQYnZ3TjJWbGRDYk1kQkp5ZG5wT1VrWnE2b2VCS3h6Q3lzb3RfN2dHREx1T0c?oc=5",
+          "published": "2026-12-14T05:02:45+00:00"
+        },
+        {
+          "title": "고위험 주담대 규제 강화…은행 대출 문턱 높아진다 - www.thedailyeconomy.kr",
+          "source": "Google 뉴스 (부동산·대출)",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yTHRLUGxmWHhHUHpuVERlbFg0VDJ0OWJ4NlNNbktVc3VZSGJUdW5SZjdFLWdIbnVFR0FNUm1kZ2JFZ3ltSE01Wl9ZOVZKN2o2RU12ZnpSdTNCT3JzTWhBOUM1d0JZcHdwZ0RlRjJRNS0?oc=5",
+          "published": "2026-12-14T03:40:36+00:00"
+        },
+        {
+          "title": "예금·대출 금리 동반 상승… 자산가는 웃음, 차주는 울상 - Chosunbiz",
+          "source": "Google 뉴스 (한국은행·기준금리)",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdmtMVENQRXJFQnBncEJjYTJoazlCd1N0SzkyNnZiNUlYcDFfdVRaRGwxZEh3R3hqVnlhTU5RYjNmeUlJQUtnOF9sWmNFVTdiLTh1R2dyMnRKOTlBX1QzSWNCaTdKekprcmt0YW5OUTctRDJCTFVPTTVVbW9scG9lY9IBlAFBVV95cUxOUUdfV1lMandEZG0tU0FvT1NpbDJMcUdzRUpxak56bjhxT2k5NDBGTUROY0lBODFpclhNdmZwVE5VSFVwa1phVnRTaUFra3ZHNEJ0blg4T3U0WXJHOWVyXzM0WlhWQndxWmZfUi1jZFdzWDJpVnlVLVNaeDB2VnJTbFVuY21wNzBfVHVjZTN3VkN4Y2Vk?oc=5",
+          "published": "2026-12-14T03:34:24+00:00"
+        }
+      ]
+    },
+    {
+      "title": "영국 BP, 60년 만에 북해 석유·가스 사업 36억달러에 매각",
+      "region": "유럽",
+      "sector": "에너지",
+      "impact": "중립",
+      "importance": 3,
+      "what": "글로벌 에너지 기업 BP가 60년간 운영해 온 영국 북해 유전 사업을 최대 36억 달러에 매각하기로 합의했습니다.",
+      "why": "에너지 전환 전략 추진과 자산 효율화를 위한 사업 구조조정의 일환입니다.",
+      "effect": "영국 자국 내 에너지 안보 전략 및 석유·가스 산업 지형 재편 논쟁을 유발하고 있습니다.",
+      "easy_summary": [
+        "유명 에너지 회사인 BP가 60년 동안 일해 온 영국 북해 석유 사업을 팔기로 했습니다.",
+        "매각 금액은 우리 돈으로 약 36억 달러에 달합니다.",
+        "이번 결정으로 영국의 에너지 정책과 석유 산업의 미래에 대한 논란이 커지고 있습니다."
+      ],
+      "pro_summary": [
+        "BP는 영국 북해 사업부를 세리카 에너지(Serica Energy) 등에 최대 36억 달러 규모로 매각하고 철수하기로 했습니다.",
+        "60년 역사의 북해 사업 철수는 BP의 자산 포트폴리오 재편 및 친환경 에너지 전환 흐름을 반영합니다.",
+        "이번 매각은 영국의 자체 에너지 공급 전략과 북해 유전의 지속 가능성에 관한 새로운 정책적 논의를 부르고 있습니다."
+      ],
+      "why_important": "글로벌 대형 석유기업(Big Oil)들의 전통적인 유전 자산 매각은 에너지 시장의 구조적 변화를 보여줍니다. 노후화된 유전의 효율성이 떨어지는 가운데 친환경 자산 및 신사업으로의 자본 이동이 본격화되고 있음을 의미합니다. 이는 장기적으로 에너지 수급과 관련 기업들의 자본 배치에 직접적 영향을 미칩니다.",
+      "market_effects": [
+        {
+          "name": "유가",
+          "direction": "flat",
+          "reason": "소유권 이전에 따른 단기 원유 생산량 변동은 제한적입니다."
+        }
+      ],
+      "id": "issue-10",
+      "rank": 10,
+      "articles": [
+        {
+          "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+          "source": "BBC Business",
+          "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T07:54:31+00:00"
+        },
+        {
+          "title": "BP Agrees to Sell U.K. North Sea Business for Up to $3.6 Billion - WSJ",
+          "source": "Google 뉴스 비즈니스 (영문)",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcHIwWG9OMldBLVU3bEgzTVkxZWtLTEJiTlBQUDRzTFB5RTN0eVFmT25DYWNvVjhEUDJ6MGdGVWtxSU5nbEdqR0dxS0JNSmlEWWZUanJsZWdHTEJqdnI4X25XRENiRWhrOUVQWTlJT1EzR1ZFVmFpUXJpN1o2X3FFN29JNkk1R3ltTmtWQTJkWmZFOUhnLVVxY0VWMjJOWW0tTWd0dVhQVXZxSEM5WWE4Sw?oc=5",
+          "published": "2026-12-14T05:10:00+00:00"
+        }
+      ]
+    },
+    {
+      "title": "트럼프 '미국-인도 무역협정 타결 근접' 발표",
+      "region": "기타",
+      "sector": "무역",
+      "impact": "긍정",
+      "importance": 3,
+      "what": "도널드 트럼프 미 대통령이 인도와의 무역협정이 최종 타결에 매우 가까워졌다고 발언했습니다.",
+      "why": "인도가 최근 캐나다, EU와 무역협정을 체결하며 입지를 다진 가운데 미국과의 협상도 막바지에 다다랐습니다.",
+      "effect": "인도 시장의 개방 확대와 양국 간 교역 활성화에 대한 기대감이 커지고 있습니다.",
+      "easy_summary": [
+        "트럼프 미국 대통령이 인도와의 무역 협상이 곧 타결될 것이라고 말했습니다.",
+        "인도는 최근 유럽연합, 캐나다와도 성공적으로 무역 협정을 맺었습니다.",
+        "미국과 인도의 무역 협정이 타결되면 양국 간 거래가 훨씬 활발해질 것으로 기대됩니다."
+      ],
+      "pro_summary": [
+        "도널드 트럼프 미국 대통령은 인도 모디 총리와의 양자 무역 협상 타결이 '매우 가까워졌다'고 선언했습니다.",
+        "인도는 앞서 캐나다, EU와의 무역 협상을 성사시킨 뒤 미국과의 최종 타결을 추진하고 있습니다.",
+        "글로벌 통상 마찰 속에서 인도의 주요국 다자 무역 협정이 지속적으로 확대되는 양상입니다."
+      ],
+      "why_important": "인도는 높은 경제 성장률과 인구를 바탕으로 차세대 글로벌 생산·소비 거점으로 떠오르고 있습니다. 미국과의 무역 협정이 결실을 맺으면 인도의 통상 지위가 대폭 상승할 것입니다. 이는 글로벌 공급망이 인도 중심으로 다변화되는 것을 가속화할 수 있습니다.",
+      "market_effects": [
+        {
+          "name": "미국 주식",
+          "direction": "up",
+          "reason": "인도 시장 진출 확대 기대감으로 관련 신흥국 펀드 및 무역주에 호재입니다."
+        }
+      ],
+      "id": "issue-11",
+      "rank": 11,
+      "articles": [
+        {
+          "title": "Factbox-India’s trade push: major deals sealed under Modi - KELO-AM",
+          "source": "Google 뉴스 (trade tariffs)",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOWZydTNTREx4NklfNmR3Zlc3ekEzWkVBX2dZd2VuWmZBdTd2ZmRhV1dRMkF6UDE3NWwzSFU5RjlBdGFVenhPQlBjWmVwUm54TVhpTFgxNzF4dU11TldVZ0lJdGNrTTBLcXEwcTZ6TWU3Yl9kTzNvWl9JWmF3REhrc09TVnBUb0dVSExodA?oc=5",
+          "published": "2026-12-14T08:10:37+00:00"
+        },
+        {
+          "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html",
+          "published": "2026-12-14T06:27:40+00:00"
+        },
+        {
+          "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins - CNBC",
+          "source": "Google 뉴스 (trade tariffs)",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1odGFxLUkxbWxLR0V2cjRnN2NpTG1JajNqM3E4S2ZQNVNPcXhyOU9wdzVIV3MtMzNCQnZRN0RQQnVUeHhLZGtCRVdlTmVfSmFwZDBjd3pkMWFNeEQ3aW04UDVUb1Q1OEtYd25SbE9nc0dlLWhvdVIxOVlyUjVWZ9IBgwFBVV95cUxPNnI4b2I2SWpBQUJLRVg0RnRsR2M4MWl3RWdja1Z3TEtNQkVTcVlwdzducXZMRDFZakl2MVJnalNfZ2tmUlp6QmxkMEJxMDhDYWpkWVlMeFA1VUprV1Q1dDZYV1FRQThxSkhnb25wblhuUnpqREw4cjRNNzBadDM4RU1idw?oc=5",
+          "published": "2026-12-14T06:27:40+00:00"
+        }
+      ]
+    },
+    {
+      "title": "대만, 132조원 투입해 'AI 섬' 건설 전략 발표",
+      "region": "아시아",
+      "sector": "기술",
+      "impact": "긍정",
+      "importance": 3,
+      "what": "대만 라이칭더 총통이 약 132조 원 규모의 투자를 바탕으로 대만을 'AI 섬'으로 만들겠다는 계획을 내놓았습니다.",
+      "why": "AI 글로벌 붐을 기회로 삼아 대만의 파운드리 및 기술 생태계 독점력을 공고히 하려는 전략입니다.",
+      "effect": "대만 내 반도체 인프라 투자가 더욱 가속화되고 글로벌 AI 공급망 중심지 역할이 강화될 것으로 보입니다.",
+      "easy_summary": [
+        "대만이 130조 원이 넘는 돈을 투자해 나라 전체를 'AI 중심지'로 만들겠다고 발표했습니다.",
+        "AI 반도체 수요가 폭발하는 상황을 활용해 기술 주도권을 더욱 확실히 하겠다는 목표입니다.",
+        "투자와 혁신을 늘려 글로벌 AI 시장에서 대만의 영향력을 계속 높여갈 계획입니다."
+      ],
+      "pro_summary": [
+        "라이칭더 대만 총통은 132조 원 규모의 투자와 기술 혁신을 핵심으로 하는 'AI 섬 건설 3대 기둥'을 발표했습니다.",
+        "대만은 파운드리 점유율 1위인 TSMC를 중심으로 인프라와 인재 육성에 국가적 역량을 집결하고 있습니다.",
+        "글로벌 빅테크의 AI 칩 수요를 흡수해 국가 경제 성장 동력으로 삼겠다는 전략입니다."
+      ],
+      "why_important": "대만의 국가 차원 AI 투자는 세계 첨단 반도체 공급망을 더욱 대만에 집중시킬 수 있습니다. 이는 한국 반도체 산업과의 주도권 경쟁을 격화시키는 요인이 되는 한편, 지정학적 리스크 발생 시 글로벌 IT 공급망의 취약성을 가중시킬 수도 있습니다.",
+      "market_effects": [
+        {
+          "name": "한국 주식",
+          "direction": "flat",
+          "reason": "경쟁 심화 우려와 AI 생태계 동반 성장 기대감이 공존합니다."
+        }
+      ],
+      "id": "issue-12",
+      "rank": 12,
+      "articles": [
+        {
+          "title": "132조 투자·기술·혁신…대만 총통, AI섬 건설 '3대 기둥' 제시",
+          "source": "연합뉴스 국제",
+          "link": "https://www.yna.co.kr/view/AKR20261214131500009",
+          "published": "2026-12-14T07:22:19+00:00"
+        }
+      ]
+    }
+  ],
+  "all_articles": [
+    {
+      "title": "[표] 외국환율고시표",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/economy/12233890",
+      "published": "2026-12-14T08:34:08+00:00"
+    },
+    {
+      "title": "[표] 당좌거래정지",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/economy/12233889",
+      "published": "2026-12-14T08:34:08+00:00"
+    },
+    {
+      "title": "우리銀 신용대출 한도 1억원→1000만원 축소",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/economy/12233888",
+      "published": "2026-12-14T08:34:07+00:00"
+    },
+    {
+      "title": "10년만에 늘어난 신혼 … 연소득은 8천만원 돌파",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/economy/12233887",
+      "published": "2026-12-14T08:34:07+00:00"
+    },
+    {
+      "title": "빚으로 연명하다 고금리 부메랑 … 잘나가던 로봇공장 파산 위기",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/economy/12233884",
+      "published": "2026-12-14T08:34:05+00:00"
+    },
+    {
+      "title": "국민연금 재정 악화땐 수령액 인상률 낮춘다",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/economy/12233885",
+      "published": "2026-12-14T08:34:05+00:00"
+    },
+    {
+      "title": "시드니 총격테러 1년…호주 전국, 1분간 묵념·조기 게양",
+      "source": "연합뉴스 국제",
+      "link": "https://www.yna.co.kr/view/AKR20261214155000084",
+      "published": "2026-12-14T08:32:44+00:00"
+    },
+    {
+      "title": "中과학계 최고권위 원사 2명 명단서 삭제…\"올들어 14명 사라져\"",
+      "source": "연합뉴스 국제",
+      "link": "https://www.yna.co.kr/view/AKR20261214154800083",
+      "published": "2026-12-14T08:31:59+00:00"
+    },
+    {
+      "title": "광주권 상·하수도 요금 이달부터 인상…내년에도 추가 인상",
+      "source": "연합뉴스 경제",
+      "link": "https://www.yna.co.kr/view/AKR20261214153700054",
+      "published": "2026-12-14T08:31:44+00:00"
+    },
+    {
+      "title": "자율주행·배터리도 '집중근로' 발등에 불",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/economy/12233874",
+      "published": "2026-12-14T08:31:05+00:00"
+    },
+    {
+      "title": "이소영 장관, 소상공인 송년의 밤 참석…\"지원 아끼지 않을 것\"",
+      "source": "연합뉴스 경제",
+      "link": "https://www.yna.co.kr/view/AKR20261214075700030",
+      "published": "2026-12-14T08:30:00+00:00"
+    },
+    {
+      "title": "[그래픽] ICT 수출 역대 최대…반도체 600억달러 첫 돌파 - 뉴시스",
+      "source": "Google 뉴스 (수출·반도체)",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jalJHV1dJMWt4TlpLSTZvdzE1NWQ0azdSTHJZOFZtN2dyazdkT3N3bnBqTmFPeWtueFUza0Zzc1JYSENHWUV3T3p1X0FIaUpTQjI2ZE83WmU1aE1wd05mM3ltU1NXQQ?oc=5",
+      "published": "2026-12-14T08:29:07+00:00"
+    },
+    {
+      "title": "\"韓반도체 中생산 바이든이 방치\"",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/economy/12233866",
+      "published": "2026-12-14T08:28:27+00:00"
+    },
+    {
+      "title": "농식품부, 겨울철 농업재해 대비 점검…16개 시도와 대응 논의",
+      "source": "연합뉴스 경제",
+      "link": "https://www.yna.co.kr/view/AKR20261214155600030",
+      "published": "2026-12-14T08:27:42+00:00"
+    },
+    {
+      "title": "[영상] '콰쾅' 맨발로 눈밭 뛰쳐나와…중국 5.8 지진에 120여명 사상",
+      "source": "연합뉴스 국제",
+      "link": "https://www.yna.co.kr/view/AKR20261214153400704",
+      "published": "2026-12-14T08:26:40+00:00"
+    },
+    {
+      "title": "UK says it's ‘almost certain’ Russia was behind energy cyberattack",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
+      "published": "2026-12-14T08:22:43+00:00"
+    },
+    {
+      "title": "우리銀, 신용대출 한도 1억→1000만원…연말 대출 옥죄기",
+      "source": "한국경제",
+      "link": "https://www.hankyung.com/article/202612149162i",
+      "published": "2026-12-14T08:21:21+00:00"
+    },
+    {
+      "title": "Energy Aspects Says Oil Market 'Precariously Balanced' - Bloomberg.com",
+      "source": "Google 뉴스 (oil prices)",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSjlWUXFoR2MzR0Ryb2NCNUxfZDItYjlhTllkR3B3bVpZM2FVczhQT2t1cUpybVNzQXJtMWZlMlc3OUdia1BiOElCa3RJazYzVnJ5ODJ2N21jbzNRZEJsLTBEXzlKX0NHLUszSHpDVU54VlY5TlVpdF91U21JWXpHM1RZQzRBWnU5QW9ubmFWc2RRd3dmQU9kcDByUmRRT3VzWnV1OUJ5NFVWZlZRQXh6ajBBMlM5aWdvZzJFT0tWUXNManVERklZ?oc=5",
+      "published": "2026-12-14T08:17:42+00:00"
+    },
+    {
+      "title": "우리은행, 신규 신용대출 한도 1천만원으로…연말까지 총량 관리",
+      "source": "연합뉴스 경제",
+      "link": "https://www.yna.co.kr/view/AKR20261214151600002",
+      "published": "2026-12-14T08:17:38+00:00"
+    },
+    {
+      "title": "[쇼츠] 이스라엘 텔아비브서 새 정부 지지·반대 집회",
+      "source": "연합뉴스 국제",
+      "link": "https://www.yna.co.kr/view/AKR20261214152300704",
+      "published": "2026-12-14T08:15:50+00:00"
+    },
+    {
+      "title": "'107조 지출 절감' 기획처 경세賞 … 산업부 '제조업 AX' 혁신賞",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/economy/12233828",
+      "published": "2026-12-14T08:14:09+00:00"
+    },
+    {
+      "title": "\"55년만에 교육교부금 개편…사회적 파급효과 큰 정책에 좋은 점수\"",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/economy/12233827",
+      "published": "2026-12-14T08:14:08+00:00"
+    },
+    {
+      "title": "日 사회 충격 던진 '루피 사건'…주도자에 이례적 사형 선고",
+      "source": "연합뉴스 국제",
+      "link": "https://www.yna.co.kr/view/AKR20261214149400073",
+      "published": "2026-12-14T08:12:17+00:00"
+    },
+    {
+      "title": "Factbox-India’s trade push: major deals sealed under Modi - KELO-AM",
+      "source": "Google 뉴스 (trade tariffs)",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOWZydTNTREx4NklfNmR3Zlc3ekEzWkVBX2dZd2VuWmZBdTd2ZmRhV1dRMkF6UDE3NWwzSFU5RjlBdGFVenhPQlBjWmVwUm54TVhpTFgxNzF4dU11TldVZ0lJdGNrTTBLcXEwcTZ6TWU3Yl9kTzNvWl9JWmF3REhrc09TVnBUb0dVSExodA?oc=5",
+      "published": "2026-12-14T08:10:37+00:00"
+    },
+    {
+      "title": "현대홈쇼핑, 사업·투자 분리…현대백화점 '단일 지주체제' 성큼",
+      "source": "한국경제",
+      "link": "https://www.hankyung.com/article/202612149087g",
+      "published": "2026-12-14T08:08:53+00:00"
+    },
+    {
+      "title": "영월 덕포지구 도시숲 국·도비 13억 확보…부서 간 협업 성과",
+      "source": "연합뉴스 경제",
+      "link": "https://www.yna.co.kr/view/AKR20261214150100062",
+      "published": "2026-12-14T08:08:04+00:00"
+    },
+    {
+      "title": "1년 만에 공식석상 참석한 쿠팡 로저스 대표…정부와 '관계개선' 시그널",
+      "source": "한국경제",
+      "link": "https://www.hankyung.com/article/202612149116g",
+      "published": "2026-12-14T08:07:30+00:00"
+    },
+    {
+      "title": "Oil prices rise as Houthi threats revive Middle East supply concerns - Anadolu Ajansı",
+      "source": "Google 뉴스 (oil prices)",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTWVnMlZVc2Nkc1g0bmNmMUdlOG05d2ZSSTdBYWJkTk9famQ5ajdCS1ZpdzVqVW5HcldwTVk1R2V6MXgzQk9tblpvMVV6TGRkOGxmMVN5ZWhhemx4eER6cFdnNzhadTk2WXpxNzNPaWh5d0VCVHN6SjZSZkMyTkQ2bUtLNFUyMVF5UlJRWlFfdm52eTlpd0hMMURVdGs2SXpuVENZY1VqaW5pNTkzVTc0?oc=5",
+      "published": "2026-12-14T08:06:52+00:00"
+    },
+    {
+      "title": "Is ExxonMobil Stock’s Dividend Safe After Oil’s Drop? - Trefis",
+      "source": "Google 뉴스 (oil prices)",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUDN6Q3NWRlYzc1pYb2t2V1prc1I4UjgyMHNmSDJmeTVKUzZuQTg2TGlpZzB5dFZmX0xpemlEWklZR0dzakVWRUctcnVkY3NuNzh2YkNJSFcxTDVZX09EX0dRZTE0RHcyNzUxM0lfMy1OYkZBcnVhdzNxSWFvc3JCVHBUb1Nqci14UExrY1VXLTlFV1BPR0pwbzZjTnh5TzllaFlNNm1EM0xxZUIyRmFheUhB?oc=5",
+      "published": "2026-12-14T08:03:07+00:00"
+    },
+    {
+      "title": "코스피 상승폭 축소에 국고채 금리 장기물은 하락(종합)",
+      "source": "연합뉴스 경제",
+      "link": "https://www.yna.co.kr/view/AKR20261214144851008",
+      "published": "2026-12-14T08:02:33+00:00"
+    },
+    {
+      "title": "코스피 상승폭 축소에 국고채 금리 장기물은 하락(종합) - 연합뉴스",
+      "source": "Google 뉴스 (코스피·증시)",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BNUJJY1RFc0IyVG03eUdIMnJfOTVqcFZXUnJYeXk0NlpHUEItUEVaYS1IaDB3bGNMRFpWVzZEbzF3OVl5UlJYYnZPLVc1dE15YWpRRnV1R1kyelE?oc=5",
+      "published": "2026-12-14T08:02:33+00:00"
+    },
+    {
+      "title": "전일본공수, 국제선 유류할증료 역대 최고 수준으로 인상",
+      "source": "연합뉴스 국제",
+      "link": "https://www.yna.co.kr/view/AKR20261214148500009",
+      "published": "2026-12-14T08:02:25+00:00"
+    },
+    {
+      "title": "“내년 AI 버블 붕괴 땐 한국ㆍ대만 최대 충격” - 이투데이",
+      "source": "Google 뉴스 (세계 경제)",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aWF9pSUJyVnVkczFFbGE5U1cwRVFtQzdjd29Bbm1ELW9UeW1HM0toYXAwV0JGXzFrYVRIMzJjVUdKUERFakJhNGtTRUdJZjk5NlBkVA?oc=5",
+      "published": "2026-12-14T08:02:00+00:00"
+    },
+    {
+      "title": "한은 추가 긴축 예고에도 국고채 금리 하락세…채권시장 달라진 셈법 - 아주경제",
+      "source": "Google 뉴스 (한국은행·기준금리)",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01NGhmengySG9jbWMwM05NU0l5TmZ4ckplcm9pX29WVEhYbjh1TEp6cTNlUHM5bHBqdlA5Zk5tYWxQWk9nRXEycnhhYVo5el9lWjJEaU9Ed1huQdIBWEFVX3lxTE5wYUczTmR2d1hwcWJhZS1Eb2p5NWJla09telpuaENFRl91X0NmZjlGVmlBa3l5d09TNm5KU1RLY29nZW56RHFQOE94Slh3dnczZUxZU0kxTkI?oc=5",
+      "published": "2026-12-14T08:01:07+00:00"
+    },
+    {
+      "title": "미국서 번 돈 한국으로…AI가 재편한 韓·美·대만 '무역 삼각형' [김주완의 글로벌머니 X파일]",
+      "source": "한국경제",
+      "link": "https://www.hankyung.com/article/202612148800i",
+      "published": "2026-12-14T08:00:04+00:00"
+    },
+    {
+      "title": "주택담보대출 금리 어디까지 오르나 - 위클리코리아",
+      "source": "Google 뉴스 (부동산·대출)",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNc0lxbHlfaG5BbzRiMUdCLTVCcXBxTDk5ZHJOQmNrallXN2xSTnk5cEIwdDRzc1pUSkNOZFV0VjE1dGhvZ2VlMGxCbkJFNDdJaDQ4UTY1MV9LXzhWMldsSVlhbG9mckp4SjB5YmhqZkIxYWpGTDhVNjZ5bFRkVnBVaWk2VFlqek43STRHbEhyb09McXNHX3pPMmJlSUhEX1dsZllQTzUzeGl6SHBJZ3BkWmtFNnNNSVZETmo2dlRtWnZhUHlRb013WGtGbjEzS0VtdkJ3NGQtYjlocTJ1U2gwVTFCcGJ1WjY0SGF3MDRqVjQxUFR6ckhiTXZFYUNHbHJTa0lj?oc=5",
+      "published": "2026-12-14T07:55:57+00:00"
+    },
+    {
+      "title": "한국벤처투자, 대전 중부권투자센터 개소…지역 벤처투자 활성화",
+      "source": "연합뉴스 경제",
+      "link": "https://www.yna.co.kr/view/AKR20261214148000030",
+      "published": "2026-12-14T07:55:51+00:00"
+    },
+    {
+      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+      "source": "BBC Business",
+      "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-14T07:54:31+00:00"
+    },
+    {
+      "title": "인카금융서비스, 7년째 성동구와 따뜻한 겨울 동행",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/economy/12233788",
+      "published": "2026-12-14T07:54:28+00:00"
+    },
+    {
+      "title": "혁신금융 868건 심사도 못 받았는데…금융위 “처리현황 파악 못 해”",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/economy/12233787",
+      "published": "2026-12-14T07:53:57+00:00"
+    },
+    {
+      "title": "US, Vietnam to sign trade deal; zero tariffs on US industrial goods: USTR - TNGlobal",
+      "source": "Google 뉴스 (trade tariffs)",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSlNQQlk1Q3l5eGozZDdRZ0otejR1eklzbjBrYXpZOFRFT2ZJREJzN2w5M3NjRVNvLWp0dXNqQmZaMHhtZFI4MnRPS21tLVFTcG9CbkNHNFNCRmFBbUJTaWtJZFlvd3kya3NBNGlwVnlOd28wMmJfakFuN3dzcGNyWEdiQzJSODJfN0VhUHA1cm1IeTkxY0loM3lfMl9wNzRmTmJRMUZic2FDdw?oc=5",
+      "published": "2026-12-14T07:53:09+00:00"
+    },
+    {
+      "title": "India Solar Makers Seek Extension of Chinese Cell Imports Amid Supply Shortages - The China-Global South Project",
+      "source": "Google 뉴스 (China economy)",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYnRyd0ZxekVsb3pvSFFGcUhnNkhISlhGUzdqZ3pLUEtoMURwUWhydmR4QlhnTDU2a1UtRmVfSlRzVXJ0blBPOEh3TVNJTEN0c0xEUGFXNnZLWldZT2ZIZkpXWkltRmRSNlA0Ri12dzBNb25TWW1Ed01TRHg0Mjh5aUM0RV9BTFlyZXVyTmZmZ2VqdWU4MTR2dW9oS3M?oc=5",
+      "published": "2026-12-14T07:52:06+00:00"
+    },
+    {
+      "title": "Oil prices rise after falling on Friday - Mehr News Agency",
+      "source": "Google 뉴스 (oil prices)",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ0VSaVR2c2Nqa1dYVW1IUHlOOVJQTXhqajQ2cWVHMDd2VmFmUTVsTW16TVNnVEZhRDJVNXpZSE1oWlExS2FNc1M4SXVrNEZXQUR4WTJQNWhhRlpNZG5tcTduNk9iZ1NhWHpGYjVUazkyZHRLS3JjSm15NGxnUG1lMw?oc=5",
+      "published": "2026-12-14T07:51:00+00:00"
+    },
+    {
+      "title": "석유 최고가격 ℓ당 60원 인하…주유소 판매가격 신속 반영 점검 - 대한민국 정책브리핑",
+      "source": "Google 뉴스 경제 (한국어)",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45YWFVZnNLVGR4V21DeFRxRk40TlBvV0x0V21acnJhYUVlT2Nxa0lHaXJaV3ItVFEyMW14N1l3OW9OaG9YcXllR2ZGUXBfMlBXeFpTeFFqNFRvU0dJMXBiZGt1WHZJYjZwYU5WeQ?oc=5",
+      "published": "2026-12-14T07:48:41+00:00"
+    },
+    {
+      "title": "LH \"향후 5~6년간 100만 호 이상 공급\"‥개혁안은 연내 발표 불투명 - MBC 뉴스",
+      "source": "Google 뉴스 경제 (한국어)",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmcVJSSUJVdHhVYjlHakJfVHowY2hYclhRdWpiMFJlZWQ1VE9vbDhKNkpyVUpnMUVjUUtBY2dmUW1sZEJRUFlpQlJJZDVNTzByNERleDRpNDlCSVNwUE9lczg1ZFVKVVo4eHdvWDlralJDNVhzZWfSAXZBVV95cUxNTDd1MnVYd21FUjBaNXRHQjBMSWt4UzdUM3hidWl6VS1MZWZ3bVZ4dENIbFd4ajQyVWdPVF8wWEMtZG1meXJ1ZHBjRUdmRXR1Y2czZW10NzBOZTlQcXhmelA4ZG5Qb09mUHVQak9EX2NxeTYtX0ZB?oc=5",
+      "published": "2026-12-14T07:47:32+00:00"
+    },
+    {
+      "title": "中서 스파이 혐의 일본인 만기출소 귀국…4명 여전히 복역 중(종합)",
+      "source": "연합뉴스 국제",
+      "link": "https://www.yna.co.kr/view/AKR20261214115651009",
+      "published": "2026-12-14T07:46:13+00:00"
+    },
+    {
+      "title": "코스피, 급락 하루 만에 1.32% 반등…5131.24 마감 - 굿모닝경제",
+      "source": "Google 뉴스 (코스피·증시)",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUdk5GTFdldzdQMXY1eTExQzJzZXIzX3JiR01JZnRySDhXX1lSRnMwVHpMalQ4elAxM3dsZC1kb2JFRm03S3pfd2RuS2pWVzB3cjltLW9UYWNRdUF2cU5mOTRpWXU5WHhBWm1qeA?oc=5",
+      "published": "2026-12-14T07:43:48+00:00"
+    },
+    {
+      "title": "“AI 거품 터지면 한국·대만에 최대 피해…세계 GDP 2500조원 증발” - 매일경제",
+      "source": "Google 뉴스 (한국 경제 전망)",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBuWEFWNkx3R0o0U2JRekRRVzMxNEdacjE3clIyeV9POS1wZzlYejZfX29ULW0tR1Z3WXRtOVBNaTRNb2s0cjdyUVRqMEd3eWl5QlE?oc=5",
+      "published": "2026-12-14T07:43:47+00:00"
+    },
+    {
+      "title": "[영상] 인도 '살인 호랑이' 8일 만에 생포…\"평생 재활센터서 지낼 것\"",
+      "source": "연합뉴스 국제",
+      "link": "https://www.yna.co.kr/view/AKR20261214139800704",
+      "published": "2026-12-14T07:43:01+00:00"
+    },
+    {
+      "title": "Iran proposes joint ECO-EAEU cooperation framework to expand regional trade - TV BRICS",
+      "source": "Google 뉴스 (world economy)",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTENOZXNOSTRpeU9qV0dQVHhJYnhHNjV0Z1oyVkFJZEo1Yjh5Zm8xWFJ6LWd4cGMtRnNZN01XS2xQOFdseG9oT1FWblh5ZThRVnFrVUIweWlnUm1objhoRGI5LXFNZF9XbDQ1TEY0UjlacjJKbkxleDBDSlpvdDE5THQxMTdRSTJOeEttZERHdlk2cnMxVHBwSGtjQjU4bkRsVzlTM29LZw?oc=5",
+      "published": "2026-12-14T07:41:23+00:00"
+    },
+    {
+      "title": "국고채 금리 대체로 하락…3년물 연 3.558%",
+      "source": "연합뉴스 경제",
+      "link": "https://www.yna.co.kr/view/AKR20261214144800008",
+      "published": "2026-12-14T07:40:40+00:00"
+    },
+    {
+      "title": "블룸버그 “AI 거품 꺼지면 한국·대만이 최대 피해국”…내년 세계 경제 8대 리스크는? - KBS 뉴스",
+      "source": "Google 뉴스 (세계 경제)",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FRzVTWEFmcE05N2ExTHVPemc3dndFbVJIS2w2R3hBai1LcmFEMEgwcHVFX1gwWVZvdURheWx3eEdnTFBHRTJSbFF1WWdPdmpidXFxU0xHVllud2s?oc=5",
+      "published": "2026-12-14T07:40:00+00:00"
+    },
+    {
+      "title": "Oil rebounds from 4-month lows on fear of more Houthi attacks - Reuters",
+      "source": "Google 뉴스 비즈니스 (영문)",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFlmTG1pZkViOENRS1BubGd1S1d2RkRFNm5sbFdYRTdhSVI1Q0RwbHJ1SkZVUGJ4T1luZnFVbkdoWUMtdXdIR3kxbndIM1dPMjd3MjFQOFR2LXpBUFRMekFqckxGNUNydGZtRkFrVW1DNHplbHJvOHZGU2VWREtwZDBzY2ZQT2pSdnBmY3JUTWcwQThIZTE4Z0l1WXAyWnBDMkRlZzlrZ3A?oc=5",
+      "published": "2026-12-14T07:39:47+00:00"
+    },
+    {
+      "title": "[12월 3주차] 금리(IR) 전망 - KB Think",
+      "source": "Google 뉴스 (한국은행·기준금리)",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3eGxqb1NjS2FhdExiSUNyUlAyTng4czFwVGswYmoxeTBJaEpWNC1YazlDZkpqSGhfYXVYRVNXY0NyYVBncTdHU05nRkpNakN3cnJTOFVYMFlCOHlrNHVLWFd1NTAtQ1Q5NW42SA?oc=5",
+      "published": "2026-12-14T07:39:45+00:00"
+    },
+    {
+      "title": "[12월 3주차] 금주 국내외 경제 전망 - KB Think",
+      "source": "Google 뉴스 (한국 경제 전망)",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XMC0yTHgtMDB0ZmZoZXdaODUxem9wNktkRHZ6bDRuOVk5UzRVdXU5RjRkWXllZWNEbGZpelpvaXlkNGhTQ1I3VEFxTEpmd05tbEFKLUZrQnBSOUNSRm1SaWVGTHNZenVfM3ZLMQ?oc=5",
+      "published": "2026-12-14T07:39:27+00:00"
+    },
+    {
+      "title": "[미리보기] 12월 3주차 금융시장 전망 - KB Think",
+      "source": "Google 뉴스 (한국 경제 전망)",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yXzhoNG16ZERsdmZFZ1NWYUt3MkI0NzZsd1ctMWJUZkRRZWRSUElQVmxxRHBJVFlENHFVbHhNUVFMSlFlOG0xSDZURUJ1WGdPcEFQUFZqT2EyTmkyckpMdURLTGV1ejcwRlZMYw?oc=5",
+      "published": "2026-12-14T07:39:07+00:00"
+    },
+    {
+      "title": "월가, 내년 S&P500 20%↑ 전망…\"금리인상 종료·기업실적 견인\"",
+      "source": "연합뉴스 국제",
+      "link": "https://www.yna.co.kr/view/AKR20261214143800009",
+      "published": "2026-12-14T07:38:02+00:00"
+    },
+    {
+      "title": "이민정책연구원, 몽골 이민청 공무원 12명 초청연수",
+      "source": "연합뉴스 국제",
+      "link": "https://www.yna.co.kr/view/AKR20261214143400371",
+      "published": "2026-12-14T07:38:01+00:00"
+    },
+    {
+      "title": "[영상] 트럼프·아이젠코트 내주 첫 회동…거리에선 지지·반대 시위",
+      "source": "연합뉴스 국제",
+      "link": "https://www.yna.co.kr/view/AKR20261214142100704",
+      "published": "2026-12-14T07:37:41+00:00"
+    },
+    {
+      "title": "고양시, 투자설명회 열어…50개 기업·200여 명 참여",
+      "source": "연합뉴스 경제",
+      "link": "https://www.yna.co.kr/view/AKR20261214142900060",
+      "published": "2026-12-14T07:37:13+00:00"
+    },
+    {
+      "title": "Microsoft president warns lack of public trust could hold back AI innovation",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html",
+      "published": "2026-12-14T07:36:31+00:00"
+    },
+    {
+      "title": "보험사 오너 3세들 전면에…글로벌·AI 직접 챙긴다",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/economy/12233761",
+      "published": "2026-12-14T07:35:16+00:00"
+    },
+    {
+      "title": "금리 오르는데 주가 빠지는 은행주…\"수익성 개선 지연\" VS \"주주환원율 8%, 저평가 과도\" - 한국경제",
+      "source": "Google 뉴스 (한국은행·기준금리)",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51aDlPUXlyeG5VeUszdlRRQlRUVjZweUV3NmJRTjM1b1BzQlN1a19LSFpySzNsVno3cG1CMWtWS3VVVkVYbmFWbkZWN0Q1QzdvZzJqVjlHeEJHZw?oc=5",
+      "published": "2026-12-14T07:34:40+00:00"
+    },
+    {
+      "title": "European Council preparations, new ECB leadership and Ukraine on EP plenary agenda - CBN.com.cy",
+      "source": "Google 뉴스 (Europe economy)",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZmJmbXlySUpMMVlFNWZ2RGhOT053WlZTSUdMSkJ3Sk4yeDhjN3FaVHhrWEFtVUpjU25fR0RFSGY5Vl9sRmg0OV9OSUtVbUNEaGxrOTdwb0xtbkV5Nm8yLUFFZEVpMmg5R0g0cWZQc21feTF1OHlOZE5VOVJmRDBnWGNqdjdMbXdDSG55U1dWQ3JydVNJamI5QkZRMFhIUXItbmQ5bU95UUs2LVpHZHNZVHNOaWNfX0twcVVv?oc=5",
+      "published": "2026-12-14T07:33:51+00:00"
+    },
+    {
+      "title": "Chief Economists Discuss China's Economic Outlook, Seeking Certainty Amid Global Rebalancing - EIN News",
+      "source": "Google 뉴스 (China economy)",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQlVpOFFvazRCZXR3U3RxMVRTVG9ZSUNEMEZIVGRONjVUcDA0YXNEUFd1U0FIRzlPeUtfUUdrLUM2cEVCWld0V0R1cTlwOHhDYnp0TWx3aHY1M0tXZWJ6cU1uSUZoaW5HU3BIaHcxcWRvMFJwVGJGUTAtbExVOXI1cEdycFd5aDkzZ3FRT2swejFiVzU4Y21ranB6eXdGM1RBTU81RVh6VlNOQmk3b05LRjRKZ181TXlxRW5mNTVabnlaVjVDa2tYZ1FPZGlNZw?oc=5",
+      "published": "2026-12-14T07:32:00+00:00"
+    },
+    {
+      "title": "우리금융, 생산적 금융 33조 공급…내년엔 19조 더 푼다",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/economy/12233757",
+      "published": "2026-12-14T07:30:27+00:00"
+    },
+    {
+      "title": "스모선수·로봇 합동 무대…갤럭시코퍼레이션 도쿄 공연 매진",
+      "source": "연합뉴스 국제",
+      "link": "https://www.yna.co.kr/view/AKR20261214139200073",
+      "published": "2026-12-14T07:28:12+00:00"
+    },
+    {
+      "title": "기업 부도여신 반년새 1조·가계부채 8천억 급증 … K자 양극화에 금융 부실 눈덩이",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/economy/12233754",
+      "published": "2026-12-14T07:25:53+00:00"
+    },
+    {
+      "title": "What we know (and what we do not) about European households’ saving rate: part I - CaixaBank Research",
+      "source": "Google 뉴스 (Europe economy)",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQak9CTTZoY29yQk54RVZHX1Y4V19qSV9JNWNjSnRvUmFza0NZY2FsWktHTk9RZHVJWm93QjdJTC1ubHQyUWN6OTdsY3BjZ0NnMElfWjlUSXBadlRBbDhHQjFWam9ieXM5VjU5dl9sUWtqTi12OVptY0kzX1pVTU5uWDJrLU1laVliWUx2amxPYWYweUw0VDFDZklhZWVDVm9ydzFfdDJ2Q3ljbWNBTWpfcnZlSFhqakVpUk0zU0ItdVFvYUtwSVQtNVln?oc=5",
+      "published": "2026-12-14T07:25:12+00:00"
+    },
+    {
+      "title": "충남서 한파·폭염 땐 가까운 우체국으로…167곳 쉼터 운영",
+      "source": "연합뉴스 경제",
+      "link": "https://www.yna.co.kr/view/AKR20261214138300063",
+      "published": "2026-12-14T07:24:40+00:00"
+    },
+    {
+      "title": "USD/JPY Weekly Outlook: BOJ Hike No Guarantee of Yen Strength - Investing.com Canada",
+      "source": "Google 뉴스 (Japan economy)",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOclUyaFh5bWUyaTZITk5HdzJCanVUb3ZZbHFITzRka0Fkakc1MlNkSnRYVVdLaDdUR09DcjhCX1ZocHpvbllTdHUzLXZFSWdINDdNMk81aE1hdTRnS3puS3VOc3VuVzNlYmRhX1NydmpoOS1nRktuMGRMQjVjZzFKcmYyNGRxaXlUblJWNXVjSWRlRE81WmxsT1p3UUlHUzBtUkNTMW5R?oc=5",
+      "published": "2026-12-14T07:24:28+00:00"
+    },
+    {
+      "title": "국내 증시 동반 상승…코스피 5130선·코스닥 730선 회복 - 대전일보",
+      "source": "Google 뉴스 (코스피·증시)",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41Q0V6VjV2WHNwS0JCUWh6VE5hcXNDV0RnZl9KamVfV01RUXBZc1dNb3QxQTVjMXFOa1p3TjFNQVNsSjlEY3kwODNZWGcyR0FDRFVyeHNKTVVfZ3Z1bWhRZ0xhTXI0WE91cE9qUHVxNA?oc=5",
+      "published": "2026-12-14T07:24:00+00:00"
+    },
+    {
+      "title": "DL이앤씨노조, 이해욱 회장에 16일까지 직접 사과 요구 - KBS 뉴스",
+      "source": "Google 뉴스 경제 (한국어)",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aVjVWWS1HbGVDQzY5RkZBNW9BNnZ1WjlOQU1oQjI4cDlLUERMUFBJV1Azc3ZON2FPM3ZyMkZKTGN0Y0FnOEdWZWZyNVpQdUNLbFhKd0RiN1hfWEU?oc=5",
+      "published": "2026-12-14T07:23:00+00:00"
+    },
+    {
+      "title": "[게시판] 건설산업재단, 탈북청소년 여명학교 학생에 장학금 전달",
+      "source": "연합뉴스 경제",
+      "link": "https://www.yna.co.kr/view/AKR20261214138800003",
+      "published": "2026-12-14T07:22:45+00:00"
+    },
+    {
+      "title": "132조 투자·기술·혁신…대만 총통, AI섬 건설 '3대 기둥' 제시",
+      "source": "연합뉴스 국제",
+      "link": "https://www.yna.co.kr/view/AKR20261214131500009",
+      "published": "2026-12-14T07:22:19+00:00"
+    },
+    {
+      "title": "[특징주] 삼성전자 하락 마감에…반도체 소부장주 상승폭 축소(종합)",
+      "source": "연합뉴스 경제",
+      "link": "https://www.yna.co.kr/view/AKR20261214043451008",
+      "published": "2026-12-14T07:21:38+00:00"
+    },
+    {
+      "title": "AMRO, 2027년 한국 경제성장률 4.0% 전망…반도체 중심 성장에 경제 구조 개선 권고 - 유스연합",
+      "source": "Google 뉴스 (한국 경제 전망)",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5fRUZsQkRTNXBNSmlpZGVLVkdjeEZnUC0yVGkwQTVNNmI1UXZlX01VQk9QSV8wQ2FKR2Njcjd2N043dXVsVEZOVy1OTDlxVW83Rm5N?oc=5",
+      "published": "2026-12-14T07:21:35+00:00"
+    },
+    {
+      "title": "젬백스, 60억원 제3자배정 유상증자",
+      "source": "연합뉴스 경제",
+      "link": "https://www.yna.co.kr/view/AKR20261214139400008",
+      "published": "2026-12-14T07:21:29+00:00"
+    },
+    {
+      "title": "이인숙 도의원 \"전북도 산하 기관들 금고 운영 주먹구구\"",
+      "source": "연합뉴스 경제",
+      "link": "https://www.yna.co.kr/view/AKR20261214129900055",
+      "published": "2026-12-14T07:20:46+00:00"
+    },
+    {
+      "title": "ECB And BOE Expected to Match Fed’s Hike, But Not Its Guidance - WSJ",
+      "source": "Google 뉴스 (central bank rates)",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdzNNdWI5ZlVZYTFHLVFkeXF2TUJETkxtWjkwdUdaTEZRX3ozbGZYUHk5aHQ0UlVWdFNEUDNIdnFxQ0VnNGJMaE52eGFRbEU0T2xiSE41d3lkRTJSQlZuZTJuV0h0bjBaN2dtekZuZ21xNVRtSF9CYXU3amF6V2xlTUo3ZzJZX1liVXFtYlpjSFVtMGNGZGplMEVnOWxEajQyYm1VWTF6V213d0RsTnc?oc=5",
+      "published": "2026-12-14T07:20:00+00:00"
+    },
+    {
+      "title": "원·달러 환율 1,320원대 중반 등락… 연말 네고와 수입 결제 맞물려 - 이뉴스코리아",
+      "source": "Google 뉴스 (환율·금리)",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9SNE91bEJkYnMweTFPNWlvdno0Q3M1aFZJZ0Y3MUFMNExTWEhTZ2ctT0xnVTd6SzNxUDNrcnR5MEpyMTF2emFCd0hROGlPZHc?oc=5",
+      "published": "2026-12-14T07:20:00+00:00"
+    },
+    {
+      "title": "EU 지도부, 시진핑에 우크라 평화 해법 지지 촉구",
+      "source": "연합뉴스 국제",
+      "link": "https://www.yna.co.kr/view/AKR20261214128900009",
+      "published": "2026-12-14T07:16:23+00:00"
+    },
+    {
+      "title": "\"AI 거품 터지면 1.7조달러 손실…한국·대만에 최대 피해\" - 매일경제 마켓",
+      "source": "Google 뉴스 (세계 경제)",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGcEw2dW92U0ppdkwxREoycGRDY3VlTG5HdVI5UGpPeWV5N2VvaXhxV2NIRFVmZjdxbllobjJwa3RGR0Rzc3VfNFMwM1hyVU5EWlE?oc=5",
+      "published": "2026-12-14T07:14:13+00:00"
+    },
+    {
+      "title": "\"AI 거품 터지면 1.7조달러 손실…한국·대만에 최대 피해\"",
+      "source": "연합뉴스 국제",
+      "link": "https://www.yna.co.kr/view/AKR20261214136400009",
+      "published": "2026-12-14T07:14:13+00:00"
+    },
+    {
+      "title": "핑거스토리 \"MDS테크 주식 50억원어치 취득…지분율 5.4%\"",
+      "source": "연합뉴스 경제",
+      "link": "https://www.yna.co.kr/view/AKR20261214136800008",
+      "published": "2026-12-14T07:11:25+00:00"
+    },
+    {
+      "title": "금리 올랐는데 은행주는 왜 내렸나…연준 긴축 우려·주담대 규제 '이중 악재' - 뉴스퀘스트",
+      "source": "Google 뉴스 (한국은행·기준금리)",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1eFFyWW1HR1p2ejR6V2JfZ0RoTzc2NFpNa1hQUjZsWlYyaFNOLTh5cFowOHZ1dGhSUXFrZnJJZ3JOcEJNZ2ZPeFVMVks5bjlBZk4zUWM5MjdIQUl2TTdTZnRWZHJsd0s1ZFc3WlY1VQ?oc=5",
+      "published": "2026-12-14T07:09:41+00:00"
+    },
+    {
+      "title": "Only one more to go? Five questions for the ECB - Yahoo Finance",
+      "source": "Google 뉴스 (central bank rates)",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOakJ5ZjFZd1JSNnVqZ3pTSXo5eWU3WEU4cW5uNFAzb21sYWhaeEtGd2llNUhNZk9OemFMMktoYW4temF4Zzhfc1dTVXNBWnQ5SnZKS3ZKQWp6ejdqcmJVOVUyRzkzZVdLR2NUNkR5QUx2N0U5V20tdFJucUV5cjVHUlh5NDZaeXlvT05QblBJVDFQSzBIdG5TOQ?oc=5",
+      "published": "2026-12-14T07:09:00+00:00"
+    },
+    {
+      "title": "기준금리 인상에도 은행주 약세…경기둔화 우려에 외국인 매도 - 스페셜타임스",
+      "source": "Google 뉴스 (한국은행·기준금리)",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ZQVFNMkdMQ21hWjJnNVU2Vl9IampEbGdYWHNkRHVJX2pqcEhkZWVRSFRNWFY2REstMk8zZHhpNjg1eEZZWF8yaklKYndpd29kMWtUUW9GUnB1NXZwNy1fQndVbnlUWnBPMXE4RExWNWdidnc?oc=5",
+      "published": "2026-12-14T07:08:44+00:00"
+    },
+    {
+      "title": "11월 9% 빠진 코스피, 12월 ‘산타랠리’가 구해줄까? - 네이버페이 머니스토리",
+      "source": "Google 뉴스 경제 (한국어)",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9CdlFVVV9VSFU1dTE4WmluNE9yaU95SFItNU1jUDNia2ZHV2tBWVVET3U1bmlDQW5QbHNqVWhPWnFoR2FVSVRsc0ZHekY3UEJTTWc?oc=5",
+      "published": "2026-12-14T07:08:41+00:00"
+    },
+    {
+      "title": "‘코스피 6월이 고점’ 맞힌 그 연구원 이번엔 “금리차 제로 근접, 증시 호재 가능성” - 문화일보",
+      "source": "Google 뉴스 (코스피·증시)",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qa1oxZ0RJOERqcFVJTnJobzNxRXoyU3c0TmszWVdDajVZSUtvR05vMm9mY3A1UGU2RTRNdHhnVEtYc3c4UHJpajJDS1o5a3Q3?oc=5",
+      "published": "2026-12-14T07:08:31+00:00"
+    },
+    {
+      "title": "Watch Key Risks to the Global Economy for 2027 - Bloomberg.com",
+      "source": "Google 뉴스 (world economy)",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSWJqNUs0UnVydDNjRVpQdENpSzZYb2tNVWlTdnFTQW15bmtPVFhxZTRHaVFTTHBUZTM4bThLM1h0dHBrM1g1ckJ4U0VvYk4xR2dEak10dy1ZcFJqNEhkX2Zob0RJV24tRHNBdExtVXI3dTBQSnpCdHQtY2ctMVpLTFhpR1RQY0lPd3l3aTFXamRtazFnQUlhc3BTOA?oc=5",
+      "published": "2026-12-14T07:08:28+00:00"
+    },
+    {
+      "title": "[AI로 읽는 경제] 원전보다 싫은 'AI 데이터센터'...美 주민 반발에 1980억달러 사업 제동 - 뉴스핌",
+      "source": "Google 뉴스 (세계 경제)",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LRnZVNmw5RUFDOFh3UUlPc2FwZWdWU2NXN1hIU1Rla1RPZjYtSm9KU1FPSDBHMU5mRVh1SVZzM3FRZWZrNmVCX0tPLVpRcjlaYU5Ob1EzbXoycWpL?oc=5",
+      "published": "2026-12-14T07:08:00+00:00"
+    },
+    {
+      "title": "Gas Prices Near Bottom, Diesel Prices Have Room To Drop - Southern Farm Network",
+      "source": "Google 뉴스 (oil prices)",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQnFtWmlMbmRmRjhiN1V3ZHQ0QkU5TV94V21LMkJRTTVlY1pBMkNoS01LQWxVeFR1Qk9sZDNURlkzQmttUXNSU0tDZ1B3Yi0ySy14WEZSNWdtdWgwZ2hmellROWtaSHZWdFpLMTlEM3ZFdDEzb3o3eHYzN0lQWng1QklqTC1yMnpVVkZWYkJ3Y3NodjNkQ1E?oc=5",
+      "published": "2026-12-14T07:05:07+00:00"
+    },
+    {
+      "title": "[반도체 호황의 역설 上] '고성장=호재' 옛말···은행권, 기업대출·건전성 개선 '글쎄' - 서울파이낸스",
+      "source": "Google 뉴스 (한국 경제 전망)",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42eDBQa3JQR3dBOGxUVlpYVTN4S2YyMndJYV9KQWp4OE1HOThvMUJLdkU1aE16bFJOdXdJVGJhdHBxb1cwdWoyOWVXUmpQMzQ5UE1LTG5nSHBkOGczcUtyWVBYOXB3YS02Unc?oc=5",
+      "published": "2026-12-14T07:05:00+00:00"
+    },
+    {
+      "title": "[증시-마감] 하이닉스 자사주 매입 막바지…코스피 1.3% 상승 - 연합인포맥스",
+      "source": "Google 뉴스 (코스피·증시)",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tcWVlZXNvTUVFUWZ6QVlzOFctZjVsR0ZuYnVDWlFNZGNNSjJoYWRWZFI4QXpwd1p6UlZYUWZVZWdFSjdXc1R3anI2TkRTUllJeS1IQzMtN3h3LWpYdjJQSHZab0hzUnhaLW92bHU3Uk0?oc=5",
+      "published": "2026-12-14T07:04:05+00:00"
+    },
+    {
+      "title": "덕산네오룩스, 중증·난치질환 어린이 위해 서울아산병원에 5억원 기부",
+      "source": "한국경제",
+      "link": "https://www.hankyung.com/article/202612148922i",
+      "published": "2026-12-14T07:03:54+00:00"
+    },
+    {
+      "title": "Bank of England set to raise rates again to tackle Iran war inflation risks - Durham Herald Sun",
+      "source": "Google 뉴스 (central bank rates)",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zcXFtNXBmVjRINDRGak9fSy11MXFFbUNycF9kaDA0QmdMN3RyQXRxLS12MnBrdUt2NmlrcUItaFRsa29Xd1VPckJYdHNpUTRNLVZLcjV2ZTZaX0E2Z0VxTV9BY1p0LWhCdDkxRURsdFljak5ucWo3cEhtN3d5MkE?oc=5",
+      "published": "2026-12-14T07:03:02+00:00"
+    },
+    {
+      "title": "피치 \"韓·美 모두 내년 상반기 두 차례 금리 인상\" - 연합인포맥스",
+      "source": "Google 뉴스 경제 (한국어)",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1uRWJKSjhwWHNRaThGYW5PT3c4VHljY1B5SHcyd2JPbW1LdW91cUQ1UHJ4S0dmMGE5TldKNnlhaW5kSVdDUlpxRFJuWFBmUE5wM2s0a3lZQlBQMnJscExaUVk5d2hYRXJnX2Zodkp1WVg?oc=5",
+      "published": "2026-12-14T07:02:34+00:00"
+    },
+    {
+      "title": "반도체, 사상 첫 전체 수출 절반 돌파... 중소·중견기업 ICT 수출은 뒷걸음 - 한국일보",
+      "source": "Google 뉴스 (수출·반도체)",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5MZzYxc3hJYm9fZUhpU0QtQXZNaGtnaE9uX3E3MXlxWVhqdmtZZVU3V0FRUWxyal9lcFp2UWdvMGxNTHdRdlRmMUJzWVhwWVg5cEY1OU1jdTdKVHpnYUR1QmhGLWlnU2E2dDBTNExpX0Y4QjjSAXNBVV95cUxOTGc2MXN4SWJvX2VIaVNELUF2TWhrZ2hPbl9xNzF5cVlYanZrWWVVN1dBUVFscmpfZXBadlFnbzBsTUx3UXZUZjFCc1lYcFlYOXBGNTlNY3U3SlR6Z2FEdUJoRi1pZ1NhNnQwUzRMaV9GOEI4?oc=5",
+      "published": "2026-12-14T07:01:00+00:00"
+    },
+    {
+      "title": "[초점] 서울 아파트값 2주째 하락…\"대폭락 가능성 낮다\" - 자본시장뉴스",
+      "source": "Google 뉴스 (부동산·대출)",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16amNrQVM0VVZLaXAzLTk2QnVsZW43SEhUalpTdTJsNW53cVd6SzhYdVJjTTVBMDgtbEdrWlhoNGRSYndTTU5FNW9qREhjYTFNanZZN284dGVTY3QtX1RpREZxOFBVOG5o?oc=5",
+      "published": "2026-12-14T07:00:00+00:00"
+    },
+    {
+      "title": "설렁탕 HMR 출고 71만 개…이연에프엔씨, 연구개발 전문인력 채용",
+      "source": "한국경제",
+      "link": "https://www.hankyung.com/article/202612148871g",
+      "published": "2026-12-14T06:58:13+00:00"
+    },
+    {
+      "title": "반도체 속 '티끌' 찾아 큰돈 번다…HBM 열풍에 웃는 기업",
+      "source": "한국경제",
+      "link": "https://www.hankyung.com/article/202612148902i",
+      "published": "2026-12-14T06:58:05+00:00"
+    },
+    {
+      "title": "기준금리 인상에도 은행주 약세… - 매일경제 마켓",
+      "source": "Google 뉴스 (한국은행·기준금리)",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5LN0V3SWhZMm5zaU9tdUxmT3Fuel9EYzd3UG1RUG5tUVkzX09hbHN5RVBKaUp1RVBBY3hqamkxMW13VE1JZlZHenU3Y1dkT2EzUGc?oc=5",
+      "published": "2026-12-14T06:57:49+00:00"
+    },
+    {
+      "title": "일주일치 일을 8시간 만에 '끝'…10m까지 키 크는 로봇의 정체",
+      "source": "한국경제",
+      "link": "https://www.hankyung.com/article/202612148868i",
+      "published": "2026-12-14T06:56:15+00:00"
+    },
+    {
+      "title": "Asian Equities Rise as Tech Stocks Rebound - WSJ",
+      "source": "Google 뉴스 (oil prices)",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOUNrYXUzNkV2STBnS3BOMTdPb1BXbUNSeXJ1RjUtZktlSU5wU011dU9QTDNPTF9TMkdFT2tVZW8wa1dwSDEtZmwtbHZlN2tQOTBBdDI0dXVxb3BPbF9Ka0FYRGlacDNybUJKM1U5VUJnWERLWTk5ajZLSVFqRHowRDM4TEJvVGxTUDlneXFCRQ?oc=5",
+      "published": "2026-12-14T06:56:00+00:00"
+    },
+    {
+      "title": "\"AI 데이터센터 식혀라\"…삼성·LG, 공조시장 승부수",
+      "source": "한국경제",
+      "link": "https://www.hankyung.com/article/2026121478311",
+      "published": "2026-12-14T06:55:13+00:00"
+    },
+    {
+      "title": "[경제+] 키르기스스탄 경제 전문가 \"中, 글로벌 경제 성장과 지속가능한 발전에 핵심 역할\" - 내외뉴스통신",
+      "source": "Google 뉴스 (세계 경제)",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jQ1U2Z3hzMVdiYWFKR0lHR3BUbllBVHZmaGVvcTBMR1QtWk1pS3h6Nmh6bzVfTnBSdnA5N2Nva2t3UjB3SmIwS19ZMHQ4T1BaTDRzTWpfby11QkxDSnpmZmR1UVpGT3VSVVJYTVNB?oc=5",
+      "published": "2026-12-14T06:54:54+00:00"
+    },
+    {
+      "title": "한국은행 \"정년 65세로 늘리면 근로자·은퇴자 모두 이득\" - MBC 뉴스",
+      "source": "Google 뉴스 경제 (한국어)",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42WFNqQ1BGV0hBUktkNHliMm5UVFRBUFRIRk0xeTdOV3RJWjVSOFRJVVpzVEI4MDlyOFRsOXI4YjZyRGMxUlBveHNYMmVJOVhQbFVvSWpMcXZ1amFpMFl6S2tuN3F2OGphRjNreDhWc2dyUFhDY0HSAXZBVV95cUxOa1l6T004RW1sdlhPb214OGQ3TlZyNlZaTldyWVE3dmxkLWlyU2dReDlWeTZ0Rkc0dlEzb2ZNM0dBd01KM1NfckhmRjZTdHc4SUdfSF9LRWNZN2lRb1pubHlOMC00QWF1OTRiTWJyY0JrN3UwNnN3?oc=5",
+      "published": "2026-12-14T06:54:14+00:00"
+    },
+    {
+      "title": "[증시 레이더] 코스피 1.32% 반등⋯美 기술주 회복·유가 급락에 5,130선 - 포커스온경제",
+      "source": "Google 뉴스 (코스피·증시)",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WRzk4c0RqaGZhRjlIWThONVl4eGpHZ3A4NktIYnIwY01CZGxVb0xHTDJoazAyWVpPRi1kNFNHcUVKMmpPcU1oVWJMb1Z5MV9HZTc1dW0zaElLS29icE5r?oc=5",
+      "published": "2026-12-14T06:54:00+00:00"
+    },
+    {
+      "title": "비에이치아이(BHI), 수전해 스택 국내 첫 신기술 인증…제작비 65% 절감",
+      "source": "한국경제",
+      "link": "https://www.hankyung.com/article/202612148885i",
+      "published": "2026-12-14T06:53:56+00:00"
+    },
+    {
+      "title": "장 보려고 사람까지 모은다고?…8조 대박 난 '이 마트'",
+      "source": "한국경제",
+      "link": "https://www.hankyung.com/article/202612147933g",
+      "published": "2026-12-14T06:52:42+00:00"
+    },
+    {
+      "title": "걷고 뛰는 건 기본…이젠 로봇 손이 승부처",
+      "source": "한국경제",
+      "link": "https://www.hankyung.com/article/2026121478411",
+      "published": "2026-12-14T06:51:52+00:00"
+    },
+    {
+      "title": "Documents show Vietnamese authorities have approved plans for a $920 million Trump Tower in Hanoi - AP News",
+      "source": "Google 뉴스 비즈니스 (영문)",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWUFiZEpmVHFxVUx5cW5SY3NlMGdwYzNuaTBWX1lzanJwVzlyYjctdTB4b05hWWhycFZWejdWT083Sk9wcDU5S3pFb0RKcG15SjlJT1hkUVA3eHliaVMtajV0S3RvNk51T290Vnd6ZVZ6SU81WC1adEdIRFJtaVNvcDhFaGpQV3JvZjUxWDRB?oc=5",
+      "published": "2026-12-14T06:51:00+00:00"
+    },
+    {
+      "title": "승조원 없는 '검은 군함'…HD현대, 안두릴과 무인함 시장 출격",
+      "source": "한국경제",
+      "link": "https://www.hankyung.com/article/2026121478461",
+      "published": "2026-12-14T06:50:39+00:00"
+    },
+    {
+      "title": "한솔PNS, 이엔에프테크놀로지 울산공장 AI 전환 사업 추진",
+      "source": "한국경제",
+      "link": "https://www.hankyung.com/article/202612148855i",
+      "published": "2026-12-14T06:50:39+00:00"
+    },
+    {
+      "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+      "published": "2026-12-14T06:49:05+00:00"
+    },
+    {
+      "title": "깨끗한나라, 소비자중심경영 우수기업 선정…공정거래위원장 표창",
+      "source": "한국경제",
+      "link": "https://www.hankyung.com/article/202612148862i",
+      "published": "2026-12-14T06:47:10+00:00"
+    },
+    {
+      "title": "Peskov: Global Economy to Dominate Upcoming G20 Summit in US - 8AM Media",
+      "source": "Google 뉴스 (world economy)",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQXBXQXUtdTZtcklaX1doNW5oa2NVYXpIcF9TSTFEbEV5R3Qzay1TczZqMl8tRnBNcDJpNFZacWY5eWVTYzBmcWVzR0ZDenBvSFRqQ2tXcTg5UXRvWDdoYVducXFIUmRFMjN5a3g4Z0ZkRzZtTmVjLVp2MG5uX3VkVGdoWlpIUkluOXc?oc=5",
+      "published": "2026-12-14T06:47:09+00:00"
+    },
+    {
+      "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
+      "published": "2026-12-14T06:45:07+00:00"
+    },
+    {
+      "title": "[경제 포커스] 美 데이터센터 운영사 건전성, 韓 반도체 호황의 변수 - Chosunbiz",
+      "source": "Google 뉴스 (한국 경제 전망)",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTTFCOVlwcEtJczNaOTFMZzFYb2JxTGx0aUMzeWJhN3JfSlVtQ1A2cG05MHNXcVRSWkdrYi11ME5SUlVxM19Xbi1EbmpQZTFzYVE3QkJ0MHZ4ckNxeWtUbk1CM2k2LTdDRl9ENHRjbjktSld4b1BuWHliYlhRN3BVUkVyVTlpUUpiSTRvVmY0eC1yM0p5bzBYamt30gGaAUFVX3lxTE9NMUI5WXBwS0lzM1o5MUxnMVhvYnFMbHRpQzN5YmE3cl9KVW1DUDZwbTkwc1dxVFJaR2tiLXUwTlJSVXEzX1duLURualBlMXNhUTdCQnQwdnhyQ3F5a1RuTUIzaTYtN0NGX0Q0dGNuOS1KV3hvUG5YeWJiWFE3cFVSRXJVOWlRSmJJNG9WZjR4LXIzSnlvMFhqa3c?oc=5",
+      "published": "2026-12-14T06:44:00+00:00"
+    },
+    {
+      "title": "한국 ICT 수출 778.9억 달러 역대 최대… 반도체, 전체 수출 절반 넘어 - 테크데일리",
+      "source": "Google 뉴스 (수출·반도체)",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1wa1NIWnJEd2o1bTFtWllJYl9qSlFtZ1FOeWd4b2hKWmxZMFFfeXFfZEpSdmtHUWx1V25VYnA3cGZZVU9yWUFOZFRENjJPYWRSQ2IydDdPeFF3anduQXdhQ21sSER5UXlyU01iX0x30gFyQVVfeXFMUDZaQU9lTEFqRFF4MXJSeG5Gd0g5Y2VaNE9aaExqX1pzRE16T1Z2WVVicENvZHNxWjBzRVBZeG1tVTNOYVBxZl9QQXN1S3hITXQtYlBvSTFKOVhXdXlYcHJJek5fR2pnLTNOZGNSUFRMbWFR?oc=5",
+      "published": "2026-12-14T06:43:52+00:00"
+    },
+    {
+      "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
+      "published": "2026-12-14T06:41:02+00:00"
+    },
+    {
+      "title": "Oil Prices Rise after Hitting Four-Month Low - Fana News -",
+      "source": "Google 뉴스 (oil prices)",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbXg5OE9DT2QxOUctOFZmTnU1R0dxS1JacDJDdFNHLUg0ZHJzZDliM2VEQUNBbjdQSHBqS2NIX0ZhNzk3Qm93bnlqRWJFYXZqcGpzVU9objd6cWw1Z2FnaWVzTlUwdEN5RHBTTmhTVkhMLW1FNjl6cF9jZ2c2SDhkLUtVY1FHeVg2Q1E?oc=5",
+      "published": "2026-12-14T06:40:45+00:00"
+    },
+    {
+      "title": "코스피, 외인 7거래일째 매도에도 5100선 회복 - 스트레이트뉴스",
+      "source": "Google 뉴스 (코스피·증시)",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5LZXc0bmtoYlI5VzRHVkVfVGhCWG11Tm1GTnIyYi1GTU1CTjcxSGNidGltVVQ5Y0xiZF9yY1hTOEwwR3VfVjU0dmpLQTN1UXJaYVdBblp3REcxU2k5bnp5NDNmMFloRXFkd1J1dGplblpCUm_SAXdBVV95cUxNWUc5ZlJ3U2htNmpWOGtkUGZNbXhaNmFjXzhUeVhTaEVkT1VqbV9pRERHdEp1eDk0cGNjZFVJRWRpbk1YT3ZHeWc5VjB4NkNZYmtMUHg0dmI4dXNUTFJJT2l6WWp5WExYMlFGb1MyVHF4ejhlLUNfVQ?oc=5",
+      "published": "2026-12-14T06:39:49+00:00"
+    },
+    {
+      "title": "속보 코스피, 1.32% 오른 5,131선 마감 - YTN",
+      "source": "Google 뉴스 경제 (한국어)",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CeDBrWFZZRkJzRnZKVEwzMkx0M056T0ZXNG1LYkNFM2pBQXI4QUlCeXByOHJJbnU2dG9XN3pmMEJZMGNJSWloOWVtNjhObXZmYnoxc3YwakdUS2lMSUE?oc=5",
+      "published": "2026-12-14T06:38:00+00:00"
+    },
+    {
+      "title": "[오늘의증시] 12월14일 코스피 코스닥 - 뉴스1",
+      "source": "Google 뉴스 (코스피·증시)",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE42R2NTTlNPTG5RSS1ReDZraG9KZmtkUU9MVnljblYwaDN5a2lYNzRnSWE0YU9TS3FYMWhtVFhFVUpLWjF3Vks0ek91VQ?oc=5",
+      "published": "2026-12-14T06:37:50+00:00"
+    },
+    {
+      "title": "\"집 사느니 단독주택 월세로\"…고금리에 웃는 美 임대업체 - 한국경제",
+      "source": "Google 뉴스 (부동산·대출)",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hd3dkQVV1MDJnU0ctMVdaWTh4QThKcFl3Sm1sazRQNG5iSmdwc0NYY19YWkQtbmtOazBDbDJMT0VpWFNRV25xREhlWmR1ZHZfZUVTc1llM3d6Zw?oc=5",
+      "published": "2026-12-14T06:34:47+00:00"
+    },
+    {
+      "title": "Higher interest rates are not the Bank of England’s fault - Panmure Liberum",
+      "source": "Google 뉴스 (central bank rates)",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSmNnM3R0ZU10WEk4RXdFelJhUUx6aEltU0trYi1kNlhzQlcyTzJpcTVUZVhBZ21PYU1BN1JVUE9ZUEpiekxiT09Zc0FrN1dYQlBRWEpISVh5TEFyZUdrRzhwWFZLNHVHY2lkSkpnWTZSMXM0T0dIYXNiNDRWQldNTzI0UjNhU2xObVFHQ0pn?oc=5",
+      "published": "2026-12-14T06:34:02+00:00"
+    },
+    {
+      "title": "China removes German firm from export ban list after Xi-Merz meeting in Miami - South China Morning Post",
+      "source": "Google 뉴스 (China economy)",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNVM2eFhmYXJhcllKYXRFUGU4aWFyNXRCZlNCWWRDZnFaWkNZVnNkSVZTTGJfY2w1VTI1R3htSWd0Rkc0R0RaZ1ZielpaZ0Q2VFBhRGVkQWJqaGR0VmRmbUJtLVJGdmR6aEh4eEt3djJhTFVPMHJVN1Nubmg4czhreTc3SzhIaVhhaVdwNzMzZmRZTkl6Q0ZJeU9nRHVIMnE3UFZsaVVuTURodDZQeDVMUVoydkRjc1V3enhZd3o3UjVpTjZvVUE1TC04TjNhZTdKZno4Qw?oc=5",
+      "published": "2026-12-14T06:31:50+00:00"
+    },
+    {
+      "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html",
+      "published": "2026-12-14T06:27:40+00:00"
+    },
+    {
+      "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins - CNBC",
+      "source": "Google 뉴스 (trade tariffs)",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1odGFxLUkxbWxLR0V2cjRnN2NpTG1JajNqM3E4S2ZQNVNPcXhyOU9wdzVIV3MtMzNCQnZRN0RQQnVUeHhLZGtCRVdlTmVfSmFwZDBjd3pkMWFNeEQ3aW04UDVUb1Q1OEtYd25SbE9nc0dlLWhvdVIxOVlyUjVWZ9IBgwFBVV95cUxPNnI4b2I2SWpBQUJLRVg0RnRsR2M4MWl3RWdja1Z3TEtNQkVTcVlwdzducXZMRDFZakl2MVJnalNfZ2tmUlp6QmxkMEJxMDhDYWpkWVlMeFA1VUprV1Q1dDZYV1FRQThxSkhnb25wblhuUnpqREw4cjRNNzBadDM4RU1idw?oc=5",
+      "published": "2026-12-14T06:27:40+00:00"
+    },
+    {
+      "title": "Would you charge guests for a Christmas meal?",
+      "source": "BBC Business",
+      "link": "https://www.bbc.co.uk/news/videos/c52e8yze8477o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-14T06:25:50+00:00"
+    },
+    {
+      "title": "지난달 ICT 수출 ‘역대 최대’…반도체가 전체 수출 절반 넘어 - KBS 뉴스",
+      "source": "Google 뉴스 (수출·반도체)",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kOG1XNTRRcHV2MklwWTZrNnRxdDZSZFhORjVxeks3M0VnR2w2RmpFeXQ5V28yWUY4RzYtUEVtTzRsYkpjaEJ3blVpTXpydTNLWmt1VURrRnQ3UHc?oc=5",
+      "published": "2026-12-14T06:25:00+00:00"
+    },
+    {
+      "title": "Christmas easier for families in need thanks to donations, charity says",
+      "source": "BBC Business",
+      "link": "https://www.bbc.co.uk/news/articles/c6p3exg2kqgzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-14T06:22:02+00:00"
+    },
+    {
+      "title": "AI 투자 열풍에 ICT 수출 역대 최대…반도체 수출 630억달러 돌파 - 산경투데이",
+      "source": "Google 뉴스 (수출·반도체)",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBfRkNvcF9HaXNKdnpuMGtLMnpLMnA1SEQ4OWtsRmotNTYtS1pQbEFBeXNuSzBKUnRBb0laRHZHaGVfUGhzQkZLOFRzVWxCZmFJZngySHJteTJmWTVGNnpkb0czSUVWdXplWU5GU1NVaUJtVEtr0gF0QVVfeXFMUF9GQ29wX0dpc0p2em4wa0syeksycDVIRDg5a2xGai01Ni1LWlBsQUF5c25LMEpSdEFvSVpEdkdoZV9QaHNCRks4VHNVbEJmYUlmeDJIcm15MmZZNUY2emRvRzNJRVZ1emVZTkZTU1VpQm1US2s?oc=5",
+      "published": "2026-12-14T06:12:55+00:00"
+    },
+    {
+      "title": "반도체 수출 첫 ‘전체 절반 돌파’… 11월 ICT 수출 778.9억 달러 역대 최대 - 기계신문",
+      "source": "Google 뉴스 (수출·반도체)",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yU2d6S0hnODRGamVsalVoRUt2U0t0SkRJTmhLWmdEWHBQVG1OZDNHZTRqczlrMzhqcktCeTVkWkxaWmtaU1YtcWJEb2pneDd1TlAxVnloNDA0dmsyQW53Q3hjWGVnNzg?oc=5",
+      "published": "2026-12-14T06:12:07+00:00"
+    },
+    {
+      "title": "외인 5.7조 팔아치울 때 개미만 2조 줍줍…5000선 코스피, 반등할까 - 머니투데이",
+      "source": "Google 뉴스 (코스피·증시)",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zckRXSDJfdVhDc3E3ZUE0dXkyZ2dBX3lHYm5ZZWJIbDlpYXRoZHZEeVkwdkE5V3RzQUEyR3FKYmhraDVwbkpDRWMxUHVFU2lub2pMSW5DVmgtb2tLaUVqT0VIbS00eEJo0gFuQVVfeXFMTXRKT1F3N21vbW5yUFU0N1dXTExSdVdGaUNoUXV1UjMtSWl3NVptVHotNVE4TnJEZktod20yZ1VyaXJsS2Zfc1lKdmFHSFZLbmFBbFpGaElDdEVZUHNza05MTkpzNVg1T3VBM1pHMnc?oc=5",
+      "published": "2026-12-14T06:11:41+00:00"
+    },
+    {
+      "title": "Oil prices rebound after reports of Houthi attacks on Saudi Arabia - Crypto Briefing",
+      "source": "Google 뉴스 (oil prices)",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMUNNdXlkZlFxMXFuU0dWTERJQk9XODhKdnBhb3FFZ1RUV1NPc29CenNJNTVfcEMwLUZMOWhvUlVxdExVTTNBYjVGbmg1WlcxWU5sYjE3RERqeHU2RWtOSjZsVkhxNlVkN0pzMTFhYk1MTy1zdXhmaklNUVJzaVZFOFh0RXhfcVRvUWVKT2U0bmwyV2NIWllyWHpn?oc=5",
+      "published": "2026-12-14T06:06:10+00:00"
+    },
+    {
+      "title": "韓 수출 절반이 반도체…ICT 역대급 호황에도 중소·중견기업 역성장 - 아시아투데이",
+      "source": "Google 뉴스 (수출·반도체)",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VWTh1Nm5YOUZ2MXNJcC1pbU93a051Z1hVb2tOOGI4eGRKcDhTOGhpTWV2N0JMQWpkNGhMa1hUbzdPYURuVGQ0YV9MWkhUenozSktCM25CTUEyTGZOUlB5RVZ3VmMwMmFOeDk4T0RR?oc=5",
+      "published": "2026-12-14T06:04:18+00:00"
+    },
+    {
+      "title": "ECB Rate Decision: What to Expect on Dec. 17 - Morningstar",
+      "source": "Google 뉴스 (central bank rates)",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOHZoaWowOEZYWjFVS09XRkhmTzBmNmhMT2ZwMTl5U1RjQnpIN0dUcEhzZW1NeVVxQjJ4WmdMczRManRXUnFzdUxjSnNNT1R0YjduSExVZ19SQUwxODFUMzNQaER4VmpQZEJRSVFla3VDeDZ1RTItQ0Q2Q2hQUkl2R1lQYU9rRHZC?oc=5",
+      "published": "2026-12-14T06:00:00+00:00"
+    },
+    {
+      "title": "美 이어 英·유로존·日도 금리 인상 전망…글로벌 재긴축 확산 - 프라임경제",
+      "source": "Google 뉴스 (한국은행·기준금리)",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4clE1bGVhQXI1TzU2eGJ5TUxKY1RyRHVFN0JWbmNON3oyUkw4aG1TeXFzN3U4eGQ3ZVMySXdWSW1USnlzeDZVS2oyMHh2X3JmMHZER2JnM1A2TDRrRV9jT21xV0VJdw?oc=5",
+      "published": "2026-12-14T05:55:24+00:00"
+    },
+    {
+      "title": "Dollar advances as traders await slew of key central bank decisions - Reuters",
+      "source": "Google 뉴스 (central bank rates)",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM1ZuUGYwSEtEc3d3RUtreXp1YmpsSEZWYzUxT0p2azQ2Sm5PVWdZR3pPUmlOR3ZZMVJORGF4N3BfZXBQTWVrRmo3Zk1xeEVYQTF1WTlzTTA5WXFSYzdpLU9xUnJLTXVSUWlaUF9ObHZwVlZndm9LTDlXTmFrTlVuS1o0X3dscGZ1OEk5c1NPRHVuT29qN1ZFT1dUNkx2VkVaT1ZEOTd4SGdEdlE?oc=5",
+      "published": "2026-12-14T05:54:28+00:00"
+    },
+    {
+      "title": "Oil Prices Rebound After Reports of Houthi Attacks on Saudi Arabia - Crude Oil Prices Today | OilPrice.com",
+      "source": "Google 뉴스 (oil prices)",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPN0h0TjRvb3RqYXFFS2lxSlpUUTJ1NEl2T3JwRE41YnRDdmluampHQTVwRkVqMmpKa293bGZFR3RCMTVZcGZseldVMXc3SS1xN3dKUHhLc084cFBHZWNULUVUODdKNzVFNFpJSlFqd01WSGdLcjYwSXp2VWxhVE9YZk1wbkJwdmJBYmJocnBEZGd3a3c2R29SZ1dTcDVfaGJWaURyRHFlSzg4SkVlczhnQWhPcUtyNng4b3JPRUtHUdIBxAFBVV95cUxNSF9icHc1dGwtRVNlWGFRX09qTDdBQm91WWk4enM3MVBuTFlFR1ZuSG1xeU8zd25YQXJhVFZsbUM4RDAzdXl3VnVMeVpOTFYtU2tkVExKUzV0OGdad1BZN0hUaDVVMnB0RU9jMlZJd0tUcFh4MExHeEFMVWxxVC16VlE1SmFFT2NuRzFIWFhldmx2VDNvNlR0NUo3MUZtNngtZHUzT2tESUo1d0dEOEFrVWRYNHJmM3NMU1o5N08wT3RTb2JV?oc=5",
+      "published": "2026-12-14T05:50:00+00:00"
+    },
+    {
+      "title": "반도체, 사상 처음 韓 전체 수출의 절반 넘어…11월 ICT 수출 역대 최대 - 동아일보",
+      "source": "Google 뉴스 (수출·반도체)",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10cEFBakk5bHltZ2djTl9vcmJCdlB3MHU2SXZWSDh4U1BlZEJqLWc4d1ZhQ1ViRG9KUjhkNnVRZFVpaFpFekx4YV91ejhpS1FqVDhCbzY0b2xmMUw4LUNneUlQWFZnRXJVWHVwMi02cUpqLWdFd0HSAWZBVV95cUxNVTJNcFVQam5Wc2xaMGxFenUtSHpBdW9Gb3hvaWdEUzdMRDRfVVl6NnlWb29KeXIxT3dxYTJpSXZKX0ZJXy03b1B2b1JBTkRiaFFKMjZLclZHdmsxUDY0NTVWeXlCU0E?oc=5",
+      "published": "2026-12-14T05:48:00+00:00"
+    },
+    {
+      "title": "Miami enters G20 time, three key things on focus - Global Times",
+      "source": "Google 뉴스 (world economy)",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vLTlfS2xNQWdPLTJkV01rN3owSGk5ZGJxQ3F5LXQ2NVRIUmVIZEFoYW1lZUY5RmJNQUFLOWpYMUl2bVpzNEptbi1PZl80QzdMR3J6NldsQjBheXVoRXpCYkZB?oc=5",
+      "published": "2026-12-14T05:41:00+00:00"
+    },
+    {
+      "title": "양극화 심화 속의 2027년 중·소형 상업용 부동산 투자 전략 - SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스",
+      "source": "Google 뉴스 (부동산·대출)",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BVjFmR0w1TzhpZEdqX25Td015Q2tyaFNyc3dCRmVfZHF2b1RZQTNzRTgxdlNNZkhBbkdldHJJWWt3RVBjU2FfUnBnTU13TXc0R2V4amVLajFBNXRiOGZvMGxwSVhxNlZR?oc=5",
+      "published": "2026-12-14T05:40:02+00:00"
+    },
+    {
+      "title": "세계경제포럼 \"2032년 AI 1900만개 일자리 창출\" - 포인트데일리",
+      "source": "Google 뉴스 (세계 경제)",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2TFVZd2RhTjgwbm1FeE9yemFmdl95MkZrSUxFbVlsNkdNVHBWY2NBMWoxSVoxcndFOHBMRmFSOVowSEpqQVNaRUVheTdJZ1J2REszSFZuV0dlR3BWa2xNc0ZXZWxIbWhTcm45R3dubW8?oc=5",
+      "published": "2026-12-14T05:36:18+00:00"
+    },
+    {
+      "title": "하나증권 “연말 코스닥, 코스피보다 선방”…로봇·반도체 주목 - 디지털데일리",
+      "source": "Google 뉴스 (코스피·증시)",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iU2JUbDdKYTd6bnpLRnNya2Z6eFBMSmJ2UDdWYk9ocGhwc25yTWF5UjFjREZnOFY2dC1lR0VwVTU5RVNvb1lPXzZmMmhIbHQyR1NNTUZWRzlwMGtLOXFPUXFaVk4?oc=5",
+      "published": "2026-12-14T05:28:58+00:00"
+    },
+    {
+      "title": "뉴질랜드중앙은행, 콘웨이 “환율 개입은 항상 선택지” - 토큰포스트",
+      "source": "Google 뉴스 (환율·금리)",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1SUU0xa3llLU9Cd1dCSlk2WXdqS3NiY3c5SnlYSjNjLVhaeklLRkJVdnNGSFBHWWhFZDFwczV6TmtLdWs5T196TEU2Q2lqUkhHaGNqWHFsajduZktJ0gFcQVVfeXFMTVJRTTFreWUtT0J3V0JKWTZZd2pLc2JjdzlKeVhKM2MtWFp6SUtGQlV2c0ZIUEdZaEVkMXBzNXpOa0t1azlPX3pMRTZDaWpSSEdoY2pYcWxqN25mS0k?oc=5",
+      "published": "2026-12-14T05:25:29+00:00"
+    },
+    {
+      "title": "11월 ICT 수출 206% 늘어난 779억달러 사상최대…반도체 265% 급증 - 뉴스핌",
+      "source": "Google 뉴스 (수출·반도체)",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9iYjFVSUNtNFVZMGtXblFwV040dnRoU18wSTZoTmJ3VjRzQVBETlhLSTdlb1owRThXbUVuN1RIOWtfM1dYaDN5TlpJb0hlOU03b2h4VDAwb3NxdmpO?oc=5",
+      "published": "2026-12-14T05:21:00+00:00"
+    },
+    {
+      "title": "시진핑의 글로벌 경제 거버넌스 구상...핵심은 ‘발전’ - 중앙일보",
+      "source": "Google 뉴스 (세계 경제)",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93dnN0Nm1PYnFPZW93TEpOV2Zrb3F6Z3ZZekdGWkQ2VUZpWE9DQ3ZROVYxd0xpaW9NZ0RTczNCVDBTUnVLbWtaVlRKUUNxTTdTSy1mRElR?oc=5",
+      "published": "2026-12-14T05:19:53+00:00"
+    },
+    {
+      "title": "Why Japanese Business Optimism In The Tankan Report Hides Real Risks - ИФЗ РАН",
+      "source": "Google 뉴스 (Japan economy)",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeVVyenBLX3QwZ2dvM0dGaU9rU2tfOUY3dHJNb0JpdThrMEZ2Sm9YYndMZ1MzdGlBeGxVUUtmRFpzNEFaRmVOcm1ocktMUWxvOTNVVWVtTDRmS0IyUXQwSHlXUWxhUTNpT3F6UGo3NmhCSG9OS1NQX1lqLVl4WWJaWThfX3NSRjVoVHc?oc=5",
+      "published": "2026-12-14T05:17:59+00:00"
+    },
+    {
+      "title": "Japan Increases Defense Budget 1.5-Fold as U.S. Demands More - 조선일보",
+      "source": "Google 뉴스 (Japan economy)",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVGkzZjF2alRMemJ1eEtGUVY3Q3RWOFZVOFZmaHh4RDB5cFlnMlJGZkstUWpURjlHWDNKZlVKNllXdEFGSG1CMVJIcFlBYUVjWVBqQ29obW81UjlhcWJOQkZVQ3pkczUtNDlZVTNxUTZHbkt2LW9BY1RCS0lEeUJsc0tFNUs?oc=5",
+      "published": "2026-12-14T05:17:36+00:00"
+    },
+    {
+      "title": "[금리의 역습]④ 전세에 남아도, 월세로 옮겨도 ‘주거비 쇼크' - 한스경제",
+      "source": "Google 뉴스 (부동산·대출)",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JX1oxYmRpSFNXLXVhbGhhUXA4ajQyR3JmTFkzcXFOcTBOVnJTNzB0bWlMbjVEMlBFdjNWNTM0TTdnQWVsUW1TN29Ldkc5bzhOdHNJSUJXZTdEcWNqc2xZZ0tFY3k4dXNTTHFV0gFvQVVfeXFMTnU5bkFvRExQZEg0V2NweVVmTTFTZnI5U3FHdVNFUDRha1h3MnlzSTlpRTRDYm9VeEo5aGJ2bzFHcThNN0wxNG8zUU5PMDF2eC1JOGJramlIb3JFdDBoeXVyUzh3S2Q0MmhKTmZtTXlB?oc=5",
+      "published": "2026-12-14T05:16:29+00:00"
+    },
+    {
+      "title": "BP Agrees to Sell U.K. North Sea Business for Up to $3.6 Billion - WSJ",
+      "source": "Google 뉴스 비즈니스 (영문)",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcHIwWG9OMldBLVU3bEgzTVkxZWtLTEJiTlBQUDRzTFB5RTN0eVFmT25DYWNvVjhEUDJ6MGdGVWtxSU5nbEdqR0dxS0JNSmlEWWZUanJsZWdHTEJqdnI4X25XRENiRWhrOUVQWTlJT1EzR1ZFVmFpUXJpN1o2X3FFN29JNkk1R3ltTmtWQTJkWmZFOUhnLVVxY0VWMjJOWW0tTWd0dVhQVXZxSEM5WWE4Sw?oc=5",
+      "published": "2026-12-14T05:10:00+00:00"
+    },
+    {
+      "title": "Trump's wild west trade policy is headed for a reckoning - Responsible Statecraft",
+      "source": "Google 뉴스 (trade tariffs)",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuUS1Bd3psemlIYlFvb0ZjbUhSNUhNSkl3SXhTaDFINC1ROGFna0pncTJTNGVGRUpWanlGSWlUMGVZd1c5TGxuTXFQV3IySm5CY0pjV2xmaUpzc01kSFpZQmJzOWQtSkpXTEp6ZUZJQQ?oc=5",
+      "published": "2026-12-14T05:09:08+00:00"
+    },
+    {
+      "title": "Tariff Turmoil Persisted Throughout 2026 - WWD",
+      "source": "Google 뉴스 (trade tariffs)",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNUpTX01WeV90Wl9KMXBheWg0ZWNzRklXc1RUREcwQk9JU1Bhb0FhaGtZZndFSWlpZWNER2ItSWdsak9ITlZmd1hRak14VTAyTW9zT2FxWmN1YlEwLVZCRjNlSkQtWVh0MnZZNGI0RmJxMUsyd1RmUGg0MjdNXzRWN19qNUoyQndKelAzWkpjTVdxMlhpa2dfVE1NNDZJQ3N0VXR4b0paYlFnSnJRbzdQUGllYU5vdEF1cUcw?oc=5",
+      "published": "2026-12-14T05:07:47+00:00"
+    },
+    {
+      "title": "US, Vietnam Set for Trade Deal as Hanoi Aims to Avert 35% Tariff - Bloomberg.com",
+      "source": "Google 뉴스 (trade tariffs)",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZU5SZ3N0M3VpYmM3aFExbGx1Z0J0MEk5OUpvU1JyOG9ZSGdiV2E1WVo0X0V3dm8zTFVrNW81Z3RqaVFEaGM5aEphaDN6bXlSUmFxU1ZlMzlJblViLUV0NFNRWG1GUkJ6SzJlSXRZc0xSUnFtWW05M2hxWUpaZ3lTVWlhLW5jT1RsYlZlNGVVRVN6M1ZBWVFJOGhiYXpkNmZVR0F3bFZuQzByNF9Fb2paMWJHYU5DOG8?oc=5",
+      "published": "2026-12-14T05:06:00+00:00"
+    },
+    {
+      "title": "What makes Singapore Asia’s economic powerhouse - Singapore Economic Development Board (EDB)",
+      "source": "Google 뉴스 (world economy)",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8tNlVVYlV3bDhEcGdMT0xBZXlGZWJJZXpKakNJbkRYUjlHTDhlYTNnSmxWaEt4TnRqZWhncnRZR19CVGlrZ1g0ZDVPa0NpcVdEemNsZGRkaVg?oc=5",
+      "published": "2026-12-14T05:05:46+00:00"
+    },
+    {
+      "title": "‘금리인상·규제강화’ 이중고에 내년 주담대 7%대 가나 - 매일일보",
+      "source": "Google 뉴스 (한국은행·기준금리)",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zZVM0ZDVtc1JJR0FsbmJhOUxZTGg1M1A2UVl3Si15cnNxZkZoMjVqRmJQTGlLWmxQYnZ3TjJWbGRDYk1kQkp5ZG5wT1VrWnE2b2VCS3h6Q3lzb3RfN2dHREx1T0c?oc=5",
+      "published": "2026-12-14T05:02:45+00:00"
+    },
+    {
+      "title": "\"1만피는 간다더니 왜 이래\"…갑자기 말 바꾼 증권가 [투자톡] - 한국경제",
+      "source": "Google 뉴스 (코스피·증시)",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Xd3FuclJjRk1xMjc0M3p2SWYzQi1iWXY4STdhT3NIMlVaTWJETmEtQTFZN2pTdm1GdmtTSml1WnliTDBmWTcycy1mVFA4NHZNOVBkcmQ2QUdIdw?oc=5",
+      "published": "2026-12-14T05:02:34+00:00"
+    },
+    {
+      "title": "Bank of England Rhetoric Fuels Expectation of Back-to-Back Hikes - Bloomberg.com",
+      "source": "Google 뉴스 (central bank rates)",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTi1yekFXWWk1SEVNbnRyUVRlekpEVVVlYzdBaUNWalNBQldULWFJMVdISTB1bUV3X1ZzUUNJQkd1bExzVzJPcHZQRFhiOVRBUlU5ZFc5V05kVXVqdHpzdy1GRXN5WmJGUDMwR2owQkFmemhyLWJ6NDY3RlBfRE1tTlF1RDljbjBGQ3U0ZEVNS0xjTFFqejVTRkFybVdITTB3VGVJY21EVHFteWNv?oc=5",
+      "published": "2026-12-14T05:00:00+00:00"
+    },
+    {
+      "title": "\"국민 누구나 AI 비서 쓴다\"…SKT·카카오·KT, '모두의 AI' 대공개 - 연합인포맥스",
+      "source": "Google 뉴스 경제 (한국어)",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVVEJfX2dMWW9EUTJXc2JmY0Y4RzhDc2lpN1lIbVNqdXZiRV9UTzc5T0VVTWs2MzAtZDh5b3VRRHpQVDhDNzlpdWRWdEVKQzN0b3lzZWcyVnlWcEtPSjJteVRUT2NjS182TWljeDk4Umk?oc=5",
+      "published": "2026-12-14T05:00:00+00:00"
+    },
+    {
+      "title": "Lawmakers Push a Novel High-Tech Fix to Keep Nvidia’s AI Chips Out of China - Inc.com",
+      "source": "Google 뉴스 비즈니스 (영문)",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcEVHdU5xNTJhcldqOXBkN3VtMWRENDFCLWNGNGhnb3JDRUtqeGtXREpTSTdmU0FqS3YzSVIwaEhlNGQ4WXVDd01jaHJacXN4SGtjUXdlS3VJaWxwXzRYemVVZXBDNC1ReC1CSTBOR2cwVm1KTnV5dXFOYlJlNGxhbmQ3eHJ3MXNDaFBXelZBb1ZsN1BJd1Fyc1JNZS05UEtHenBod0tyWUFQbWZSRzdWNmNKM1hWXzA?oc=5",
+      "published": "2026-12-14T04:59:20+00:00"
+    },
+    {
+      "title": "11월 ICT 수출 역대 최대…반도체가 韓 전체 수출의 51.8% 차지 - 파이낸셜신문",
+      "source": "Google 뉴스 (수출·반도체)",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQZGFqaFdTa2pRMEdXYk9NN29MaGJRZjUxaTFldFd4cVJlaE1ZUDNSb2lLdWlQQnViUXlPOFQyUC04R2pteVMwQ0Y1SmFmeGUybWtSVElNV2VYaHUtSG9ZQWtZbDNsM3NjSE1z?oc=5",
+      "published": "2026-12-14T04:59:00+00:00"
+    },
+    {
+      "title": "산업부-현대차, 생산세액공제 마중물로 전기차 생태계 경쟁력 강화에 속도 낸다 - 산업통상부",
+      "source": "Google 뉴스 경제 (한국어)",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1laDNfTzNsanJFanFUcVRCWkUzempvR2xwMUV4M09idGRJcWwwOGRBV0Q2dlJtY3NCZ001STBsUVB1Y3JuNmxwc1diUGl3aFFzMTBFRUJ6VzZ1eWppaGJGbDlYZWNoeGlhTGZGVjBn?oc=5",
+      "published": "2026-12-14T04:55:29+00:00"
+    },
+    {
+      "title": "국고채 금리 내렸는데…변동형 주담대 차주가 안심 못 하는 이유 - 메트로신문",
+      "source": "Google 뉴스 (한국은행·기준금리)",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95MUVOakIwZUpCNk50d0U2czMxQ0dlTUs5MzFoWDB2NVhHc19sZWZTMnhhUTd6MnRqV1VhT2JxY2xGWThwV1dJOWZQZWtpY05jRWdOdjN3cVJNelBjZE1Zbg?oc=5",
+      "published": "2026-12-14T04:49:59+00:00"
+    },
+    {
+      "title": "반도체, 사상 첫 전체 수출 과반 '독주'…ICT 역대 최대 속 대기업·AI 쏠림 - 전자신문",
+      "source": "Google 뉴스 (수출·반도체)",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5vTGs0QlNtRktjNm1sLW56Vm5waENCSXFyWmVZNmdNRldZQUpiNk9nYV9VdDVfZ2lIbHNRX1NBM2hsdjlyZ0tTdE5id3Q4dw?oc=5",
+      "published": "2026-12-14T04:47:16+00:00"
+    },
+    {
+      "title": "Fitch Sees China’s Economy Slowing Down To 4.4% In 2027 - BusinessToday Malaysia",
+      "source": "Google 뉴스 (China economy)",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeTB2RFBPWVkwY1A5Yl95a2RPSFl3Ni11R3ZRUXNBaXFHYTdGTlhCQzdRQzZBV2lPcnc4Vm5vRWZDbDU0c1JfWTBMY3BmT2FJY0V2WGVta05zZXlrQjRYVVp2ZFJRRXI3MFlhWXR6bEFndU5kVzZaMVFlT0lhQVNvUlNEa0duUkIxUVNIbFBnMG83c3VlWGwtbVdqa0dOY2M?oc=5",
+      "published": "2026-12-14T04:47:08+00:00"
+    },
+    {
+      "title": "Asia stocks rally into rate decisions, Nvidia test - Reuters",
+      "source": "Google 뉴스 비즈니스 (영문)",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOclhuUzRMVU9qQk41RV9OOFFBb3kzbGhtQnZ5UlA5RVR3ZUZrc2FGRmNRUkVLTVZheDAxSWczU19rUEdnYUtjQ1RjbmozZkhoM1BPY1QtX0lUTGgtT0xsaTJuY29mZUJUYWV6dEFBdF85VDRtVWlZQTdLZnJoUUlNT1lpRQ?oc=5",
+      "published": "2026-12-14T04:45:20+00:00"
+    },
+    {
+      "title": "Anthropic boss says 'we don't know how' AI models work",
+      "source": "BBC Business",
+      "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-14T04:45:19+00:00"
+    },
+    {
+      "title": "韓 수출 절반이 반도체…그중 90%는 메모리 - 아이티데일리",
+      "source": "Google 뉴스 (수출·반도체)",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41Yko1MnB4Q2N0UVhfcE1ibEcwQW9Lbjh3MWJPRlZ5TUcyLUxPTXAyUE53UnROQWpwb0VNaGl4N0RBOFY2eUs1Tm1KcnV1dGZJejd4cHktblZqWDJYcGhiTFNuTVpLdkhK?oc=5",
+      "published": "2026-12-14T04:44:13+00:00"
+    },
+    {
+      "title": "Europe and Japan Prepare Rate Hikes, but Exit Timelines Diverge - 파이낸셜뉴스",
+      "source": "Google 뉴스 (Europe economy)",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA2R0pRNGt5c0poMWVBcVU3am1kYmJnZ0pDVXBuNlJzRnpGWEdYQk9aaXdDSmZlZ2ZkWWRzblh4Q3NLUFA2bnZlc08xRXB1YUpiVm01cGdTeFA?oc=5",
+      "published": "2026-12-14T04:43:00+00:00"
+    },
+    {
+      "title": "New quality productive forces propel China's growth transition - CGTN",
+      "source": "Google 뉴스 (China economy)",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOclVZWlBwUkUwanNCWVFBZER3eFkySDRsbTdKQlc4ZTFkOXhVVnU5WlB6V0JnVG9TaTlHVW4yVmk3TjIwalNlM1ZseXd4ZmRJOFV2dlZ2bzVxN1NWTU9LWGJhSUZLR0RwdjNsalVYNlZjRWVpbmZjZFZUSUZiRFBsYVl1YzFkc1d4NnlJUVl5WVNnUks3Y3lIRks2QzlISi1FMUp4bTlEY2ZobDhRZlBiRHZfM0NmUHJQbEhV?oc=5",
+      "published": "2026-12-14T04:38:12+00:00"
+    },
+    {
+      "title": "한은 기준금리 3.25% 인상 이후… 15일 의사록 공개, 내년 1월이 분수령 - 이뉴스코리아",
+      "source": "Google 뉴스 (한국은행·기준금리)",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBBc3VJM3VUM2ZxUFhhbjZaQ1BPWkVGdm41RXB3TkhNc1E0dU5fUTFQMmh3S0pid19TNGZ6Nml2akJoRHE0UGQ1QjBTeWhmV1U?oc=5",
+      "published": "2026-12-14T04:37:55+00:00"
+    },
+    {
+      "title": "[지역의 착시]①신한과 거꾸로…제주은행 신용대출 실질 가산금리 넉 달째↑ - 한스경제",
+      "source": "Google 뉴스 (부동산·대출)",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83Zkl4bmVGSTlJRHRwNk8yMHF1anVaY2Yzc0N4VS01ZV9OSmxMSEJZbXpUdTc3dXhFQjhMc2FkUzlPR2szWUNaV1AzcHkyVC1INW1HdGFwUkFNUDhYWjlIMmdFS0dDMHRvbkhR0gFvQVVfeXFMUGE3X1ZtN2FITGFKSi1YZHd6eDNZdTJvUXZpRGlialFPSHFjTGNWeF8tZDBTdUplWWhVYnFqZGdhUzFKWmdMVkdPQUtxTHNzeG1KZTI3Y0ptOGxBZnQwSkpobklOaGhhMVVRMGFtck1N?oc=5",
+      "published": "2026-12-14T04:36:32+00:00"
+    },
+    {
+      "title": "글로벌 강달러 국면, 누적되는 달러/원 상승 압력 - KB Think",
+      "source": "Google 뉴스 (환율·금리)",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84UUx4NTZfMEN1WWZ3ZUtLbWN3eU41NGd4REVEOHpDbjNXSGRmWURMeHdHWU55LUU0Skd6aXFhX1BybWRlRE9VeVR3RmdzYnloMjFsRXk2eHRXOWtVcmdZaTVR?oc=5",
+      "published": "2026-12-14T04:34:26+00:00"
+    },
+    {
+      "title": "\"내년에 100엔당 700원대 갈 수도\" 日 금리 올려도 엔저 안 꺾인다는데 - 파이낸셜뉴스",
+      "source": "Google 뉴스 (환율·금리)",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PNHVfb25IWHhYeU14N0pnUVpQZFFzOWl5SzZ6MVZuOGdlUUxiaHpFUmh2Zndzdy1JY2RCSk1Qa3ZWUzctUXU0N3Q3TWxxSy13OTJmVnBleDFIZw?oc=5",
+      "published": "2026-12-14T04:31:06+00:00"
+    },
+    {
+      "title": "\"은퇴 후에도 강남 살 줄 알았는데…\" 결국 집 내놓는 사연 [시장톡] - 한국경제",
+      "source": "Google 뉴스 (부동산·대출)",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5UGZWOVdRb1U3ai1zR2g0a2ZNckRwc0psYnVjSG95T3JYYUpiOG5OaVNPZjBmVDBVMGNWMTVIbUNXMUR5S2Ryd1drQ1pWUDdnVFJNZEpTZ1dnQQ?oc=5",
+      "published": "2026-12-14T04:30:01+00:00"
+    },
+    {
+      "title": "반도체 630억 달러 수출...한국 수출액 절반 첫 돌파 - 지디넷코리아",
+      "source": "Google 뉴스 (수출·반도체)",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oZUxNMHd3enR1VFV3ZUNWX09LeEpSWk5pVzRUQ2kwRmlhSkZEV1liR3RNSG5DbFZ6ZTZId2F6OXlIczIzVXJNMHRlZUdqSjBuZHRLZE13?oc=5",
+      "published": "2026-12-14T04:29:58+00:00"
+    },
+    {
+      "title": "Oil rebounds from four-month lows on fear of more Houthi attacks - Reuters",
+      "source": "Google 뉴스 (oil prices)",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFlmTG1pZkViOENRS1BubGd1S1d2RkRFNm5sbFdYRTdhSVI1Q0RwbHJ1SkZVUGJ4T1luZnFVbkdoWUMtdXdIR3kxbndIM1dPMjd3MjFQOFR2LXpBUFRMekFqckxGNUNydGZtRkFrVW1DNHplbHJvOHZGU2VWREtwZDBzY2ZQT2pSdnBmY3JUTWcwQThIZTE4Z0l1WXAyWnBDMkRlZzlrZ3A?oc=5",
+      "published": "2026-12-14T04:27:40+00:00"
+    },
+    {
+      "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
+      "published": "2026-12-14T04:25:20+00:00"
+    },
+    {
+      "title": "Chevron Stock And 2 Oil Giants With Cash Flow Leverage To Crude Prices - Yahoo Finance",
+      "source": "Google 뉴스 (oil prices)",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNlpBbnlfYzBsNTdJNUViSDdLakg0TzE5UWNEcW9uZUIzaldnaWZtd2RlS0hIcEpmUC1NUU9zRllaQk5YdGZocXcxS2NqY1ppQ1R0b0FGSHRjTjhqdG9vUV80T3hzQnN0Vk1PRC16VnNmRTZOdHBIQkYzR3hGU3hxbHI3STlKR1BoRXVN?oc=5",
+      "published": "2026-12-14T04:24:00+00:00"
+    },
+    {
+      "title": "Japan Big Makers’ Sentiment Improves for 7th Straight Quarter - jiji press",
+      "source": "Google 뉴스 (Japan economy)",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9vWlNTeFN0RlpvZ0hxLV9HVXp3eUotWDBBTExEREFqajhsTldvNXFuYUh6WkhEei1QUENtQ2pCem1OTnBZT0VwUWpKRlRGd1MwSUJxSExtbXpNcFFjWUE2UjBR?oc=5",
+      "published": "2026-12-14T04:15:49+00:00"
+    },
+    {
+      "title": "Miami G20: Multilateralism faces the test of a fractured world - Africa News Agency",
+      "source": "Google 뉴스 (world economy)",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNb0ozRC1BWUYtTE9IMnhCeFdNQXZxUk5WZDdaLWQ2akVmU2NRWnQ5ZmpOQVBMUzZrcFdDR1E0ZG8wRGpFbWtqSzRDZHROaGhDZ0k5amNFeUtOOFhKV0ZTUTB4QThTbXpCNEVjWVE0ZGRZS0VsNmRuWVBFUFgxYkNHc0FHR29QUk54SmpmQVV5bDExS1ZIakdLWg?oc=5",
+      "published": "2026-12-14T04:10:54+00:00"
+    },
+    {
+      "title": "반도체가 수출 절반 넘었다 … 11월 ICT 수출 206% 폭증 속 쏠림 심화·中企는 뒷걸음 - 뉴데일리 경제",
+      "source": "Google 뉴스 (수출·반도체)",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWDAwLXZoTWlBTDNhcE5HNGhzV1lSRGlFX0g0dVdrNjZTT3E3M2twbVhZQ29ET0I0dDNIOE5XSGYyTHhLWTBSMFc4Vk1JbUNZLXB1UW9mM3lFOXBIcnVSQ3RrNk95WXl0S1RyQjZ2c1E3LVAwZmFRQXgtbHgtdmlGWdIBgAFBVV95cUxOWDAwLXZoTWlBTDNhcE5HNGhzV1lSRGlFX0g0dVdrNjZTT3E3M2twbVhZQ29ET0I0dDNIOE5XSGYyTHhLWTBSMFc4Vk1JbUNZLXB1UW9mM3lFOXBIcnVSQ3RrNk95WXl0S1RyQjZ2c1E3LVAwZmFRQXgtbHgtdmlGWQ?oc=5",
+      "published": "2026-12-14T04:06:57+00:00"
+    },
+    {
+      "title": "Google pauses work with Mercor over AI data concerns - Ticker News",
+      "source": "Google 뉴스 (China economy)",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbEFhMGRQOVhmcmF5WGdaSnhFVFQ0WktiOWlvQU11Ulc2ek1qSmQ2Sm5ueTRoTDRxM0ZkQmR3eUM2N0UtQXl4elhSY2lPWWg1R2UtbFdRWlU0Y3Fwa3cyal9CNHVHSlM0Qmp4cjZHa2tzODR5UTdrRjRiYVB5Q3FrRXdjSW5vdw?oc=5",
+      "published": "2026-12-14T04:06:48+00:00"
+    },
+    {
+      "title": "OIL PRICE ROLLBACK⛽📉 Effective Tuesday, December 15, 2026, oil companies will implement a fuel price adjustments in pump prices nationwide. Here are the estimated price decreases per liter: #AllYouNee",
+      "source": "Google 뉴스 (oil prices)",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNS29WRzBiOVpVbTczYWRXcll4WmV3bEFYdXFTdjlTdTdEelVPMmlzTEg4MS1JaEdibTZZUVBTQ3FEVDRpbkRpYTAyLU8zdlZ5UVRIQkxVdld2WmFBc3lMUjNoazNVclpJTy1XX2szU2tFandrZDdEX29LNnE5OUhROFAzTmtNYTZfVXo2TFVTSjY2SDU2dXdVbmJXQmctQWRrOWp6VmFOd29PNEdjYXdGYXJ4YmhpWFpJSldaUmdSZHVFX2dNRGhod0plWFJtZTJydENOTmdidDhNX056bVUw?oc=5",
+      "published": "2026-12-14T04:01:35+00:00"
+    },
+    {
+      "title": "Chengdu-Chongqing Dual-Core, Converging to Forge China's Fourth Economic Growth Pole - eu.36kr.com",
+      "source": "Google 뉴스 (China economy)",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9wMXJfOTJKUlViamFiSF9XV0NURFFqbEJ4X3JZSnRXVlNTd0RRR1Z6NHFnQkhWMk92MGZSRWJoV2ItVWNibVFRUVRsLS12aEFlenVN?oc=5",
+      "published": "2026-12-14T03:41:09+00:00"
+    },
+    {
+      "title": "DOF, JICA ink 100-B yen financing deals to improve PH healthcare, economic resilience - jiji press",
+      "source": "Google 뉴스 (Japan economy)",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yc2ZaRXNqdTZlbS1zUDFpLTc2TmdsN0ZrSTdTU3pKNHlBNEUzWUJfSkR4Umk1WlF2MmEycm9VWmptZVI2R3dqR0cwdUVBSnhEb0ZfMldoREMtMmo1OFE?oc=5",
+      "published": "2026-12-14T03:41:09+00:00"
+    },
+    {
+      "title": "고위험 주담대 규제 강화…은행 대출 문턱 높아진다 - www.thedailyeconomy.kr",
+      "source": "Google 뉴스 (부동산·대출)",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yTHRLUGxmWHhHUHpuVERlbFg0VDJ0OWJ4NlNNbktVc3VZSGJUdW5SZjdFLWdIbnVFR0FNUm1kZ2JFZ3ltSE01Wl9ZOVZKN2o2RU12ZnpSdTNCT3JzTWhBOUM1d0JZcHdwZ0RlRjJRNS0?oc=5",
+      "published": "2026-12-14T03:40:36+00:00"
+    },
+    {
+      "title": "2년 8개월 만에 서울 집값 꺾였지만, 전문가 시선은 달랐다…“내년 상반기까지 조정·양극화” - 더퍼블릭",
+      "source": "Google 뉴스 (부동산·대출)",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9mN2tHVS1FZ0pYZ1NEWXRXalpnaEowMG40SF9uY1h1U0VieVRHOEdMU0xsNVZSYmViRTFPMGJuWmwyOVd5OGFZaTd0a0Foc3p2NkwwanZRSXluMnItT0ZzVnUtQnVENGtIb21j0gFvQVVfeXFMT2VqZm1tcWZ4Z2x5QUNCS1NXTUlfXzZfTUdXalFWTlBlaFQ3SDY0VWp3bU9EWEV1N0t5UW9CbGZFNmpOcU1yVm96VWJSWVU2SjRCdlZsZDUtaHpGa0UtVW0zeEd4RS1mUkdfcEs5WkRZ?oc=5",
+      "published": "2026-12-14T03:37:59+00:00"
+    },
+    {
+      "title": "예금·대출 금리 동반 상승… 자산가는 웃음, 차주는 울상 - Chosunbiz",
+      "source": "Google 뉴스 (한국은행·기준금리)",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdmtMVENQRXJFQnBncEJjYTJoazlCd1N0SzkyNnZiNUlYcDFfdVRaRGwxZEh3R3hqVnlhTU5RYjNmeUlJQUtnOF9sWmNFVTdiLTh1R2dyMnRKOTlBX1QzSWNCaTdKekprcmt0YW5OUTctRDJCTFVPTTVVbW9scG9lY9IBlAFBVV95cUxOUUdfV1lMandEZG0tU0FvT1NpbDJMcUdzRUpxak56bjhxT2k5NDBGTUROY0lBODFpclhNdmZwVE5VSFVwa1phVnRTaUFra3ZHNEJ0blg4T3U0WXJHOWVyXzM0WlhWQndxWmZfUi1jZFdzWDJpVnlVLVNaeDB2VnJTbFVuY21wNzBfVHVjZTN3VkN4Y2Vk?oc=5",
+      "published": "2026-12-14T03:34:24+00:00"
+    },
+    {
+      "title": "What could come out of the G20 Summit in Florida - WAPT",
+      "source": "Google 뉴스 (world economy)",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY3FnQ0hnbnRIVnlsOHF0RjE0MmVjNEtYa0xZYzhtSmJzWlFZMHNyLU9OVUh1Q3lQQUNaRXVqd3hVaDJVRTd1MlpVcXZ5QU5kUFkwbzdha3JJY0ZGd2JtMmVWaldGMkVkWmtKeUVvZEVSeXJxbUluUi1wRzJwLVV5Q09sU19ZeXhBc0FMVmkzOUQ?oc=5",
+      "published": "2026-12-14T03:33:45+00:00"
+    },
+    {
+      "title": "한미 금리 인상에도 은행주 약세…경기 둔화·자본규제 부담 - 산경투데이",
+      "source": "Google 뉴스 (한국은행·기준금리)",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4MFlBcExaSUxIS1Fkcy03eVhpd2pTOHEwRm9QS0dUTXM4dDA4U1VjcDZndFdHMFkwOFNyVmpFcUJkVGh6X3V4WGZkcmNtVVRXdzJHOXByMkx3bUJ2MHlobFdSNkdRcWxkMXIxMHU1ckfSAXRBVV95cUxQZlc0RmU2SkUwa29jMGs3cWtmQXJ3aWI3WGJ1bWpKX0RBMFlKLUJ5aE1qUnJDUlo4TExUdTVGY3BCOWJTcVRPN0tDNHUyUElPOXhObnFGQV8yNzRCbk80S0RrMVZGRktoTm8yRFR6R3FNcm1saw?oc=5",
+      "published": "2026-12-14T03:19:55+00:00"
+    },
+    {
+      "title": "Fed’s Goolsbee Says Inflation Is ‘At Best Stalled Out’ - Moomoo",
+      "source": "Google 뉴스 (central bank rates)",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNXNUZHNrX1FHTmJXRW96NWhuUXQxeTRuMzRQM19JRUgzS2lRSG9IRk9yZHhKRTRVR0k3REFmTzFXanBCVTFiZjVScXBPcVFNT1hrZ2F4X0hIaUxmakp5emdFLW43R05QbVdpZjR3My13UHBBQWhzODEtTVh3RlRFdURtUDRsUjh2ZHNpRGo3SFBWdml0LWR0cXRobkk2dw?oc=5",
+      "published": "2026-12-14T03:16:57+00:00"
+    },
+    {
+      "title": "원-엔화 환율, 4원 이상 하락하면서 818원 초반대 기록…달러-엔화 환율은 미국 금리인상 전망에 161엔 중반대로 내려 - 산업일보",
+      "source": "Google 뉴스 (환율·금리)",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5pc3dObGJTYU1tbTJ1YlhaV2w3bl9VVlo3VWJrZVVCU1FwS1BNdWVCVmh3MGZUaVI2TGJOTnVIS05JUUZq?oc=5",
+      "published": "2026-12-14T03:16:42+00:00"
+    },
+    {
+      "title": "월 소득이 4천만 VND에 달하더라도 주택담보대출금을 갚기는 여전히 어렵습니다. - Vietnam.vn",
+      "source": "Google 뉴스 (부동산·대출)",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZnJtNVdzLTJHeDZmRVlxeFFSS0otSXpQYXpBTWpwaXVhaVhzRGVrV2dqX3d4LU0ycUloTngxMjF1SGp0SVEtTUdzODlkOTFJR2o4QVRwSmtHajg0ODFRdzRjdUQ4Y2F4cmI2bjlnVHgyYkotSlpzLWh0N0F3Vm1pTWhxUGNraTBZenVSU3dkaw?oc=5",
+      "published": "2026-12-14T03:16:10+00:00"
+    },
+    {
+      "title": "마크 잔디 \"연준 추가 금리 인상은 실수…부동산發 금융불안 우려\" | - 연합인포맥스",
+      "source": "Google 뉴스 (부동산·대출)",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kYnJuSTZscTVhRzhYLVU1RUU3eTZRbTRWSjY0MnhPXzV3VWpsSFNpc1VaWEw0SlFqQ0diYWNxTEI5SURTNGRnZHl1TVRhNlk2NHlWd3ZMbHE3Z1NoVC1weHU4ZVVla2RxRWZpRUZaV2t6MkQy?oc=5",
+      "published": "2026-12-14T03:15:52+00:00"
+    },
+    {
+      "title": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html",
+      "published": "2026-12-14T03:13:05+00:00"
+    },
+    {
+      "title": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
+      "source": "NYT Business",
+      "link": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
+      "published": "2026-12-14T03:06:06+00:00"
+    },
+    {
+      "title": "G20 explained: Big challenges facing the global economy - China Daily",
+      "source": "Google 뉴스 (world economy)",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5pR3Z2QnZqZUt0UkRUT0d3d0lJRGUxY3hZTG43QzBKakg0dFUwY2hTS3VUNjE3cF83SjVQdHhpN0hQMG9JeGFHaEtGVzB2clBGUWg2QXpVMDJCNmhoZmVNc0ZvdTc0SzRMME9IVHRLR29oUDQ5clNJTzhUVUVYUQ?oc=5",
+      "published": "2026-12-14T03:03:19+00:00"
+    },
+    {
+      "title": "ECB considers cryptographic agility to protect digital euro - grafa.com",
+      "source": "Google 뉴스 (Europe economy)",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUmIxQ2FRVG5RUUV3M2hXd0w5aF9GQmQxVU9fQ2d2eGVtLVM2N0FvbDlOcnRSZ05pVHZCd3NkbHMwSWVfdzV0VElTSEFCS0NGd0hkZ0RBemhYdnZNQzJGQTI0akZCRHFwV0JiRjVCbmhqRlRyRk5zWTNqY0VxVHRBT2FaUUg5ZHVET2d0ZlJUVkNBbDQ?oc=5",
+      "published": "2026-12-14T03:01:13+00:00"
+    },
+    {
+      "title": "Japan Inc reports most bullish sentiment in three decades - Financial Times",
+      "source": "Google 뉴스 비즈니스 (영문)",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMEhENlZBYkpnZkQ1NTg5MFptN3daR0taVTBoRm5OM0hTenllc2gwMnhyWlFFM3U1ZHJUck1NSDAtS0ZtcEowRXFVMS1GVS1VTmJOOVNnUVNwWU05Qk54b0dieXBQQ1lTS3FGSjBBdXhxMXlJcUg0VmpvcGxFdUEyUU5HbU4?oc=5",
+      "published": "2026-12-14T02:50:56+00:00"
+    },
+    {
+      "title": "Dr. Copper Is Looking Depressed About The Global Economy - TalkMarkets - Howl.Link",
+      "source": "Google 뉴스 (world economy)",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB6Q0xQVEUzVnRSSHFvU0pESEI5VWUxSEdlaFRxY1hlV2ppdk5FX3V4NUw2emdaYV9HVUZr?oc=5",
+      "published": "2026-12-14T02:49:00+00:00"
+    },
+    {
+      "title": "25 Years in the WTO: What Has China Brought to Global Trade? - Yahoo Finance",
+      "source": "Google 뉴스 (China economy)",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZDlDYjhJeEtpZDMyb1hqV0ZYcmszQlc0RjBQQWsxcmlFTGZFeUE1UFJrcUxtd0xBbElPd1JHRzhQOVVGclJMQ1lqczF4Y3lJaUs5bHp1RTNuTXdTSTR6NS1kT0RNS3BYSGNtMFlRVGU1V2dNVWRTbEVwWEhydWZXTHljVUlBdHhrMm1KRWpHZExWQXJWS3c?oc=5",
+      "published": "2026-12-14T02:42:00+00:00"
+    },
+    {
+      "title": "\"AI 거품 터지면 한국 직격탄\"…2027 세계경제 뒤흔들 8대 위험은? - 뉴시스",
+      "source": "Google 뉴스 (세계 경제)",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13QTFMdFdMRlNzQThTOVdNMWE0YndMaFpNU21BSUtvUXgyZk1VR1k3ZmNlRmRlUzF5NkRYZi1KemdXODU5OFBEczZPQlV2cmpiYlNxZFRaMFh5RE0xcE1NYdIBeEFVX3lxTFBiWThVOFZtLVZWVDZZMkNZM19QbUstT2JfUjBMUk1wVS1TVldnenVIbG91QVNxaE80UDZfaHc1RVV2RmJIcTNVTFZyNnBWV2pOV3NTMlVhc3B4TnktQ2xQTzU2MEFsOVBhZ1dpU0NfWTRkazBLUmR1ZQ?oc=5",
+      "published": "2026-12-14T02:40:11+00:00"
+    },
+    {
+      "title": "Bets on Trump tariff U-turn slash cost of aluminium for US buyers - Mining Weekly",
+      "source": "Google 뉴스 (trade tariffs)",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSkZPV0xLVFhSX29DblpFTGd2WTJCNzV5d1NCU1pOcF9Db3NhRTB0LUdlUjRrQm5MdmdMcWhYLWhCNzliTWhOWmJPXzRYcE5VaVVyNm1mcnhKUE1UbWNUZVBobGo3dFVoY2Zqa3hNVURlcmdodnhkNjZHc3JFd28zODJPUnVralhKalpWTG1KNUpHSzBTQWFzak13VHFYNDY1UHloNy1qb0RBbzdNUVpIaElLNA?oc=5",
+      "published": "2026-12-14T02:36:00+00:00"
+    },
+    {
+      "title": "How China makes the case for a better world at the G20 - CCTV.com English",
+      "source": "Google 뉴스 (world economy)",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3SndwaUItOGs0M2szVWFKb25fT0l5eG5rUUd1Z1BsQWt6dHBSQkZMb1dxbWVlTmg0bUpod1pFMXZMbmk1YjVRb2pLZUpaOFJKSVo0Rm0wUEhINmhkbnBobDAwa0NIcFJVTEtia09jRUhOLVNXWHNaYVloeF8?oc=5",
+      "published": "2026-12-14T02:35:17+00:00"
+    },
+    {
+      "title": "Indian Shares Seen Higher As Oil Prices Slump On Easing Geopolitical Tensions - Nasdaq",
+      "source": "Google 뉴스 (oil prices)",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVmF6cFBnTmZkWUdLU0ZaMUpWVldocEVhNXdWZFZLRzQxX054YjFBS2V0c0JZS3dtbW03UXJMd0tFRTkwTE5uYkNxRVJzbGNSWjA1VWlJNzdkNVdlNERkYTBkbzRzUmdsamJFRURGZUlzYVpCc014ejBzTjdzZTlHX0hOemQ2WjF6U25OVmdGQmkxLVRVNVpBSjhlUWRkR3RtSmxUaWxR?oc=5",
+      "published": "2026-12-14T02:32:00+00:00"
+    },
+    {
+      "title": "Japan business mood hits 35-year high, cementing case for higher BOJ rates - Charlotte Observer",
+      "source": "Google 뉴스 (central bank rates)",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOY0RNZXFRV3R4aU1MRWZaVV9KeHZJMC00clVwaGJrVDNSSG9yVTJVd3NiaWVGTDRDQ0wtc3VsSngzdVZTbnZLMU1MQlZhczdYelkzY2ZkTnpZNF84U1pFY2RkQ2JRajJCdF94QXNqOWI2OTFuWlhQTm05M2dQckRKM1hMQThhY092dmc?oc=5",
+      "published": "2026-12-14T02:29:04+00:00"
+    },
+    {
+      "title": "삼성전자 반도체 부문, 스마트글래스 ‘조건부 반입 허용’ - KBS 뉴스",
+      "source": "Google 뉴스 경제 (한국어)",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tR080WFg0VEkxM0pLZ1ltQUhLeTFGVkhfZWV0dGgyT0RnbHcxaHA1VUdSVS1oU2pLcFpvMUxKZ0lycnhPOWt0eGVremVqdzJWX2N3aU9mR2YxVmM?oc=5",
+      "published": "2026-12-14T02:28:00+00:00"
+    },
+    {
+      "title": "은행도 예금금리 4%대…깊어지는 저축은행의 고민 - 대한데일리",
+      "source": "Google 뉴스 (한국은행·기준금리)",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1EZGhrMzFZOEN1djBlRWF1aU9kZEw0eFkwN01nNElNTHJqX2FTYXc2ZEh0eVpPdDRNNjBLQ2N4Y2Q5MTNtY1JnUEd3U2pHZDRCVEVtWDMxS3VkbEVGOHZsSUpia3BJSGktcEJj?oc=5",
+      "published": "2026-12-14T02:24:55+00:00"
+    },
+    {
+      "title": "휴젤, 코리아더마서 톡신·필러 전시…글로벌 CEO 고객 면담 - 데일리팜",
+      "source": "Google 뉴스 경제 (한국어)",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QSWRnX3dJaDBHNXRvX19sd2xCbTI1Nmx0dGdDVGNvUTRzV2tqMl9DMmhhdUFHVnJMTFVGbFduWGc0cUM3WVhXUk5lc2J5X3Jub2dKVjZR?oc=5",
+      "published": "2026-12-14T02:23:20+00:00"
+    },
+    {
+      "title": "Bank of Japan finds in 'tankan' report that businesses are optimistic about the economy - ABC News - Breaking News, Latest News and Videos",
+      "source": "Google 뉴스 (Japan economy)",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU1RvM0t1YjNMNDN0Y2sxMDQ1eWk1cGQtZGJPUUJnQzVSTUpOSklyS3I5LXJrOUFOaXJuaGxNZHNIakVHZ2ZOMjJTd3dEN1AxUGhsUWRJYWYweThyRzRhMnZ0Rjd0cm53RzlOUnlPM2VWODFHczhUQkJnMlhpaElHM1ppcGxmRnlzN1d3UDgtb0NmWmhoSVZyQXhLN3JMaVpQQVBITUVNelRmY0stNVplQmhBWGPSAboBQVVfeXFMT0F4ZWZuYTdhQUVyYnNraWgzaEVMS255dHRydVB0amhWVUV5dldpU0lmSTluYlZpS2xHOURwY04wY3NpQ25OalQ2MzZzLU52M3VMTURqMFQ1N0MteFJFbG9LM1dsVThhT2MwZnVlVHJoXzVab1Rjc1dIUFNxdnlTUy02eXY5b2gtb2VjWmJSVWxHNnpVbzFWam1Qa2NjYTZrOU9MN3ZwcHRDSFNGWFN6R0FTQ3RCUl9DcGp3?oc=5",
+      "published": "2026-12-14T02:15:57+00:00"
+    },
+    {
+      "title": "“19년 만의 엔저라는데 엔화 환전값은 왜 올랐을까 - 비즈한국",
+      "source": "Google 뉴스 (환율·금리)",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE92T1loUmwzeDhKLVI3Ry1LMG5ma0RxV2tsM0F0TGphVEJwcVVuTzBKeWIxN1I1XzhZOW1oVEs4WEpzcnpNdmg3WXI1d003NXFiNlNfV3lmR29PSEFwSnllTDJwY0gwcExpUXgwUDB2WXZDdw?oc=5",
+      "published": "2026-12-14T02:14:10+00:00"
+    },
+    {
+      "title": "[포커스] 기준금리 오르자 '연 4% 예금시대'…연말 \"은행권 목돈 잡아라\" - 오늘경제",
+      "source": "Google 뉴스 (한국은행·기준금리)",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pYUtTbUVZWEhPVDlXTl8zYmpsVHpjUUJib2tuUUUtOWFpanN3LVV2TjI3cGljai1Qc2Y1WFU3QmtxRWU3YzVPYkdiWVJDLVRueTFDSjNfd2pna2VZc0hsbEtjQWptQ3IzeE51SjhyM01YTlE?oc=5",
+      "published": "2026-12-14T02:11:19+00:00"
+    },
+    {
+      "title": "식약처, AI 활용 의약품 개발 돕는 가이드라인 제정 - 데일리팜",
+      "source": "Google 뉴스 경제 (한국어)",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WUkMzYlpSZjRLYVpWYXZKRktndXR4SUZxeWFzLU1naUV6MWNBa2VCSkpQUUlqSkpyTk9uVnE4Q0NsTHEzb1hMdVUzWC05dmpfMExfNlNn?oc=5",
+      "published": "2026-12-14T02:03:44+00:00"
+    },
+    {
+      "title": "‘브이올렛’ 영역 확장 근거쌓기 계속...이번엔 ‘하복부 국소 지방’ - 의협신문",
+      "source": "Google 뉴스 경제 (한국어)",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMVEx0S2ZXZUdsUk9jWTMtYUJqZ0NQOXdDMFN1SjJINU5WQ3Ffd1pyQTZxUnFGdU1SZzR2MXFpb0FrQUs2QXUwVi1LZi1lRnBZdUN2bTA5UHZDOTZGY3lRcGEzcDZ3amxXSE92b29WMFJyQQ?oc=5",
+      "published": "2026-12-14T02:03:00+00:00"
+    },
+    {
+      "title": "금리보다 무서운 환율 … 엔저에 뭉칫돈, 달러 ETF는 이자 벌고도 손실 - 뉴데일리 경제",
+      "source": "Google 뉴스 (환율·금리)",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2WnZING1mbWdTb0Yxb0ZkMUNZQ2JycDFCT2Z6U3FtLTlIanRQZ3gwZzRpRmV6UkpvRV9NMTBjeVFSb1kyZ1ZuajVrQ0VZX2tFaE5LU0laZWhKYnZQNzFRb2EtOGlpdnJ3XzhiUEFXZFJza1l1eV83MTZPb9IBgAFBVV95cUxPeW01dHJMMmNwV1Z0X29jMm5vMW52Q3hRSHB3bXFqd09ZWkhWQTdpWlQ4NlJBeFRGZGlPQzM3b25YT0xYTEllMkI2dDdoTVdKZm80Ny1jUHBwbGtBU3pXc1oxR1M0WU9rRmkyYU5MaHF4RFdLQmRMS1l5dlJoT2pIZA?oc=5",
+      "published": "2026-12-14T02:01:48+00:00"
+    },
+    {
+      "title": "11월 ICT 수출 역대 최대…반도체가 韓 전체 수출의 절반 - 연합뉴스",
+      "source": "Google 뉴스 (수출·반도체)",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pUG5ZN3A3Sm5uWlVNeFI3bTF2Sm83ejVRRDlPSE50UkY4aGhmUm9BRnc1UHZ2TDVQd2hHeXVJQzFUVEtaOGw3eWpPMjh1TVFFdHdlY0F6b253cU3SAWBBVV95cUxQMlNEalpxUDZWNzFrY2lpVGVsOGo4NGxZb2h6dHA4eWlPSWVpMFRlUEtlbmJkaHIzTzdDMkJKVmZTT2VFb0xPekZtU1g5eTdrVks1cDRQSnVTbUt6SEN4dkQ?oc=5",
+      "published": "2026-12-14T02:00:06+00:00"
+    },
+    {
+      "title": "지방 주담대 '스트레스 DSR' 2단계 2027년 6월까지 연장 - 데일리팝",
+      "source": "Google 뉴스 (부동산·대출)",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45UVBxZ1cwU3VZUVVIeS1UWHdhNGUybXJUaFEycVI0aWdJbEZ1aEJfUjhydk9GOGRDay1ZZkNWM3c1TGxsZG9sRmYzUEg3aW4xanZZanY3dUxqeVBEaFZMM2hRWWxDVU5j?oc=5",
+      "published": "2026-12-14T01:55:00+00:00"
+    },
+    {
+      "title": "中관영매체, G20 앞두고 '다자주의 수호자' 이미지 부각 - 연합뉴스",
+      "source": "Google 뉴스 (세계 경제)",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4TmpBUGxzWDFidTRKeElSMDkzMXV6RGtPV0VvanU0bzByanNyOFk4Q0RqQ2FLeUdxemU2OWFFbzZqUWpBaDRqRjU4QVEtTUZGV1NtZVFTQ0J1dlHSAWBBVV95cUxOS3ZHTFNpOXdzc1VObmliLUduZ2c5b05uMnBPV2FVLUdHbTlxZFFEZmFaU3I5VjN1MzhMY3psdWpYWDFHUlJUVl9YUDZDZDBvbUZNYTlkSDZTOUo2MHhTc1g?oc=5",
+      "published": "2026-12-14T01:53:58+00:00"
+    },
+    {
+      "title": "Chinese companies must invest more wisely in talent - China Daily",
+      "source": "Google 뉴스 (China economy)",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZakxxVk1Ta2hIc2Z4Mk5mTE1jNl9fVkIyLW5Td2tiQVNSckg5ckx2Q3hvZEowaVk5Q3d4dktkcnM1aVVzYjdVcnQxdVVKd0tmcUJHWHh5OV91bXlRUVM2Nm8tQzN6emNqdldCTG9jaGl0LUl1Q1pnanY2WnE0dw?oc=5",
+      "published": "2026-12-14T01:50:10+00:00"
+    },
+    {
+      "title": "성장 전망은 '훨훨', 투자 결정은 '머뭇'…대기업 3곳 중 2곳 내년 투자 '미정' - 청년일보",
+      "source": "Google 뉴스 (한국 경제 전망)",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGckpwUGE1SFJaRnhMMXVtSGE2NWRPbG5CR0pYR21sMXJsVlR0OC1PdTU5UFAwU2ZEc09mdWpfWTc0RlYyZzRLQ1ZsS25rN3RsLVpTTXdOX1NHMG9Eb0EzSnNB?oc=5",
+      "published": "2026-12-14T01:47:30+00:00"
+    },
+    {
+      "title": "AI 거품 꺼지면 한국 직격탄 2027년 세계 경제 예상 시나리오 - 아주경제",
+      "source": "Google 뉴스 (세계 경제)",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlNm5BVU45dTNPTEhWU00zN25LSVZnd2g2NEZkSnlTMlNPeHczSVIzdTVIRXJfOWNJOER4TTVMTEhGNUFaeENaOE03Zm9Mc1VyQmZyT2llSDJjZ9IBWEFVX3lxTE1rQU42V0dzblUtWkZGMkxLVWhVLWM3d0VTSmYtWUhSNlVNNUxnQXdmUEZuY0J3SkdzZXltMHktRGZrWmI3S3RzcHFsQkdfTlpvLTBLRDI4UFc?oc=5",
+      "published": "2026-12-14T01:43:21+00:00"
+    },
+    {
+      "title": "이 대통령 \"한국 주식시장 여전히 저평가…지금이 가장 싼 때일 수도\" - JTBC",
+      "source": "Google 뉴스 경제 (한국어)",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBzdUt5dmw1YUZ2YnQzdHNua1lCSzVkbVUtalA0blJwMTdOWHZrR0FpY0R1SWNXR3dvcU5sZ25qc25YNVBXSFlsTXF3a1B0NTRtWndWVQ?oc=5",
+      "published": "2026-12-14T01:43:00+00:00"
+    },
+    {
+      "title": "안전자산 금의 추락…국내 금값 올해 24% 하락, 금리·환율에 무너진 상승 신화 - https://www.ppss.kr/",
+      "source": "Google 뉴스 (환율·금리)",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TM0ttWHRZZUpkR2dhVzNpaTRUdTM5N05VT2ZKLXBvSlZ5WnhpQzVyRGlvRVFrWUQ3UFN1alh2TFpGT2dwMXdfS3BHN3BXOE0tZE9pZHZrejhwRWlNTkFUcXY0QlQ?oc=5",
+      "published": "2026-12-14T01:38:36+00:00"
+    },
+    {
+      "title": "[오늘증시] 美 반도체 훈풍에 코스피 반등…마이크론 실적 '분수령' - 오늘경제",
+      "source": "Google 뉴스 (코스피·증시)",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LRloxR01wUWpwcE00Q3dwOFNwM1g5ZHBoUm9JOURacUhKRm9RazB6RXJFVW5LbHJ1dkg5a3ktY2g5ZUJuOUZmd002alRBci1HVDFvZ19jeG0xSGJXWHdUVkpLeDdLelZTZC10SmV4RWpPRWM?oc=5",
+      "published": "2026-12-14T01:36:30+00:00"
+    },
+    {
+      "title": "How trade uncertainty and tariffs impact U.S. soybean farmers | Inside D.C. - Brownfield Ag News",
+      "source": "Google 뉴스 (trade tariffs)",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY3d3UzJMSzk1Z2c5NXBubVFpVzZnXzR6TXpKTW1aaDhkUllIUXVzU2FYcEotc2lobEhNQ1p5WXZoNngzUFg1Qzg5dEY0dVg0Yy1ORWFhOWVoel9UMnhvT2hMQVl3aEZXVmRkZWo2MlJZbm5TWDRxeU0wcnRFWmx5SEE5ek5kclpTTGUyaWFib01KT3hhT04yVXJEXzliNi1JaEh2anVYa0dsQQ?oc=5",
+      "published": "2026-12-14T01:32:53+00:00"
+    },
+    {
+      "title": "AI 거품 붕괴 땐 한국 성장률도 직격탄 … 블룸버그 \"2027년 세계경제 8대 위험\" - 뉴데일리",
+      "source": "Google 뉴스 (세계 경제)",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSXlnd25QNDhGTU44UlBLUG5KZDNZM0RLVGVSeE5DTjg4bzNmbU1zeGMwNWp5c0hfRldMdGxsT05HQWN4Rkt5RUJyWEhQb1RBMjhfTlZEZmNMcWVwS2pBX3NRTDVEeHRDTDVOME5CTFJtc2EtQkJ1RTRyM1ZxT3RoX9IBgAFBVV95cUxQSXlnd25QNDhGTU44UlBLUG5KZDNZM0RLVGVSeE5DTjg4bzNmbU1zeGMwNWp5c0hfRldMdGxsT05HQWN4Rkt5RUJyWEhQb1RBMjhfTlZEZmNMcWVwS2pBX3NRTDVEeHRDTDVOME5CTFJtc2EtQkJ1RTRyM1ZxT3RoXw?oc=5",
+      "published": "2026-12-14T01:32:04+00:00"
+    },
+    {
+      "title": "Goldman and EFG Hermes expect Egypt interest rates to rise - DNE Africa",
+      "source": "Google 뉴스 (central bank rates)",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBORDVNcklEVDFrSi1CVy1GMlFDQmRna2gta3ozNTQ0LS12RDlma1dHUkNuaHpwc1dhSGZmUmhsOWRxMUZNdkdQWXJQNDRqOV9FLTFMQnlkLU5QcWRHZzI0cmdIdjJ4VHlTOU9HamdxcmFLd1hkVnc?oc=5",
+      "published": "2026-12-14T01:32:00+00:00"
+    },
+    {
+      "title": "India Rate Swaps Signal Traders See End to RBI’s Hiking Cycle - Bloomberg.com",
+      "source": "Google 뉴스 (central bank rates)",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcDdLZlc0NUlZOGU4TDNIWGx2SVd1YUdMTk14LUZXQmJ6dXB6MmFoZ3VyTHdQRkhGdzFUWWhMVlhvTEU1YlduWGpYN3ptMFhrTHhHXzRocTJhMFBkUnI4MF9uYS05M093VlpHMzRFXzVaSGFmbmZiNzZOa3VIOUQ5NmxkWDdvLW1MTWJ0Rmo2c0l2MzFlU1ZCeUtUeURpd2huVjNoOFI1MWJNTzNsRUlvbHhn?oc=5",
+      "published": "2026-12-14T01:30:00+00:00"
+    },
+    {
+      "title": "China's next chapter changing the questions I ask - China Daily Global Edition",
+      "source": "Google 뉴스 (China economy)",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdnpmVW9mYWJtUWNrZjZtZDVlREtVUThERkM1dGtzVWEyc1lyMlRMQmhwM2FUZTh5ZVltZVoyOUttNTZjUUhpSXV1TDBsck9DWkxtNmNTYzd2V0NrbVZhX21XWmtuTVZzSXE0ME11aXlSVWFENnRWTWQtQXFBdmYxT3Nn?oc=5",
+      "published": "2026-12-14T01:23:11+00:00"
+    },
+    {
+      "title": "Japanese Yen flatlines after BoJ’s quarterly Tankan business survey - www.tmgm.com",
+      "source": "Google 뉴스 (Japan economy)",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWEk0UFJtTWJOU0NvdzdCRWNpcVVtYTFDWGR6MlgzLWR0anc0ZWZha21yUzR6enVlcHJpUXF6X0hZa3JmcnNQY1BrNTQyS21MZjhabmpPdy1DbzdidDktbUNsc3RqWmowUzBIRWJvTjU1UDdYNXp3WkM2Y1VQeEdOSEJQSjM2V1hCclVoOHM3ODZZNVIxck80UGFaekNOMU5CSGVLZkxyNDZqN0pMWnFiNW1PTm1FdGVZVEJZZ1ZldWU3SGFwYjlFUUgxVm1YRU8w?oc=5",
+      "published": "2026-12-14T01:19:46+00:00"
+    },
+    {
+      "title": "Vietnam to cut tariffs on US industrial goods to zero, US trade chief says - Reuters",
+      "source": "Google 뉴스 (trade tariffs)",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY3Fra2lfZkx4YU5Ub3JwNUIwSDhMXzhFR1dTYkc5cC1tWnBQWUkzcHFxclcyVUt5azhTTXdOdGpJQkpPMXBTLTFiak5HYmlTM1lmanZkSGhaMkxuZHJEaFBHZEUxMTB2bG1PdGJha3YtZ0FVQ2NjSnFYQVdxclFXSG9yMTN3M19UNTdncFV6RzVwUVhEOWZaWnl4WXBqbEZ6MmRHODlsNmFhblFoaUVudDk3WGExd1lrdGRR?oc=5",
+      "published": "2026-12-14T01:18:41+00:00"
+    },
+    {
+      "title": "Growth pivot to anchor 2027 policy priority - China Daily",
+      "source": "Google 뉴스 (China economy)",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB6M0QzQ3dzYzVjbmx5MUNwRjNCX2pBVmx3YzVmNGxYV3F0X25LYzVrdGJoUXR2ekFXQUZpcldoMHVmYnQyUjNWalpMbG1NeEc1UE9kMHZiZVM5SHVfbi1Ca0xOa2c1U2YxNGNLZzh2ODVnUG53TU5ERGt1R0xRQQ?oc=5",
+      "published": "2026-12-14T01:16:46+00:00"
+    },
+    {
+      "title": "What the G20 Summit Means for the UN - PassBlue",
+      "source": "Google 뉴스 (world economy)",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xLVdSS3poTGVfNlowaC1ZcVFiZVZkbGk3b3hJMlhET0tVWFU4ZmtBbVNHMWp0WXhvVEUwSElLMTBPdHVpMzF5VXBkWndSeUN3TEcyT25adWdOSDRwVkhrU3paQlh4VUxVVEJibjl3Rk9rMmxxdm5iSA?oc=5",
+      "published": "2026-12-14T01:13:00+00:00"
+    },
+    {
+      "title": "[이원두 時事寶鑑] 내년 3.2%성장, 소득 4.5만弗시대의 허실 - 공정뉴스",
+      "source": "Google 뉴스 (한국 경제 전망)",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2YmVILVo4VE1RVlVoRTRsMFJmZjVUSjg2WnJWX1E3T2JYMGxQSGp0S1BkQ09Qc2Z2VExKekRhR0dabWdoWklTUzNjeF9za0w1OE5xdmxPN1k0SjEyS2pqSF8tRzhjVl9Z?oc=5",
+      "published": "2026-12-14T01:09:00+00:00"
+    },
+    {
+      "title": "엔화, 美 금리인상 계속 관측에 1달러=161엔대 중반 하락 출발 - 뉴시스",
+      "source": "Google 뉴스 (환율·금리)",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NalhNMGFHaWg4UjRva01DVTV3VWVtSFdCcVNDekNWTHJOWlZoZ25BZ1pSbEJ4clRKMVkzVEZ4YnZmeVJNc2FrMjZJWVlkdXVsdE1XQlpkWDNfYVpiS21Bd9IBeEFVX3lxTE5obWtkaDBKNXNaX3haM3MtZFU3Qk92YnZiS2Nyd2tyV3A4Z09xcHdMZzhQQl9admxXdzBNaWk4S2s2NmwwUTNmbldXaEQ1UVhzZjh2WGEwZDZXaWc2VmFVcExRN2V1ZU53bHVvWVRIVW12NzRXSFhHVg?oc=5",
+      "published": "2026-12-14T01:05:34+00:00"
+    },
+    {
+      "title": "Fall of the ‘aristocrats’: how surging supply sank China’s luxury fruit prices - South China Morning Post",
+      "source": "Google 뉴스 (China economy)",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaXJubW8ySDcyamFSNi1IZmZCMlJ2UHFUb1NJa3Nncm5qX0ZNMGtiYWVkczd3WEtTV2xJTlRubFctVi1NVGZfbnVRVk4yNGlPOHJGalNxcEo3TlRQSzJNc2M5OFZIRGhZXzlvQi1TUlh0N054T0VEM3lDb2lDcUZ4UmhHZkk5NW9qWGVRREUyRHlUWVFURXE1T1NKQVhXYl94R2lBVVBnTElzZTZSUnByMlkzbkV6cXdYQjRDcUdkQXVNc0NX0gHEAUFVX3lxTE5yREloRFFfRkdORjNEYW9kcWRTQ3g5UVBtcmdHdlhpTEppNVdVRV91WGJsT0ZkckpuOXFRRlF5UEtMVTRDSHZZUEhfTW9UMnozdTAwT3ZRTGMyMUhfaXp6Z0dfOThoQTRvQWs3RE5GVDZ4MG8yb2pLWjVnMjBOMHNLblFKU2d6anoxbFdDVGZjMGxnX0RteFpQbHJ5ZGh0VEozX0Nqd3NKMkNMVjA5eHQyaGdVaG5NRmgyLVJET09udkc0Mkg?oc=5",
+      "published": "2026-12-14T01:00:07+00:00"
+    },
+    {
+      "title": "US Says Mexico's Industrial Policies Distort Trade, Opening Path to Tariffs Before G20 - BigGo Finance",
+      "source": "Google 뉴스 (trade tariffs)",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5na1lHNnFhTXlRYW9jdEJEWHpndERtcmthOF9xUWF0aFI1SS1lY1NoUDcwazJHdFRwRnRfVVJ2S0pSaXhUY3JlRFQwMFRURGM3bFJNcTRyZEhoRWY4Rk8xcExvZ05pLV9CNXpoZVluQWJpS211VWc?oc=5",
+      "published": "2026-12-14T00:56:00+00:00"
+    },
+    {
+      "title": "Florida Gas Prices Drop 11 Cents Before Holiday - ACG AAA Newsroom",
+      "source": "Google 뉴스 (oil prices)",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNnhPWDkwR0ROT1g1cEZuZlBhN1c1OHBVc0tpcVM4Mm9RLUdDZURQZlZLamhBd3JUQlEzMW1QZDZoS0UycDB3LVg3blV4WTc0U2pROVFDdDJLSU5WcmcxRlhraUFKb1VHVjVSdld6cW1DdXlzdkVpc2JaZG1zYWFyUGl2TnF1bG5Sd05GdWJBbw?oc=5",
+      "published": "2026-12-14T00:49:42+00:00"
+    },
+    {
+      "title": "NAB Sees RBA Cutting Rates to 3.85% Next Year, Starting in May - Bloomberg.com",
+      "source": "Google 뉴스 (central bank rates)",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSEVBUUNFOXVoY1JUMFRwTzYzWjBXbV9KVTV0bmcxUTNCUTJxbk9SVWVKaDRWaXZwdnJLaElrQmVkektDWlFja0pTUXRWZHRUR0tOYnFhTGRXWEM2RGZGUnBfdVNNTk04V3ZsSkdEd0Q2OTg3MFMzNUdrUmZNRTl6VTZTaEMxcFhLSVUyWnZGdlUwRHRxQ3I2NzAwNHRnYlhKV2U3eW1iemk2V3ZqTmlwTw?oc=5",
+      "published": "2026-12-14T00:48:00+00:00"
+    },
+    {
+      "title": "원·달러 환율, 달러 약세에 1326.7원…1원↓ - 직썰",
+      "source": "Google 뉴스 (환율·금리)",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XNVZBanB4R1h6RXl5SnNzNmRERFhUSDFJenJVWU5ObWlKNFd5MnVWSXBYV1ZQQWdiNnJEeFc3Z2ljalRqZUVvWkJ2eDhyYXQtNi1lYUpNcEE3TFBhNzVreDhGY09UMWhy0gFsQVVfeXFMT3NHWDg1OE9LWEN1XzNpeDhqWGl6NXROY3VwQXg4ckhMLTVjTUUySlFVZk5TSHQ0NVdkVkthWXBXMFBTM3ZPZ29FTGpmZXh2U0NWRTg2dHh5T1RSZmE1aEMwaU4yUVV5YWZrOFkt?oc=5",
+      "published": "2026-12-14T00:38:46+00:00"
+    },
+    {
+      "title": "달러·원 환율, 1320원대 중반 하락…국제유가 급락에 달러 약세 - 뉴스1",
+      "source": "Google 뉴스 (환율·금리)",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ja0pNX3puMlhINUFJQ2FBb0JwOFJVZmE0Tm9oTm9jc3hzM1BJSXdzbk1qNXVNQnFOcG84eTdoT1dIak9jaXFUTU5SSHNicXB3Z2NuUUUySFZlWEE?oc=5",
+      "published": "2026-12-14T00:38:44+00:00"
+    },
+    {
+      "title": "국내 증시 반등세…코스피 5100·코스닥 720선 회복 - 전남일보|진일보",
+      "source": "Google 뉴스 (코스피·증시)",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CTEtHT3Q0S0VrRFluR0tqLTNjSE8ydUY0b0x4aERpcFBtOUJ0V2xfZVJneVNPVnlsX2ZkV0VXRk9oRUFuLXJlbXduS3dOLVdmdVdsOXJaUTZYdG9NNVJHX1k2NHdyQ2RjVDlCaDRFWQ?oc=5",
+      "published": "2026-12-14T00:38:06+00:00"
+    },
+    {
+      "title": "ECB Set to Raise Rates for Third Time to 2.75% as Inflation Persists - BigGo Finance",
+      "source": "Google 뉴스 (Europe economy)",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpckF6dUc1Z3hlUDdsZ3JxRlJjNlFiQjJ4NTlIXzEtc0pmYTh1czJSLW9nZTQtSGFsZTMzc0plRjR3QU1lYjNsRE9Gc2kyTXo5SlhLeVl2OGVNQmtzZ2Z2bHdDMkRfdDExZTJabzEtbkZ6MEdtRmc?oc=5",
+      "published": "2026-12-14T00:36:00+00:00"
+    },
+    {
+      "title": "블룸버그, 2027년 세계경제 8대 리스크…AI·대만 충격에 한국 취약 - 아시아투데이",
+      "source": "Google 뉴스 (세계 경제)",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZSlhQUENwY09BcjVkRFZzWEdJOXA0Sk5rS3FuUFdJc0VXMm9wb05YdjRMSUpkdFk2TzBiWTlvUnRmcWJ6c3Z0cUdGMWp6Y013N3JoSW9QWEp1V2dERV9PNnlvZjNTLXR6WThsamJ3?oc=5",
+      "published": "2026-12-14T00:32:56+00:00"
+    },
+    {
+      "title": "[경제 전망] KERI 2027년 3.9% 성장 전망…반도체 호황을 미래 산업 투자로 이어가야 - 시사캐스트",
+      "source": "Google 뉴스 (한국 경제 전망)",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LX1pYVjNjZ2otaVVkbkZfeHNaSTJNMkVZQV9MdVJ1dks2T0JxSlprWlVrSlRXQ1J4ZVppWTRtbi1OWWh3WFMzczVhZzB3dlZqTkdYbkZzdzdrMlIycklqazlTOU1KQWc1?oc=5",
+      "published": "2026-12-14T00:24:50+00:00"
+    }
+  ],
+  "regions": [
+    {
+      "name": "한국",
+      "mood": "긍정"
+    },
+    {
+      "name": "미국",
+      "mood": "중립"
+    },
+    {
+      "name": "유럽",
+      "mood": "부정"
+    },
+    {
+      "name": "일본",
+      "mood": "긍정"
+    },
+    {
+      "name": "중국",
+      "mood": "중립"
+    },
+    {
+      "name": "아시아",
+      "mood": "긍정"
+    },
+    {
+      "name": "중동",
+      "mood": "부정"
+    },
+    {
+      "name": "기타",
+      "mood": "긍정"
+    }
+  ],
+  "sectors": [
+    {
+      "name": "기술",
+      "positive_percent": 65
+    },
+    {
+      "name": "무역",
+      "positive_percent": 70
+    },
+    {
+      "name": "증시",
+      "positive_percent": 60
+    },
+    {
+      "name": "금리",
+      "positive_percent": 30
+    },
+    {
+      "name": "에너지",
+      "positive_percent": 40
+    },
+    {
+      "name": "부동산",
+      "positive_percent": 20
+    },
+    {
+      "name": "환율",
+      "positive_percent": 50
+    },
+    {
+      "name": "물가",
+      "positive_percent": 30
+    },
+    {
+      "name": "고용",
+      "positive_percent": 50
+    },
+    {
+      "name": "기타",
+      "positive_percent": 50
+    }
+  ],
+  "korea": {
+    "summary": "오늘 한국 경제는 미 기술주 반등에 힘입어 코스피가 1.32% 오르며 5,100선을 회복했고, 11월 ICT 수출에서 반도체가 전체의 절반을 돌파하며 역대 최대치를 경신했습니다. 하지만 글로벌 시장에서 AI 거품 붕괴 및 미국의 대중 반도체 규제 경고가 이어지고 있습니다. 또한 내부적으로는 가계와 기업의 부실 위험이 커지면서 시중은행들이 대출 문턱을 대폭 낮추고 있습니다.",
+    "mood": "중립",
+    "key_points": [
+      {
+        "title": "11월 ICT 수출 역대 최대…반도체 비중 첫 50% 돌파",
+        "detail": "11월 한국 ICT 수출액이 역대 최대치를 기록했으며, 전체 수출액 중 반도체가 차지하는 비중이 사상 처음으로 절반을 넘어섰습니다. AI 투자 열풍으로 고성능 반도체 수요가 크게 늘어난 덕분이지만, 중소·중견 기업의 수출은 역성장하는 양극화 현상도 함께 나타났습니다.",
+        "easy": "우리나라가 해외에 파는 정보기술 제품 중 반도체가 절반 이상을 차지할 정도로 크게 히트를 치며 수출 최고 기록을 세웠습니다.",
+        "impact": "긍정"
+      },
+      {
+        "title": "코스피, 미 기술주 반등에 힘입어 5,130선 회복",
+        "detail": "미국 뉴욕증시 기술주의 반등과 저가 매수세 유입에 힘입어 코스피가 하루 만에 1.32% 상승한 5,131.24로 마감했습니다. 코스닥 역시 3.71% 급등하며 불안했던 증시 심리가 일단 안정을 되찾았습니다.",
+        "easy": "미국 주식시장이 다시 살아나면서 우리나라 주식시장도 힘을 받아 주가가 다시 올랐습니다.",
+        "impact": "긍정"
+      },
+      {
+        "title": "기업·가계 부실 급증 속 시중은행 대출 규제 강화",
+        "detail": "경기 양극화 심화로 기업과 가계 부실 위험이 크게 늘어난 가운데, 우리은행이 연말까지 신규 신용대출 한도를 1,000만 원으로 축소했습니다. 고금리 지속과 실적 악화로 자금난을 겪는 자영업자와 서민들의 대출 접근성이 더욱 악화될 우려가 있습니다.",
+        "easy": "돈을 제때 갚지 못하는 기업과 사람이 늘어나자, 은행들이 신용대출을 한 번에 많이 내주지 않도록 문을 걸어 잠그고 있습니다.",
+        "impact": "부정"
+      },
+      {
+        "title": "외신 'AI 거품 붕괴 시 한국 경제 최대 타격' 경고",
+        "detail": "블룸버그 등 주요 외신은 AI 투자 열풍이 거품으로 끝나 붕괴할 경우 반도체 의존도가 높은 한국과 대만이 가장 큰 경제적 충격을 받을 것이라는 시나리오를 제시했습니다. 반도체 착시 효과 뒤에 숨은 한국 경제의 취약성이 지적받고 있습니다.",
+        "easy": "지금 전 세계를 휩쓰는 AI 열풍이 꺼지면, 반도체를 많이 파는 우리나라 경제가 가장 큰 피해를 볼 수 있다는 경고입니다.",
+        "impact": "부정"
+      }
+    ],
+    "world_to_korea": [
+      {
+        "world_issue": "한국 반도체 수출 사상 첫 과반 차지 및 ICT 역대 최대 (한국, 기술)",
+        "issue_id": null,
+        "effect": "반도체 호조로 전체 ICT 수출은 최대 실적을 냈지만 단일 품목에 대한 경제 의존도가 너무 높아졌습니다. 중소·중견기업의 수출은 오히려 줄어들어 산업 전반의 온기가 고르게 퍼지지 않고 있습니다.",
+        "who": "반도체 수출 기업, ICT 분야 중소기업",
+        "impact": "긍정"
+      },
+      {
+        "world_issue": "블룸버그 'AI 거품 붕괴 시 한국·대만 최대 타격' 경고 (한국, 기술)",
+        "issue_id": null,
+        "effect": "글로벌 IT 기업들의 AI 투자가 줄어들 경우 국내 반도체 수출과 증시 전체에 막대한 타격이 올 수 있습니다. 반도체 단일 업종의 실적 악화가 국가 전체 경제 성장률 하락으로 직결될 위험이 있습니다.",
+        "who": "국내 반도체 대기업, 증시 주식 투자자",
+        "impact": "부정"
+      },
+      {
+        "world_issue": "미국, 한국 기업 대중 반도체 생산 견제 및 엔비디아 통제 강화 (미국, 무역)",
+        "issue_id": null,
+        "effect": "미국 무역당국이 한국 기업의 중국 내 반도체 생산 능력 확대를 직접 언급하면서 미·중 갈등에 따른 압박이 거세지고 있습니다. 중국 공장을 운영 중인 국내 반도체 업체들의 장비 도입 및 생산 계획 차질이 우려됩니다.",
+        "who": "중국에 생산공장을 보유한 국내 반도체 기업",
+        "impact": "부정"
+      },
+      {
+        "world_issue": "ECB·BOE 등 주요국 중앙은행 추가 금리 인상 기조 확산 (유럽, 금리)",
+        "issue_id": null,
+        "effect": "주요국들의 고금리 장기화 정책으로 인해 국내 금리 하락 전환 시점이 더 뒤로 밀릴 수 있습니다. 이는 국내 대출자들의 이자 부담을 지속시키고 환율 변동성을 높이는 요인으로 작용합니다.",
+        "who": "대출이 있는 가계, 자금 조달이 필요한 기업",
+        "impact": "부정"
+      }
+    ],
+    "sectors": [
+      {
+        "name": "반도체",
+        "outlook": "긍정",
+        "reason": "11월 ICT 수출 중 반도체 비중이 사상 처음으로 전체의 절반을 돌파하며 수출 상승세를 견인함"
+      },
+      {
+        "name": "금융",
+        "outlook": "부정",
+        "reason": "기업 및 가계 부채 부실 증가와 금융당국의 가계대출 총량 규제로 대출 한도가 대폭 축소됨"
+      },
+      {
+        "name": "조선",
+        "outlook": "긍정",
+        "reason": "HD현대가 미국 방산기업 안두릴과 손잡고 무인 함정 시장 공동 진출을 추진함"
+      },
+      {
+        "name": "인터넷·게임",
+        "outlook": "긍정",
+        "reason": "삼성과 LG가 AI 데이터센터용 열관리 공조 시장 공략을 본격화하는 등 연관 시장이 확대됨"
+      },
+      {
+        "name": "부동산·건설",
+        "outlook": "부정",
+        "reason": "고금리 장기화와 시중은행 대출 규제 강화로 주택 및 상업용 부동산 시장의 거래 침체가 지속됨"
+      }
+    ],
+    "watch": [
+      "우리은행 등 주요 시중은행의 가계대출 총량 관리에 따른 신용대출 한도 추가 축소 여부",
+      "미국 무역대표부(USTR)의 대중국 반도체 통제 강화에 따른 국내 기업 영향",
+      "정부의 제조업 AI 전환(AX) 및 첨단산업 R&D 규제 완화 정책 추진 경과"
+    ],
+    "articles": [
+      {
+        "title": "우리銀 신용대출 한도 1억원→1000만원 축소",
+        "source": "매일경제",
+        "link": "https://www.mk.co.kr/news/economy/12233888",
+        "published": "2026-12-14T08:34:07+00:00"
+      },
+      {
+        "title": "빚으로 연명하다 고금리 부메랑 … 잘나가던 로봇공장 파산 위기",
+        "source": "매일경제",
+        "link": "https://www.mk.co.kr/news/economy/12233884",
+        "published": "2026-12-14T08:34:05+00:00"
+      },
+      {
+        "title": "자율주행·배터리도 '집중근로' 발등에 불",
+        "source": "매일경제",
+        "link": "https://www.mk.co.kr/news/economy/12233874",
+        "published": "2026-12-14T08:31:05+00:00"
+      },
+      {
+        "title": "[그래픽] ICT 수출 역대 최대…반도체 600억달러 첫 돌파 - 뉴시스",
+        "source": "Google 뉴스 (수출·반도체)",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jalJHV1dJMWt4TlpLSTZvdzE1NWQ0azdSTHJZOFZtN2dyazdkT3N3bnBqTmFPeWtueFUza0Zzc1JYSENHWUV3T3p1X0FIaUpTQjI2ZE83WmU1aE1wd05mM3ltU1NXQQ?oc=5",
+        "published": "2026-12-14T08:29:07+00:00"
+      },
+      {
+        "title": "\"韓반도체 中생산 바이든이 방치\"",
+        "source": "매일경제",
+        "link": "https://www.mk.co.kr/news/economy/12233866",
+        "published": "2026-12-14T08:28:27+00:00"
+      },
+      {
+        "title": "우리銀, 신용대출 한도 1억→1000만원…연말 대출 옥죄기",
+        "source": "한국경제",
+        "link": "https://www.hankyung.com/article/202612149162i",
+        "published": "2026-12-14T08:21:21+00:00"
+      },
+      {
+        "title": "우리은행, 신규 신용대출 한도 1천만원으로…연말까지 총량 관리",
+        "source": "연합뉴스 경제",
+        "link": "https://www.yna.co.kr/view/AKR20261214151600002",
+        "published": "2026-12-14T08:17:38+00:00"
+      },
+      {
+        "title": "“내년 AI 버블 붕괴 땐 한국ㆍ대만 최대 충격” - 이투데이",
+        "source": "Google 뉴스 (세계 경제)",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aWF9pSUJyVnVkczFFbGE5U1cwRVFtQzdjd29Bbm1ELW9UeW1HM0toYXAwV0JGXzFrYVRIMzJjVUdKUERFakJhNGtTRUdJZjk5NlBkVA?oc=5",
+        "published": "2026-12-14T08:02:00+00:00"
+      },
+      {
+        "title": "코스피, 급락 하루 만에 1.32% 반등…5131.24 마감 - 굿모닝경제",
+        "source": "Google 뉴스 (코스피·증시)",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUdk5GTFdldzdQMXY1eTExQzJzZXIzX3JiR01JZnRySDhXX1lSRnMwVHpMalQ4elAxM3dsZC1kb2JFRm03S3pfd2RuS2pWVzB3cjltLW9UYWNRdUF2cU5mOTRpWXU5WHhBWm1qeA?oc=5",
+        "published": "2026-12-14T07:43:48+00:00"
+      },
+      {
+        "title": "“AI 거품 터지면 한국·대만에 최대 피해…세계 GDP 2500조원 증발” - 매일경제",
+        "source": "Google 뉴스 (한국 경제 전망)",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBuWEFWNkx3R0o0U2JRekRRVzMxNEdacjE3clIyeV9POS1wZzlYejZfX29ULW0tR1Z3WXRtOVBNaTRNb2s0cjdyUVRqMEd3eWl5QlE?oc=5",
+        "published": "2026-12-14T07:43:47+00:00"
+      },
+      {
+        "title": "블룸버그 “AI 거품 꺼지면 한국·대만이 최대 피해국”…내년 세계 경제 8대 리스크는? - KBS 뉴스",
+        "source": "Google 뉴스 (세계 경제)",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FRzVTWEFmcE05N2ExTHVPemc3dndFbVJIS2w2R3hBai1LcmFEMEgwcHVFX1gwWVZvdURheWx3eEdnTFBHRTJSbFF1WWdPdmpidXFxU0xHVllud2s?oc=5",
+        "published": "2026-12-14T07:40:00+00:00"
+      },
+      {
+        "title": "기업 부도여신 반년새 1조·가계부채 8천억 급증 … K자 양극화에 금융 부실 눈덩이",
+        "source": "매일경제",
+        "link": "https://www.mk.co.kr/news/economy/12233754",
+        "published": "2026-12-14T07:25:53+00:00"
+      },
+      {
+        "title": "국내 증시 동반 상승…코스피 5130선·코스닥 730선 회복 - 대전일보",
+        "source": "Google 뉴스 (코스피·증시)",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41Q0V6VjV2WHNwS0JCUWh6VE5hcXNDV0RnZl9KamVfV01RUXBZc1dNb3QxQTVjMXFOa1p3TjFNQVNsSjlEY3kwODNZWGcyR0FDRFVyeHNKTVVfZ3Z1bWhRZ0xhTXI0WE91cE9qUHVxNA?oc=5",
+        "published": "2026-12-14T07:24:00+00:00"
+      },
+      {
+        "title": "\"AI 거품 터지면 1.7조달러 손실…한국·대만에 최대 피해\" - 매일경제 마켓",
+        "source": "Google 뉴스 (세계 경제)",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGcEw2dW92U0ppdkwxREoycGRDY3VlTG5HdVI5UGpPeWV5N2VvaXhxV2NIRFVmZjdxbllobjJwa3RGR0Rzc3VfNFMwM1hyVU5EWlE?oc=5",
+        "published": "2026-12-14T07:14:13+00:00"
+      },
+      {
+        "title": "\"AI 거품 터지면 1.7조달러 손실…한국·대만에 최대 피해\"",
+        "source": "연합뉴스 국제",
+        "link": "https://www.yna.co.kr/view/AKR20261214136400009",
+        "published": "2026-12-14T07:14:13+00:00"
+      }
+    ]
+  },
+  "korea_indicators": [
+    {
+      "name": "코스피",
+      "value": "5,131.24",
+      "change": "+1.32%",
+      "direction": "up",
+      "points": "2.0,15.4 5.7,13.0 9.4,11.3 13.1,17.8 16.7,21.7 20.4,14.5 24.1,22.0 27.8,21.7 31.5,16.7 35.2,9.2 38.8,7.7 42.5,6.1 46.2,2.0 49.9,8.7 53.6,9.2 57.3,6.6 60.9,8.3 64.6,6.1 68.3,13.1 72.0,11.4"
+    },
+    {
+      "name": "코스닥",
+      "value": "734.17",
+      "change": "+3.71%",
+      "direction": "up",
+      "points": "2.0,19.6 5.7,17.5 9.4,13.8 13.1,20.3 16.7,22.0 20.4,17.0 24.1,19.5 27.8,18.6 31.5,9.8 35.2,5.2 38.8,6.0 42.5,6.0 46.2,2.0 49.9,9.4 53.6,10.1 57.3,6.4 60.9,7.2 64.6,5.7 68.3,10.0 72.0,5.6"
+    },
+    {
+      "name": "원/달러 환율",
+      "value": "1,324.68",
+      "change": "-0.09%",
+      "direction": "down",
+      "points": "2.0,7.3 5.7,8.9 9.4,10.5 13.1,7.8 16.7,2.0 20.4,4.0 24.1,3.0 27.8,2.8 31.5,2.5 35.2,9.9 38.8,14.5 42.5,12.3 46.2,13.5 49.9,19.1 53.6,19.4 57.3,22.0 60.9,18.6 64.6,18.7 68.3,13.3 72.0,14.0"
+    },
+    {
+      "name": "원/엔 (100엔)",
+      "value": "816.20",
+      "change": "-0.54%",
+      "direction": "down",
+      "points": "2.0,7.8 5.7,8.8 9.4,9.4 13.1,8.8 16.7,2.0 20.4,3.7 24.1,3.9 27.8,3.5 31.5,3.0 35.2,9.6 38.8,13.4 42.5,15.3 46.2,15.9 49.9,20.8 53.6,20.2 57.3,20.7 60.9,19.8 64.6,21.1 68.3,19.0 72.0,22.0"
+    },
+    {
+      "name": "원/위안",
+      "value": "—",
+      "change": "—",
+      "direction": "flat",
+      "points": ""
+    },
+    {
+      "name": "원/유로",
+      "value": "1,424.90",
+      "change": "-0.25%",
+      "direction": "down",
+      "points": "2.0,4.0 5.7,5.0 9.4,6.7 13.1,5.7 16.7,2.3 20.4,6.0 24.1,2.8 27.8,2.1 31.5,2.0 35.2,22.0 38.8,12.8 42.5,13.3 46.2,14.4 49.9,18.1 53.6,18.5 57.3,18.3 60.9,16.5 64.6,15.3 68.3,17.2 72.0,18.4"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "양극화",
+      "english": "Polarization",
+      "easy": "서로 다른 두 집단이 양 끝으로 멀어지며 격차가 크게 벌어지는 현상을 말해요. 경제에서는 잘되는 기업이나 사람은 계속 잘되고, 안되는 쪽은 계속 어려워지는 상황을 뜻해요.",
+      "example": "반도체 호황으로 대기업은 큰 이익을 얻었지만 중소 IT 기업들의 실적은 줄어들며 양극화가 심해지고 있어요."
+    },
+    {
+      "term": "공급망",
+      "english": "Supply Chain",
+      "easy": "원재료를 구하는 것부터 제품을 만들어서 소비자에게 전달하기까지의 모든 과정을 연결해 놓은 사슬이에요. 이 사슬 중 한 곳이라도 문제가 생기면 물건을 정상적으로 생산하기 어려워져요.",
+      "example": "한국과 대만은 세계 AI 반도체 공급망에서 가장 핵심적인 생산 거점 역할을 하고 있어요."
+    },
+    {
+      "term": "관세",
+      "english": "Tariff",
+      "easy": "다른 나라에서 만들어진 물건이 국경을 넘어 들어올 때 붙이는 세금이에요. 관세를 높게 매기면 수입품 가격이 비싸져서 국산 제품을 보호하는 효과가 있어요.",
+      "example": "미국과 베트남이 무역 협정을 맺고 미국산 공산품에 붙던 관세를 0%로 낮추기로 했어요."
+    },
+    {
+      "term": "기준금리",
+      "english": "Base Rate",
+      "easy": "한 나라의 중앙은행이 정하는 금융 거래의 기준이 되는 이자율이에요. 기준금리가 올라가면 시중은행의 대출 이자나 예금 이자도 함께 비싸지는 영향이 있어요.",
+      "example": "일본의 기업 경기가 회복되면서 일본은행이 기준금리를 추가로 올릴 것이라는 전망이 나오고 있어요."
+    },
+    {
+      "term": "인플레이션",
+      "english": "Inflation",
+      "easy": "물건들의 가격이 전반적으로 지속해서 오르는 현상을 의미해요. 물가가 오르면 예전과 같은 돈으로 살 수 있는 물건의 양이 줄어들어 돈의 가치가 떨어져요.",
+      "example": "중동의 불안으로 국제유가가 다시 오르면 세계적인 인플레이션 압력이 높아질 수 있어요."
+    },
+    {
+      "term": "유동성",
+      "english": "Liquidity",
+      "easy": "시장에 돈이 얼마나 쉽고 풍부하게 돌아다니는지를 나타내는 말이에요. 유동성이 풍부하다는 것은 기업이나 개인이 돈을 구하거나 쓰기 쉬운 상태라는 뜻이에요.",
+      "example": "세계 중앙은행들이 금리를 올리면 시장의 유동성이 줄어들어 자금을 조달하기가 힘들어져요."
+    },
+    {
+      "term": "무역수지",
+      "english": "Trade Balance",
+      "easy": "한 나라가 다른 나라와 물건을 사고팔면서 번 돈과 쓴 돈의 차이를 말해요. 수출을 많이 해서 번 돈이 수입으로 나간 돈보다 많으면 무역수지 흑자라고 불러요.",
+      "example": "원유 수입 가격이 크게 오르면 우리나라의 무역수지에 악영향을 줄 수 있어요."
+    },
+    {
+      "term": "부실채권",
+      "english": "Non-Performing Loan",
+      "easy": "돈을 빌려준 은행이 빌려 간 사람으로부터 제때 원금이나 이자를 돌려받지 못하게 된 위험한 대출을 말해요. 부실채권이 많아지면 돈을 돌려받지 못한 은행까지 위험해질 수 있어요.",
+      "example": "경기가 나빠지며 빚을 못 갚는 사람들이 늘어나자 은행들이 부실채권 발생을 막기 위해 대출 문턱을 높였어요."
+    }
+  ]
+}
